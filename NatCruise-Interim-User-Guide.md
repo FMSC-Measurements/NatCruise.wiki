@@ -9,6 +9,8 @@ This document is currently a work in progress and may be changed frequently.
 
 _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its programs and activities on the basis of race, color, national origin, sex, religion, age, disability, political beliefs, sexual orientation, or marital or family status. (Not all prohibited bases apply to all programs.) Persons with disabilities who require alternative means for communication of program information (Braille, large print, audiotape, etc.) should contact USDA’s TARGET Center at (202) 720-2600 (voice and TDD). To file a complaint of discrimination, write USDA, Director, Office of Civil Rights, Room 326- W, Whitten Building, 1400 Independence Avenue, SW, Washington, DC 20250-9410 or call (202) 720-5964 (voice or TDD). USDA is an equal opportunity provider and employer._
 
+***
+
 ## Table of Contents
 [About NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide#about-natcruise-interim)
 
@@ -67,10 +69,17 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [ - Tree Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-audit-rules)
 
+***
 
 ## About NatCruise Interim
 
+NatCruise Interim is part of the third generation of software for the U.S. Forest Service’s [National Cruise System](http://www.fs.fed.us/fmsc/measure/cruising/). It is used to establish new sales, customize data entry forms, and modify cruise designs. It is designed to work with the latest versions of Cruise Processing and Cruise Design. NatCruise Interim serves as an intermediate desktop software solution while a server-based cruise management system is developed (anticipated release in fall 2023).
+NatCruise Interim currently supports the cruise methods outlined in the [Timber Cruising Handbook](https://usdagcc.sharepoint.com/sites/fs-orms/orms-directives/Pages/Browse-Directives.aspx) (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, 3P, fixed plot-3P, point-3P, 3P-point, and fixed plot-count.
+This document is a work in progress and may be changed frequently.
+
 ## Installation
+
+Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. <span style="background-color: #FFFF00">The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles.</span>
 
 ## Using NatCruise Interim
 
