@@ -285,6 +285,9 @@ Path and Name of Template File Used: ___________________________________________
 
 ### Sale Information
 
+Sale Name | Sale Number | Purpose | Region | Forest | District | UOM | Year | Month | Number trees sequentially across strata?
+--------------- | -------- | ----------- | ---- | --------------- | ----- | ----- | ----- | ----- | -- y/n --
+
 ### Cutting Units
 
 ### Stratum
