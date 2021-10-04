@@ -285,11 +285,15 @@ Path and Name of Template File Used: ___________________________________________
 
 ### Sale Information
 
-Sale&nbsp;Name       | Sale Number | Purpose     | Region | Forest          | District | UOM | Year | Month | Number trees sequentially across strata?
---------------- | --------    | ----------- | ------ | --------------- | -------- | --- | ---- | ----- | ----
+Sale&nbsp;Name  | Sale Number | Purpose | Region | Forest | District | UOM | Year | Month | Number trees sequentially across strata?
+--------------- | ----------- | ------- | ------ | ------ | -------- | --- | ---- | ----- | ----
 |<br /> | | | | | | | |
 
 ### Cutting Units
+
+Cutting Unit | Description | Area (Acres) | Logging Method | Payment Unit | Prescription
+------------ | ----------- | ------------ | -------------- | ------------ | ------
+|<br /> | | | | 
 
 ### Stratum
 
