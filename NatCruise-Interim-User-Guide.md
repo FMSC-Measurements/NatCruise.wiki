@@ -4,6 +4,9 @@ U.S. Forest Service
 
 Washington Office, Forest Management Service Center
 
+text | image
+----- | -----
+
 Updated September 2021
 This document is currently a work in progress and may be changed frequently.
 
