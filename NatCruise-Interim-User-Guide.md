@@ -16,7 +16,7 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Using NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#using-natcruise-interim)
 
-[Saving Changes](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#saving-changes)
+[ Saving Changes](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#saving-changes)
 
 [Create New Cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#create-new-cruise)
 
