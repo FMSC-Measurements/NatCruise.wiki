@@ -294,6 +294,26 @@ Sale&nbsp;Name  | Sale Number | Purpose | Region | Forest | District | UOM | Yea
 Cutting Unit | Description | Area (Acres) | Logging Method | Payment Unit | Prescription
 ------------ | ----------- | ------------ | -------------- | ------------ | ------
 |<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+|<br /> | | | | 
+
 
 ### Stratum
 
