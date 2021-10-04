@@ -79,7 +79,9 @@ This document is a work in progress and may be changed frequently.
 
 ## Installation
 
-Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. ==<span style="background-color: #FFFF00">The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles.</span>==
+Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. _The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles._
+
+<!-- Why doesn't this work? <span style="background-color: #FFFF00">The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles.</span> -->
 
 ## Using NatCruise Interim
 
