@@ -314,8 +314,21 @@ Cutting Unit | Description | Area (Acres) | Logging Method | Payment Unit | Pres
 |<br /> | | | | 
 |<br /> | | | | 
 
-
 ### Stratum
+
+(Fill out a copy of this page for each stratum.)
+
+Code: ______   Cruise Method: _______   Description: _______________________
+
+Yield Component: CL   BAF: _____   FP Size: _______   3PPNT KZ: ____________
+
+List Cutting Units: ________________________________________________________
+
+Sample Groups in Stratum
+
+SG Code | Description | Prim Prod | Sec Prod | Default LD | Tally by Species? | Freq | Ins Freq | Sample Selector | Big BAF* | KZ | Min KPI | Max KPI | Subpopulation Species List (Sp/PProd/LD)
+------- | ----------- | --------- | -------- | ---------- | --------------- | | | | | | | |
+
 
 ### Tree Defaults
 
