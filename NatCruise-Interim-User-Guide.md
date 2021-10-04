@@ -12,60 +12,60 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 ## Table of Contents
 [About NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide#about-natcruise-interim)
 
-[Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#installation)
+[Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#installation)
 
-[Using NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#using-natcruise-interim)
+[Using NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#using-natcruise-interim)
 
-[Saving Changes](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#saving-changes)
+[Saving Changes](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#saving-changes)
 
-[Create New Cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#create-new-cruise)
+[Create New Cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#create-new-cruise)
 
-[Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#sale-information)
+[Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sale-information)
 
-[Cruise Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#cruise-information)
+[Cruise Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#cruise-information)
 
-[Units Setup](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#units-setup)
+[Units Setup](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#units-setup)
 
-[Strata Setup](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#strata-setup)
+[Strata Setup](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#strata-setup)
 
-[Stratum Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#stratum-details)
+[Stratum Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#stratum-details)
 
-[Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#fields)
+[Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#fields)
 
-[Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#cutting-units)
+[Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#cutting-units)
 
-[Sample Groups](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#sample-groups)
+[Sample Groups](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sample-groups)
 
-[Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#sample-group-details)
+[Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sample-group-details)
 
-[Subpopulations](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#subpopulations)
+[Subpopulations](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#subpopulations)
 
-[Species](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#species)
+[Species](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#species)
 
-[Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#audit-rules)
+[Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#audit-rules)
 
-[Tree Default Values](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#tree-default-values)
+[Tree Default Values](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-default-values)
 
-[Design Templates](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#design-templates)
+[Design Templates](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#design-templates)
 
-[Stratum Template](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#stratum-template)
+[Stratum Template](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#stratum-template)
 
-[Tree Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#tree-fields)
+[Tree Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-fields)
 
-[Template (.cut) Files](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#template-cut-files)
+[Template (.cut) Files](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#template-cut-files)
 
 
-[APPENDIX A: Cruise Design Forms](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#appendix-a-cruise-design-forms)
+[APPENDIX A: Cruise Design Forms](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#appendix-a-cruise-design-forms)
 
-[Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#sale-information-1)
+[Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sale-information-1)
 
-[Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#cutting-units-1)
+[Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#cutting-units-1)
 
-[Stratum](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#stratum)
+[Stratum](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#stratum)
 
-[Tree Defaults](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#tree-defaults)
+[Tree Defaults](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-defaults)
 
-[Tree Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/_edit#tree-audit-rules)
+[Tree Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-audit-rules)
 
 
 ## About NatCruise Interim
