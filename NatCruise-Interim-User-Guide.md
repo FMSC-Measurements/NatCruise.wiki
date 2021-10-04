@@ -326,10 +326,10 @@ List Cutting Units: ___________________________________________________________
 
 **Sample Groups in this Stratum**
 
-SG<br />Code | Description | Prim<br />Prod | Sec<br /> Prod | Default<br />LD | Tally by<br />Species? | Main<br />Freq | Ins<br />Freq | Systematic? | Big BAF* | KZ | Min<br />KPI | Max<br />KPI | Tree Defaults<br />(Sp/Prod/LD)
+SG Code | Description | Prim Prod | Sec Prod | Default LD | Tally by Species? | Main Freq | Ins Freq | Systematic? | Big BAF* | KZ | Min KPI | Max KPI | Tree Defaults (Sp/Prod/LD)
 
-------- | ----------- | --------- | -------- | ---------- | --------------- | | | | | | |
-|<br /> | | | | | | | | | | |
+------- | ----------- | --------- | -------- | ---------- | --------------- | | | | | | | |
+|<br /> | | | | | | | | | | | |
 
 ### Tree Defaults
 
