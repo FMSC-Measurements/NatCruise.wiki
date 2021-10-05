@@ -1,4 +1,4 @@
-# NatCruise Interim User Guide
+<!-- # NatCruise Interim User Guide -->
 
 U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC-round.png" width=40%>
 --: | :--
