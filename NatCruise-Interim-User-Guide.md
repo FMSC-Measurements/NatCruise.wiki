@@ -1,14 +1,11 @@
 # NatCruise Interim User Guide
 
-U.S. Forest Service
+U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC-round.png" width=40%>
+--: | :--
 
-Washington Office, Forest Management Service Center
+> Updated October 2021
 
-text | image
------ | -----
-
-Updated September 2021
-This document is currently a work in progress and may be changed frequently.
+> This document is currently a work in progress and may be changed frequently.
 
 _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its programs and activities on the basis of race, color, national origin, sex, religion, age, disability, political beliefs, sexual orientation, or marital or family status. (Not all prohibited bases apply to all programs.) Persons with disabilities who require alternative means for communication of program information (Braille, large print, audiotape, etc.) should contact USDA’s TARGET Center at (202) 720-2600 (voice and TDD). To file a complaint of discrimination, write USDA, Director, Office of Civil Rights, Room 326- W, Whitten Building, 1400 Independence Avenue, SW, Washington, DC 20250-9410 or call (202) 720-5964 (voice or TDD). USDA is an equal opportunity provider and employer._
 
@@ -84,8 +81,6 @@ This document is a work in progress and may be changed frequently.
 
 Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. _The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles._
 
-<!-- Why doesn't this work? <span style="background-color: #FFFF00">The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles.</span> -->
-
 ## Using NatCruise Interim
 
 The opening screen for NatCruise Interim contains only a File menu with four options: New Cruise, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
@@ -124,9 +119,7 @@ Once a template has been selected:
 
 Note that all information entered in this screen can be edited later, except for the Template file applied. Once all the information has been entered, click on the Save As button, navigate to your desired save location, edit the file name if desired, and press Save to move on to subsequent setup steps. Unlike in V2, there is not currently an option to create a sale folder; this will need to be done manually if desired.
 
-
 From this point onwards, the interface does not differ between new sale entry and editing an existing file.
-
 
 ## Sale Information
 
@@ -140,7 +133,7 @@ The Sale screen shows the Sale Name, Sale Number (usually 5 digits), Region, For
 
 The Cruise screen shows the Cruise Number, Purpose, Unit of Measure, and a Remarks field along with an option to number plot trees sequentially across strata. If purpose is set to Timber Sale the cruise number defaults to the Sale Number. If a different purpose is selected a code indicating the purpose of the cruise will be appended to the end of the sale number. If the box for numbering plot trees sequentially is checked, all trees on a plot will be numbered sequentially in the order they are entered into FSCruiser regardless of strata. 
 
-_This screen was added to NatCruise Interim in anticipation of a future release which will allow for multiple cruises (e.g. Recon, Timber Sale, and Check Cruise) to be stored within one Sale-level file._
+> This screen was added to NatCruise Interim in anticipation of a future release which will allow for multiple cruises (e.g. Recon, Timber Sale, and Check Cruise) to be stored within one Sale-level file.
 
 ![Figure 5 – Cruise level information ](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image11.png)
 
@@ -342,7 +335,7 @@ SG Code | Description | P Prod | S Prod | Default LD | Tally by Species? | Main 
 |<br /> | | | | | | | | | | | | 
 |<br /> | | | | | | | | | | | | 
 
-*For PCM (small FP Size for FCM)
+> *For PCM (small FP Size for FCM)
 
 <br />**Tree Field Setup**
 
