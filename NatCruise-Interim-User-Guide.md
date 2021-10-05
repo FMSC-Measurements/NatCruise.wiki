@@ -83,7 +83,8 @@ This document is a work in progress and may be changed frequently.
 
 ## Installation
 
-Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. _The default directory for all cruise files and template files is C:/users/<username>/Documents/CruiseFiles._
+Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. The default directory for all cruise files and template files is
+```C:/users/<username>/Documents/CruiseFiles.```
 
 ## Using NatCruise Interim
 
@@ -111,7 +112,7 @@ The New Cruise button will launch a Create New Cruise window (Figure 3).
 
 <p align = "center">Figure 3 - Cruise File Creation Prompt</p>
 
-The first step in establishing a new cruise is to define the cruise information. At the top of this form, you will be asked to select a Template by using the Browse button. The default location for Template files installed with V2 software is _C:/users/<username>/Documents/CruiseFiles/Templates/_. Template files can also be downloaded [from the FMSC website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php) as a ZIP file. Template files can be edited in Cruise Manager (part of the version 2 software suite). Although selecting a Template file is optional, it contains establishment and design information you will have to enter manually if you do not select one.
+The first step in establishing a new cruise is to define the cruise information. At the top of this form, you will be asked to select a Template by using the Browse button. The default location for Template files installed with V2 software is ```C:/users/<username>/Documents/CruiseFiles/Templates/``` Template files can also be downloaded [from the FMSC website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php) as a ZIP file. Template files can be edited in Cruise Manager (part of the version 2 software suite). Although selecting a Template file is optional, it contains establishment and design information you will have to enter manually if you do not select one.
 
 Once a template has been selected:
 * Enter the Sale Name and Number (usually 5 digits)
