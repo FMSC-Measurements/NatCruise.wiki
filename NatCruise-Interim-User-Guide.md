@@ -5,7 +5,7 @@ U.S. Forest Service<br />Washington Office, Forest Management Service Center | <
 
 > Updated October 2021
 
-> This document is currently a work in progress and may be changed frequently.
+> _This document is currently a work in progress and may be changed frequently._
 
 <details>
     <summary>Non-Discrimination Disclosure</summary>
