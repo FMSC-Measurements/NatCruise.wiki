@@ -1,6 +1,6 @@
 <!-- # NatCruise Interim User Guide -->
 
-U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC-round.png" width=60%>
+U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC_Round_Logo2.gif" width=60%>
 --: | :--
 
 > Updated October 2021
