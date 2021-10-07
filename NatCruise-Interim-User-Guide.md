@@ -84,7 +84,7 @@ This document is a work in progress and may be changed frequently.
 ## Installation
 
 Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. The default directory for all cruise files and template files is
-```C:/users/<username>/Documents/CruiseFiles```
+```C:/users/<username>/Documents/CruiseFiles/```
 
 ## Using NatCruise Interim
 
@@ -92,13 +92,13 @@ The opening screen for NatCruise Interim contains only a File menu with four opt
 
 ![Figure 1-NatCruise Interim Opening Screen](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image7.png)
 
-<p align = "center">Figure 1 - NatCruise Interim Opening Screen</p>
+<p align = "center">Figure 1 - <i>NatCruise Interim Opening Screen</i></p>
 
 Once a cruise file is created or an existing cruise file is opened, the best way to fill out information is to move from top to bottom down the left hand menu and from left to right within nested menus (Figure 2).
 
 ![Figure 2 – nested menus within NatCruise Interim](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image8.png)
 
-<p align = "center">Figure 2 – nested menus within NatCruise Interim</p>
+<p align = "center">Figure 2 – <i>nested menus within NatCruise Interim</i></p>
 
 ### Saving Changes
 
@@ -110,7 +110,7 @@ The New Cruise button will launch a Create New Cruise window (Figure 3).
 
 ![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image9.png)
 
-<p align = "center">Figure 3 - Cruise File Creation Prompt</p>
+<p align = "center">Figure 3 - <i>Cruise File Creation Prompt</i></p>
 
 The first step in establishing a new cruise is to define the cruise information. At the top of this form, you will be asked to select a Template by using the Browse button. The default location for Template files installed with V2 software is ```C:/users/<username>/Documents/CruiseFiles/Templates/``` Template files can also be downloaded [from the FMSC website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php) as a ZIP file. Template files can be edited in Cruise Manager (part of the version 2 software suite). Although selecting a Template file is optional, it contains establishment and design information you will have to enter manually if you do not select one.
 
@@ -132,7 +132,7 @@ The Sale screen shows the Sale Name, Sale Number (usually 5 digits), Region, For
 
 ![Figure 4 - Sale level information](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image10.png)
 
-<p align = "center">Figure 4 - Sale level information</p>
+<p align = "center">Figure 4 - <i>Sale level information</i></p>
 
 ## Cruise Information
 
@@ -142,7 +142,7 @@ The Cruise screen shows the Cruise Number, Purpose, Unit of Measure, and a Remar
 
 ![Figure 5 – Cruise level information ](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image11.png)
 
-<p align = "center">Figure 5 – Cruise level information</p>
+<p align = "center">Figure 5 – <i>Cruise level information</i></p>
 
 ## Units Setup
 
@@ -150,7 +150,7 @@ The next step is to enter the Unit-level information. To begin, enter an alphanu
 
 ![Figure 6 - Unit Information/add a unit](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image12.png)
 
-<p align = "center">Figure 6 - Unit Information/add a unit</p>
+<p align = "center">Figure 6 - <i>Unit Information/add a unit</i></p>
 
 Each unit requires a Description and Area (in acres). In addition, Logging Method, Payment Unit, Prescription (Rx), and Remarks can be entered. These fields will all display in the cruise output, but only Area, Logging Method, and Payment Unit will be imported into TIM.
 
@@ -164,7 +164,7 @@ To create a new stratum enter a code in the textbox on the left. Optionally, you
 
 ![Figure 7 – Stratum Details and Templates](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image13.png)
 
-<p align = "center">Figure 7 – Stratum Details and Templates</p>
+<p align = "center">Figure 7 – <i>Stratum Details and Templates</i></p>
 
 ### Fields
 
@@ -172,7 +172,7 @@ Fields can be selected manually, or you can start from a template (see [Design T
 
 ![Figure 8 – Fields Setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image14.png)
 
-<p align = "center">Figure 8 – Fields Setup</p>
+<p align = "center">Figure 8 – <i>Fields Setup</i></p>
 
 Fields should be added to each stratum as needed for the region where cruising is taking place. For example, Primary Merch Height and Secondary Top DOB are required values for volume equations commonly used in Region 8 but may not be needed elsewhere. If you are unsure of which fields to include, contact your local check cruiser.
 
@@ -190,7 +190,7 @@ Select the desired Stratum from the list on the left and check the boxes for the
 
 ![Figure 9 – Stratum Cutting Units setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image15.png)
 
-<p align = "center">Figure 9 – Stratum Cutting Units setup</p>
+<p align = "center">Figure 9 – <i>Stratum Cutting Units setup</i></p>
 
 ### Sample Groups
 
@@ -202,7 +202,7 @@ Sample Group Details is where you will enter the sample group Code that will be 
 
 ![Figure 10 – Sample Group Details page](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image16.png)
 
-<p align = "center">Figure 10 – Sample Group Details page</p>
+<p align = "center">Figure 10 – <i>Sample Group Details page</i></p>
 
 There is a checkbox in this menu for Tally by Species. If checked, trees will be tallied at the Species Level. If left unchecked, trees will be tallied at the Sample Group level.
 
@@ -212,7 +212,7 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 ![Figure 11 – Subpopulations setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image17.png)
 
-<p align = "center">Figure 11 – Subpopulations setup</p>
+<p align = "center">Figure 11 – <i>Subpopulations setup</i></p>
 
 ## Species
 
@@ -220,7 +220,7 @@ The Species menu shows species codes present in the Template File, as well as an
 
 ![Figure 12 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image18.png)
 
-<p align = "center">Figure 12 – Species Setup</p>
+<p align = "center">Figure 12 – <i>Species Setup</i></p>
 
 ## Audit Rules
 
@@ -230,7 +230,7 @@ To create an audit rule, establish the rule on the left hand side of the screen 
 
 ![Figure 13 – Audit Rule Setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image19.png)
 
-<p align = "center">Figure 13 – Audit Rule Setup</p>
+<p align = "center">Figure 13 – <i>Audit Rule Setup</i></p>
 
 To apply the audit rule to a Species, Product, and Live/Dead combination, highlight the rule on the left and use the drop down menu on the right in the Add Population To Audit Rule area. Note that ‘Any’ is an option for all three dropdowns. In the event that audit rules conflict with one another, the most specific rule will take precedence (for example, if a rule limits DBH for Sawtimber of Any species to 12.0 inches or greater but another rule limits DBH for Ponderosa Pine Sawtimber to 10.0 – 99.9 inches, a value of 11.0 inches will not produce an error).
 
@@ -242,7 +242,7 @@ The Tree Defaults table displays a list of species code/product combinations pre
 
 ![Figure 14 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image20.png)
 
-<p align = "center">Figure 14 – Tree Default Values setup</p>
+<p align = "center">Figure 14 – <i>Tree Default Values setup</i></p>
 
 ## Design Templates
 
@@ -254,7 +254,7 @@ A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be
 
 ![Figure 15 – Stratum Template setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image21.png)
 
-<p align = "center">Figure 15 – Stratum Template setup</p>
+<p align = "center">Figure 15 – <i>Stratum Template setup</i></p>
 
 ### Tree Fields
 
@@ -262,7 +262,7 @@ Default fields can be established for each Template, as well as assigning defaul
 
 ![Figure 16 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image22.png)
 
-<p align = "center">Figure 16 – Tree Fields setup</p>
+<p align = "center">Figure 16 – <i>Tree Fields setup</i></p>
 
 ## Template (.cut) Files
 
@@ -272,7 +272,7 @@ The information in Template Files can be edited directly using Cruise Manager (a
 
 ![Figure 17 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
 
-<p align = "center">Figure 17 - Template Editor in Cruise Manager</p>
+<p align = "center">Figure 17 - <i>Template Editor in Cruise Manager</i></p>
 
 ## APPENDIX A: Cruise Design Forms
 
