@@ -38,6 +38,8 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [ - Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#fields)
 
+[ -- Defaults and Locked and Hidden Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#defaults-and-locked-and-hidden-fields)
+
 [ - Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#cutting-units)
 
 [ - Sample Groups](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sample-groups)
