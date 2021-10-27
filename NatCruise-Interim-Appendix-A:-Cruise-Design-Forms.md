@@ -1,5 +1,3 @@
-## APPENDIX A: Cruise Design Forms
-
 Fill out these forms for each new cruise being established, and keep an updated copy in the presale folder.
 
 Cruise Designer Name: ____________________________________
