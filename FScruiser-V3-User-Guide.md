@@ -30,6 +30,13 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ## About FScruiser V3
 
+FScruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FScruiser V3 is designed to operate on the Android operating systems.
+
+FScruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, classical 3P, fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
+
+
+Notes/reminders for writer:
+
 Relationship with National Cruise
 
 History / periodic modernization (as appendix?)
