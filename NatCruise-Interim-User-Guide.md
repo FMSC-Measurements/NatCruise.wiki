@@ -62,7 +62,20 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Template (.cut) Files](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#template-cut-files)
 
+[APPENDIX A: Cruise Design Forms](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms)
 
+[ - Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms#sale-information)
+
+[ - Cutting Units](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms#cutting-units)
+
+[ - Stratum](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms#stratum)
+
+[ - Tree Defaults](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms#tree-defaults)
+
+[ - Tree Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms#tree-audit-rules)
+
+
+<!--
 [APPENDIX A: Cruise Design Forms](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#appendix-a-cruise-design-forms)
 
 [ - Sale Information](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#sale-information-1)
@@ -74,6 +87,7 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 [ - Tree Defaults](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-defaults)
 
 [ - Tree Audit Rules](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-audit-rules)
+-->
 
 ***
 
@@ -276,6 +290,8 @@ The information in Template Files can be edited directly using Cruise Manager (a
 
 <p align = "center">Figure 17 - <i>Template Editor in Cruise Manager</i></p>
 
+<!--
+
 ## APPENDIX A: Cruise Design Forms
 
 Fill out these forms for each new cruise being established, and keep an updated copy in the presale folder.
@@ -410,3 +426,4 @@ Field | Min | Max | Description | Tree Defaults (Sp /P Prod / LD)
 | Additional Notes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 | -----
 |<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+-->
