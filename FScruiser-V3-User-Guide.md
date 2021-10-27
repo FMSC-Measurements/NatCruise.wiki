@@ -16,13 +16,13 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 ***
 
 ## Table of Contents
-[About FScruiser V3](https://github.com/FMSC-Measurements/FScruiser/wiki/FScruiser-V3-User-Guide/_edit#about-fscruiser-v3)
+[About FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#table-of-contents)
 
-[Installation](https://github.com/FMSC-Measurements/FScruiser/wiki/FScruiser-V3-User-Guide/_edit#installation)
+[Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#installation)
 
-[Using FScruiser V3](https://github.com/FMSC-Measurements/FScruiser/wiki/FScruiser-V3-User-Guide/_edit#using-fscruiser-v3)
+[Using FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#using-fscruiser-v3)
 
-[Data Entry](https://github.com/FMSC-Measurements/FScruiser/wiki/FScruiser-V3-User-Guide/_edit#data-entry)
+[Data Entry](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#data-entry)
 
 
 
