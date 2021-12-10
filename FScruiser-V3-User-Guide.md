@@ -47,9 +47,9 @@ etc.
 
 ## Installation
 
-compatible hardware
+FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). While the software is in beta testing it is available from the Google Play Store only with permission granted to the user’s Google account.
 
-google play and accounts
+Once a user is added to the list of beta testers the application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
 file locations on Android
 
@@ -82,6 +82,11 @@ etc.
    * field data audits and warnings
    * add population
    * log data 
+
+## File Management
+Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise Interim desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting Backup Database. Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
+
+It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card.
 
 ## Misc topics for authors to integrate
 
