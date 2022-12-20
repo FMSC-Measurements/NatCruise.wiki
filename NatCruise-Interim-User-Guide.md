@@ -1,4 +1,4 @@
-<!-- # NatCruise Interim User Guide -->
+<!-- # NatCruise User Guide -->
 
 U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC_Round_Logo2.gif" width=60%>
 --: | :--
@@ -90,7 +90,7 @@ Installation files for NatCruise Interim can be obtained from the Forest Managem
 
 ## Using NatCruise
 
-The opening screen for NatCruise contains only a File menu with four options: New Cruise, New Template, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
+The opening screen for NatCruise contains only a File menu with five options: New Cruise, New Template, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
 
 ![Figure 1-NatCruise Opening Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Opening%20Page.png)
 
