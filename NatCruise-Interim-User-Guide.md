@@ -77,7 +77,7 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ***
 
-## About NatCruise Interim
+## About NatCruise 
 
 NatCruise Interim is part of the third generation of software for the U.S. Forest Service’s [National Cruise System](http://www.fs.fed.us/fmsc/measure/cruising/). It is used to establish new sales, customize data entry forms, and modify cruise designs. It is designed to work with the latest versions of Cruise Processing and Cruise Design. NatCruise Interim serves as an intermediate desktop software solution while a server-based cruise management system is developed (anticipated release in fall 2023).
 NatCruise Interim currently supports the cruise methods outlined in the [Timber Cruising Handbook](https://usdagcc.sharepoint.com/sites/fs-orms/orms-directives/Pages/Browse-Directives.aspx) (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, 3P, fixed plot-3P, point-3P, 3P-point, and fixed plot-count.
@@ -94,7 +94,7 @@ The opening screen for NatCruise contains only a File menu with four options: Ne
 
 ![Figure 1-NatCruise Opening Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruise.png)
 
-<p align = "center">Figure 1 - <i>NatCruise Interim Opening Screen</i></p>
+<p align = "center">Figure 1 - <i>NatCruise Opening Screen</i></p>
 
 Once a cruise file is created or an existing cruise file is opened, the best way to fill out information is to move from top to bottom down the left hand menu and from left to right within nested menus (Figure 2).
 
