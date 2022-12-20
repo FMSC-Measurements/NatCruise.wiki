@@ -88,11 +88,11 @@ This document is a work in progress and may be changed frequently.
 Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. The default directory for all cruise files and template files is
 ```C:/users/<username>/Documents/CruiseFiles/```
 
-## Using NatCruise Interim
+## Using NatCruise
 
-The opening screen for NatCruise Interim contains only a File menu with four options: New Cruise, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
+The opening screen for NatCruise contains only a File menu with four options: New Cruise, New Template, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
 
-![Figure 1-NatCruise Interim Opening Screen](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image7.png)
+![Figure 1-NatCruise Opening Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruise.png)
 
 <p align = "center">Figure 1 - <i>NatCruise Interim Opening Screen</i></p>
 
