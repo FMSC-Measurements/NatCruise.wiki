@@ -98,7 +98,7 @@ The opening screen for NatCruise contains only a File menu with five options: Ne
 
 Once a cruise file is created or an existing cruise file is opened, the best way to fill out information is to move from top to bottom down the left hand menu and from left to right within nested menus (Figure 2).
 
-![Figure 2 – nested menus within NatCruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/nested_menus.PNG)
+![Figure 2 – nested menus within NatCruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NestedMenus.PNG)
 
 <p align = "center">Figure 2 – <i>nested menus within NatCruise</i></p>
 
