@@ -92,7 +92,7 @@ Installation files for NatCruise Interim can be obtained from the Forest Managem
 
 The opening screen for NatCruise contains only a File menu with four options: New Cruise, New Template, Open File, Open Recent, and Exit. Version information is found at the top of the window (Figure 1). 
 
-![Figure 1-NatCruise Opening Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruise.png)
+![Figure 1-NatCruise Opening Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Opening%20Page.png)
 
 <p align = "center">Figure 1 - <i>NatCruise Opening Screen</i></p>
 
