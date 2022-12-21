@@ -222,7 +222,7 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 ## Field Data
 
-Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The arrow on the right can be used to pull up specific tree data. (Figure 12)
+Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The arrow on the right can be used to pull up specific tree data (Figure 12).
 
 ![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/FieldData.PNG)
 
@@ -280,7 +280,7 @@ Default fields can be established for each Template, as well as assigning defaul
 
 ## Design Checks
 
-This section should be viewed at the end of creating a cruise to see if anything was missed. Here NatCruise will display error or warning messages to let the user know where there may be a design flaw or mistake. (Figure 18)
+This section should be viewed at the end of creating a cruise to see if anything was missed. Here NatCruise will display error or warning messages to let the user know where there may be a design flaw or mistake (Figure 18).
 
 ![Figure 18 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignChecks.PNG)
 
