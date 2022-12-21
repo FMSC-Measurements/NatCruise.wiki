@@ -274,7 +274,7 @@ Default fields can be established for each Template, as well as assigning defaul
 
 ## Design Checks
 
-![Figure 16 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
+![Figure 16 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignChecks.PNG)
 
 <p align = "center">Figure 16 – <i>Design Checks Messages</i></p>
 
