@@ -174,7 +174,7 @@ Fields can be selected manually, or you can start from a template (see [Design T
 
 ![Figure 8 – Fields Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Fields.PNG)
 
-<p align = "center">Figure 8 – <i>Fields Setup</i></p>
+<p align = "center">Figure 8 – <i>Tree Fields Setup</i></p>
 
 Fields should be added to each stratum as needed for the region where cruising is taking place. For example, Primary Merch Height and Secondary Top DOB are required values for volume equations commonly used in Region 8 but may not be needed elsewhere. If you are unsure of which fields to include, contact your local check cruiser.
 
