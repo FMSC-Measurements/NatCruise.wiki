@@ -218,27 +218,29 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 ## Field Data
 
-![Figure 11 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Subpopulations.PNG)
+Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The arrow on the right can be used to pull up specific tree data. (Figure 12)
 
-<p align = "center">Figure 11 – <i>Field Data</i></p>
+![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/FieldData.PNG)
+
+<p align = "center">Figure 12 – <i>Field Data</i></p>
 
 ## Species
 
-The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 12). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
+The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 13). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
 
-![Figure 12 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image18.png)
+![Figure 13 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image18.png)
 
-<p align = "center">Figure 12 – <i>Species Setup</i></p>
+<p align = "center">Figure 13 – <i>Species Setup</i></p>
 
 ## Audit Rules
 
 Audit rules can be used to test entered tree data. If data violates the Audit Rules a warning will be generated within FS Cruiser V3 as well as within the Cruise Processing program. Errors triggered by audit rules can be suppressed to enable processing, so audit rules like minimum heights can be used even if they may be violated on rare occasions.
 
-To create an audit rule, establish the rule on the left hand side of the screen in the Add Audit Rule area. Choose a Tree Field, and minimum and/or maximum allowed value. A description can also be added for clarity (Figure13).
+To create an audit rule, establish the rule on the left hand side of the screen in the Add Audit Rule area. Choose a Tree Field, and minimum and/or maximum allowed value. A description can also be added for clarity (Figure 14).
 
-![Figure 13 – Audit Rule Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeAuditRule.PNG)
+![Figure 14 – Audit Rule Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeAuditRule.PNG)
 
-<p align = "center">Figure 13 – <i>Audit Rule Setup</i></p>
+<p align = "center">Figure 14 – <i>Audit Rule Setup</i></p>
 
 To apply the audit rule to a Species, Product, and Live/Dead combination, highlight the rule on the left and use the drop down menu on the right in the Add Population To Audit Rule area. Note that ‘Any’ is an option for all three dropdowns. In the event that audit rules conflict with one another, the most specific rule will take precedence (for example, if a rule limits DBH for Sawtimber of Any species to 12.0 inches or greater but another rule limits DBH for Ponderosa Pine Sawtimber to 10.0 – 99.9 inches, a value of 11.0 inches will not produce an error).
 
@@ -246,11 +248,11 @@ To delete an Audit Rule or to delete a Population from an audit rule, highlight 
 
 ## Tree Default Values
 
-The Tree Defaults table displays a list of species code/product combinations present in the Template File. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 14). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
+The Tree Defaults table displays a list of species code/product combinations present in the Template File. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
 
-![Figure 14 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeDefaultValues.PNG)
+![Figure 15 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeDefaultValues.PNG)
 
-<p align = "center">Figure 14 – <i>Tree Default Values setup</i></p>
+<p align = "center">Figure 15 – <i>Tree Default Values setup</i></p>
 
 ## Design Templates
 
@@ -258,32 +260,34 @@ Templates for each cruise method can be edited or new templates can be created u
 
 ### Stratum Template
 
-A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be set for each cruise method. To create a new template, type the code into the box on the left and hit the green “+” button (Figure 15).
+A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be set for each cruise method. To create a new template, type the code into the box on the left and hit the green “+” button (Figure 16).
 
-![Figure 15 – Stratum Template setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignTemplates.PNG)
+![Figure 16 – Stratum Template setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignTemplates.PNG)
 
-<p align = "center">Figure 15 – <i>Stratum Template setup</i></p>
+<p align = "center">Figure 16 – <i>Stratum Template setup</i></p>
 
 ### Tree Fields
 
-Default fields can be established for each Template, as well as assigning default values and either locking or hiding each one. Highlight the desired template on the left to edit the associated fields. Fields can be added and removed using the green “+” or the red “-“ buttons (Figure 16).
+Default fields can be established for each Template, as well as assigning default values and either locking or hiding each one. Highlight the desired template on the left to edit the associated fields. Fields can be added and removed using the green “+” or the red “-“ buttons (Figure 17).
 
-![Figure 16 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
+![Figure 17 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
 
-<p align = "center">Figure 16 – <i>Tree Fields setup</i></p>
+<p align = "center">Figure 17 – <i>Tree Fields setup</i></p>
 
 ## Design Checks
 
-![Figure 16 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignChecks.PNG)
+This section should be viewed at the end of creating a cruise to see if anything was missed. Here NatCruise will display error or warning messages to let the user know where there may be a design flaw or mistake. (Figure 18)
 
-<p align = "center">Figure 16 – <i>Design Checks Messages</i></p>
+![Figure 18 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignChecks.PNG)
+
+<p align = "center">Figure 18 – <i>Design Checks Messages</i></p>
 
 ## Template (.cut) Files
 
 In the current version of NatCruise Interim, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
 
-The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 17). 
+The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 19). 
 
-![Figure 17 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
+![Figure 19 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
 
-<p align = "center">Figure 17 - <i>Template Editor in Cruise Manager</i></p>
+<p align = "center">Figure 19 - <i>Template Editor in Cruise Manager</i></p>
