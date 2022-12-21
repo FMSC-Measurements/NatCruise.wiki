@@ -79,13 +79,13 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ## About NatCruise 
 
-NatCruise Interim is part of the third generation of software for the U.S. Forest Service’s [National Cruise System](http://www.fs.fed.us/fmsc/measure/cruising/). It is used to establish new sales, customize data entry forms, and modify cruise designs. It is designed to work with the latest versions of Cruise Processing and Cruise Design. NatCruise Interim serves as an intermediate desktop software solution while a server-based cruise management system is developed (anticipated release in fall 2023).
+NatCruise is part of the third generation of software for the U.S. Forest Service’s [National Cruise System](http://www.fs.fed.us/fmsc/measure/cruising/). It is used to establish new sales, customize data entry forms, and modify cruise designs. It is designed to work with the latest versions of Cruise Processing and Cruise Design. NatCruise Interim serves as an intermediate desktop software solution while a server-based cruise management system is developed (anticipated release in fall 2023).
 NatCruise Interim currently supports the cruise methods outlined in the [Timber Cruising Handbook](https://usdagcc.sharepoint.com/sites/fs-orms/orms-directives/Pages/Browse-Directives.aspx) (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, 3P, fixed plot-3P, point-3P, 3P-point, and fixed plot-count.
 This document is a work in progress and may be changed frequently.
 
 ## Installation
 
-Installation files for NatCruise Interim can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. The default directory for all cruise files and template files is
+Installation files for NatCruise can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/) for others. The default directory for all cruise files and template files is
 ```C:/users/<username>/Documents/CruiseFiles/```
 
 ## Using NatCruise
@@ -110,11 +110,11 @@ There is no Save option in the File menu because changes are automatically saved
 
 The New Cruise button will launch a Create New Cruise window (Figure 3).
 
-![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image9.png)
+![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruisePage.PNG)
 
 <p align = "center">Figure 3 - <i>Cruise File Creation Prompt</i></p>
 
-The first step in establishing a new cruise is to define the cruise information. At the top of this form, you will be asked to select a Template by using the Browse button. NatCruise Interim accepts both V3 templates (file extension .crz3t) and V2 templates (file extension .cut). The default location for Template files installed with V2 software is ```C:/users/<username>/Documents/CruiseFiles/Templates/``` Template files can also be downloaded [from the FMSC website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php) as a ZIP file. Version 2 Template files can be edited in Cruise Manager (part of the version 2 software suite). Although selecting a Template file is optional, it contains establishment and design information you will have to enter manually if you do not select one.
+The first step in establishing a new cruise is to define the cruise information. At the top of this form, you will be asked to select a Template by using the Browse button. NatCruise accepts both V3 templates (file extension .crz3t) and V2 templates (file extension .cut). The default location for Template files installed with V2 software is ```C:/users/<username>/Documents/CruiseFiles/Templates/``` Template files can also be downloaded [from the FMSC website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php) as a ZIP file. Version 2 Template files can be edited in Cruise Manager (part of the version 2 software suite). Although selecting a Template file is optional, it contains establishment and design information you will have to enter manually if you do not select one.
 
 Once a template has been selected:
 * Enter the Sale Name and Number (usually 5 digits)
