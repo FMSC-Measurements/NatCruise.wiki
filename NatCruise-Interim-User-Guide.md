@@ -62,6 +62,8 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [ - Tree Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#tree-fields)
 
+[Design Checks](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide#design-checks)
+
 [Template (.cut) Files](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#template-cut-files)
 
 [APPENDIX A: Cruise Design Forms](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-Appendix-A:-Cruise-Design-Forms)
