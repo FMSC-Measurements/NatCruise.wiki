@@ -202,7 +202,7 @@ You will establish sample groups, frequencies (if applicable), and subpopulation
 
 Sample Group Details is where you will enter the sample group Code that will be displayed on the tally/plot page in FS Cruiser V3. Code and Primary Product are required fields. In addition, a Description, Secondary Product, Biomass Product, Cut/Leave designation, and Live/Dead Default can be set. If no choices are made, the program will default to Cut and Live (Figure 10). If the sample method selected involves frequency sampling, related field entry will be available (frequency, insurance frequency, sample selector type, big BAF, KZ, etc. depending on cruise method).
 
-![Figure 10 – Sample Group Details page](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image16.png)
+![Figure 10 – Sample Group Details page](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/SampleGroupDetails.PNG)
 
 <p align = "center">Figure 10 – <i>Sample Group Details page</i></p>
 
