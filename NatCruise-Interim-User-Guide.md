@@ -212,7 +212,7 @@ There is a checkbox in this menu for Tally by Species. If checked, trees will be
 
 Use this menu to assign species to the selected Sample Group. Species codes can be selected from the drop down, or a new code can be typed in. Press the green plus button to add the species to the list. The default Live/Dead indicator is determined by the Sample Group default but can be changed after the species code is added. Adding a duplicate of an existing species code will create a copy with the opposite Live/Dead default (Figure 11). The program will not allow more than two replicates of the same species code.
 
-![Figure 11 – Subpopulations setup](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image17.png)
+![Figure 11 – Subpopulations setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Subpopulations.PNG)
 
 <p align = "center">Figure 11 – <i>Subpopulations setup</i></p>
 
