@@ -216,6 +216,12 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 <p align = "center">Figure 11 – <i>Subpopulations setup</i></p>
 
+## Field Data
+
+![Figure 11 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Subpopulations.PNG)
+
+<p align = "center">Figure 11 – <i>Field Data</i></p>
+
 ## Species
 
 The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 12). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
@@ -265,6 +271,12 @@ Default fields can be established for each Template, as well as assigning defaul
 ![Figure 16 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
 
 <p align = "center">Figure 16 – <i>Tree Fields setup</i></p>
+
+## Design Checks
+
+![Figure 16 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
+
+<p align = "center">Figure 16 – <i>Design Checks Messages</i></p>
 
 ## Template (.cut) Files
 
