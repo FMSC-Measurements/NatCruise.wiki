@@ -132,7 +132,7 @@ From this point onwards, the interface does not differ between new sale entry an
 
 The Sale screen shows the Sale Name, Sale Number (usually 5 digits), Region, Forest, and District (2 digits) in editable fields. As in initial setup, Region and Forest are drop-down menus, while the other fields are typed into.
 
-![Figure 4 - Sale level information](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image10.png)
+![Figure 4 - Sale level information](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NestedMenus.PNG)
 
 <p align = "center">Figure 4 - <i>Sale level information</i></p>
 
