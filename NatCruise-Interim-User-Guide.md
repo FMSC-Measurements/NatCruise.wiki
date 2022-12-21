@@ -164,7 +164,7 @@ In NatCruise Interim Strata, Sample Groups, and Sampling Frequency are all set u
 
 To create a new stratum enter a code in the textbox on the left. Optionally, you can apply a Stratum Template by selecting one from the dropdown menu before pressing the green plus sign (Figure 7). If a template is not selected, the cruise method can be set manually. For plot-based cruise methods a field will appear for basal area factor (BAF) or fixed plot size (FPS). Fixed plot size is entered as the inverse of the plot size (e.g. for 1/20th acre plots FPS is 20). The selected template will set up a default list of fields, which can then be modified (see [Fields](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#fields)).
 
-![Figure 7 – Stratum Details and Templates](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image13.png)
+![Figure 7 – Stratum Details and Templates](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Stratum.PNG)
 
 <p align = "center">Figure 7 – <i>Stratum Details and Templates</i></p>
 
