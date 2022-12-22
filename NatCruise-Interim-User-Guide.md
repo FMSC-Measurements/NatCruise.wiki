@@ -114,7 +114,7 @@ There is no Save option in the File menu because changes are automatically saved
 
 The New Cruise button will launch a Create New Cruise window (Figure 3).
 
-![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruisePage.PNG)
+![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/NewCruise.PNG)
 
 <p align = "center">Figure 3 - <i>Cruise File Creation Prompt</i></p>
 
