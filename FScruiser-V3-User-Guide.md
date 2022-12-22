@@ -61,6 +61,8 @@ etc.
 
 Main screen / about form
 
+![Main Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/MainScreen.jpg)
+
 Basic navigation
 
 Settings: behavior, sounds, etc.
@@ -102,3 +104,4 @@ It is recommended that users store cruise files on their devices in the director
 Glossary
 
 Appendices
+***
