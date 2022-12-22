@@ -102,7 +102,7 @@ The opening screen for NatCruise contains a File menu and a Tool menu. The File 
 
 Once a cruise file is created or an existing cruise file is opened, the best way to fill out information is to move from top to bottom down the left hand menu and from left to right within nested menus (Figure 2).
 
-![Figure 2 – nested menus within NatCruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/SaleInfo.PNG)
+![Figure 2 – nested menus within NatCruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/NestedMenus.PNG)
 
 <p align = "center">Figure 2 – <i>nested menus within NatCruise</i></p>
 
@@ -136,7 +136,7 @@ From this point onwards, the interface does not differ between new sale entry an
 
 The Sale screen shows the Sale Name, Sale Number (usually 5 digits), Region, Forest, and District (2 digits) in editable fields. As in initial setup, Region and Forest are drop-down menus, while the other fields are typed into.
 
-![Figure 4 - Sale level information](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/SaleInfo.PNG)
+![Figure 4 - Sale level information](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/NestedMenus.PNG)
 
 <p align = "center">Figure 4 - <i>Sale level information</i></p>
 
