@@ -224,7 +224,7 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The arrow on the right can be used to pull up specific tree data (Figure 12).
 
-![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/FieldData.PNG)
+![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/FieldData.PNG)
 
 <p align = "center">Figure 12 – <i>Field Data</i></p>
 
