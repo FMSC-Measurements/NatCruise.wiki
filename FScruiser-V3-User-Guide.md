@@ -51,7 +51,7 @@ FSCruiser V3 is designed to be compatible with Android Operating systems, and cu
 
 To install FScruiser V3 open the google play store on tablet/device. In the search bar at the top of the screen type `fscruiser`.  Once navigated to the applications page select `install` to download app. Once downloaded select `open` to run the application. 
 
-![Figure 1-Google Play Store](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg)
+<p align="center"><img width="500" height="400" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
 
 <p align = "center">Figure 1 - <i>Google Play Store</i></p>
 
@@ -65,9 +65,11 @@ etc.
 
 ## Using FScruiser V3
 
-Main screen / about form
+Main Screen
 
-![Figure 2-Home Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png)
+The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from NatCruise.
+
+<p align="center"><img width="500" height="300" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
 <p align = "center">Figure 2 - <i>FSCruiser Main Screen</i></p>
 
