@@ -57,7 +57,18 @@ To install FScruiser V3 open the google play store on tablet/device. In the sear
 
 Once a user is added to the list of beta testers the application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
-file locations on Android
+### Locating files on Android
+
+To locate cruise files on the Android device follow these Steps:
+1. 
+2.  
+3. 
+
+
+
+
+
+
 
 desktop icon / multitasking
 
