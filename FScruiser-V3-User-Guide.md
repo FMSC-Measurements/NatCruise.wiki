@@ -72,7 +72,7 @@ To locate cruise files on the Android device:
 
 ## Using FScruiser V3
 
-Main Screen
+### Main Screen
 
 The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from NatCruise.
 
@@ -80,7 +80,15 @@ The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click
 
 <p align = "center">Figure 2 - <i>FSCruiser Main Screen</i></p>
 
-Basic navigation
+### Basic navigation
+
+Downloading Cruise Files
+
+FSCruiser V3 can access the cruise file folder on the Android's internal storage. Select **Select Cruise** on the Main Screen to access the storage.
+
+<p align="center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p>
+
+<p align = "center">Figure 3 - <i>Import Screen</i></p>
 
 Settings: behavior, sounds, etc.
 
