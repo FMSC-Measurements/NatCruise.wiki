@@ -146,7 +146,7 @@ The Cruise screen shows the Cruise Number, Purpose, Unit of Measure, and a Remar
 
 > This screen was added to NatCruise Interim in anticipation of a future release which will allow for multiple cruises (e.g. Recon, Timber Sale, and Check Cruise) to be stored within one Sale-level file.
 
-![Figure 5 – Cruise level information ](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/CruiseInformation.PNG)
+![Figure 5 – Cruise level information ](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/CruiseInfo.PNG)
 
 <p align = "center">Figure 5 – <i>Cruise level information</i></p>
 
