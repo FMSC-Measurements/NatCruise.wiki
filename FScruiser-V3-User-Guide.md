@@ -49,6 +49,8 @@ etc.
 
 FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). While the software is in beta testing it is available from the Google Play Store only with permission granted to the user’s Google account.
 
+To install FScruiser V3 open the google play store on tablet/device. In the search bar at the top of the screen type `fscruiser`.  Once navigated to the applications page select `install` to download app. Once downloaded select `open` to run the application. 
+
 ![Figure 1-Google Play Store](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg)
 
 <p align = "center">Figure 1 - <i>Google Play Store</i></p>
