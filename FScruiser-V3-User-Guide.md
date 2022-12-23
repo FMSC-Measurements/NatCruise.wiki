@@ -60,15 +60,15 @@ Once a user is added to the list of beta testers the application can be found in
 ### Locating files on Android
 
 To locate cruise files on the Android device follow these Steps:
-1. 
-2.  
-3. 
 
+1. Select `Samsung` box from apps page.
+<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
 
+2. Select `My Files` to open storage.
+<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
 
-
-
-
+3. Select `Internal Storage` to access cruise files. 
+<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
 desktop icon / multitasking
 
@@ -80,7 +80,7 @@ Main Screen
 
 The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from NatCruise.
 
-<p align="center"><img width="500" height="300" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
+<p align="center"><img width="500" height="350" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
 <p align = "center">Figure 2 - <i>FSCruiser Main Screen</i></p>
 
