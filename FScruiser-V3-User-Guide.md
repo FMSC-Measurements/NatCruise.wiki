@@ -61,7 +61,7 @@ etc.
 
 Main screen / about form
 
-![Figure 1-Main Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Main%20Screen.PNG)
+![Figure 1-Main Screen]
 
 <p align = "center">Figure 1 - <i>FSCruiser Main Screen</i></p>
 
