@@ -232,7 +232,7 @@ Once data is collected in the field it can be viewed in this section. The data c
 
 The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 13). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
 
-![Figure 13 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeSpecies.PNG)
+![Figure 13 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/Species.PNG)
 
 <p align = "center">Figure 13 – <i>Species Setup</i></p>
 
