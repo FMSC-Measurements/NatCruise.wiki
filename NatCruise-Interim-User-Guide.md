@@ -242,7 +242,7 @@ Audit rules can be used to test entered tree data. If data violates the Audit Ru
 
 To create an audit rule, establish the rule on the left hand side of the screen in the Add Audit Rule area. Choose a Tree Field, and minimum and/or maximum allowed value. A description can also be added for clarity (Figure 14).
 
-![Figure 14 – Audit Rule Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeAuditRule.PNG)
+![Figure 14 – Audit Rule Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/AuditRules.PNG)
 
 <p align = "center">Figure 14 – <i>Audit Rule Setup</i></p>
 
