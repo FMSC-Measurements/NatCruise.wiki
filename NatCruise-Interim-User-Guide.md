@@ -154,7 +154,7 @@ The Cruise screen shows the Cruise Number, Purpose, Unit of Measure, and a Remar
 
 The next step is to enter the Unit-level information. To begin, enter an alphanumeric unit code into the box in the top left next to the green plus sign. Press the green plus sign to add the unit to the file; to delete a unit, highlight it in the menu on the left and press the red minus button (Figure 6).
 
-![Figure 6 - Unit Information/add a unit](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/MarkedUnits.PNG)
+![Figure 6 - Unit Information/add a unit](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/UnitInfo.PNG)
 
 <p align = "center">Figure 6 - <i>Unit Information/add a unit</i></p>
 
