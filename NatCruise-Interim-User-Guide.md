@@ -274,7 +274,7 @@ A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be
 
 Default fields can be established for each Template, as well as assigning default values and either locking or hiding each one. Highlight the desired template on the left to edit the associated fields. Fields can be added and removed using the green “+” or the red “-“ buttons (Figure 17).
 
-![Figure 17 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/StratumTreeFields.PNG)
+![Figure 17 – Tree Fields setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/StratumFields.PNG)
 
 <p align = "center">Figure 17 – <i>Tree Fields setup</i></p>
 
