@@ -194,7 +194,7 @@ Hidden fields can be used when a field is needed for data processing but won’t
 
 Select the desired Stratum from the list on the left and check the boxes for the corresponding Cutting Units. All units can be selected by using the Select All button, and all selections can be cleared by using the Clear All button (Figure 9).
 
-![Figure 9 – Stratum Cutting Units setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/CuttingUnits.PNG)
+![Figure 9 – Stratum Cutting Units setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/CuttingUnits.PNG)
 
 <p align = "center">Figure 9 – <i>Stratum Cutting Units setup</i></p>
 
