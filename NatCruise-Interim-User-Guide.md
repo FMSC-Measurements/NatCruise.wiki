@@ -176,7 +176,7 @@ To create a new stratum enter a code in the textbox on the left. Optionally, you
 
 Fields can be selected manually, or you can start from a template (see [Design Templates](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide/#design-templates)). A Default Value can be assigned to each field, and the field can be either locked or hidden. To rearrange the fields select one from the list and use the Move Up and Move Down buttons (Figure 8). Changes are applied to the Stratum highlighted on the left.
 
-![Figure 8 – Fields Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/Fields.PNG)
+![Figure 8 – Fields Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/StratumFields.PNG)
 
 <p align = "center">Figure 8 – <i>Tree Fields Setup</i></p>
 
