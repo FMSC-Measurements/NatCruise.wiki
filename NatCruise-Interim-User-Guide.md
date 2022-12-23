@@ -282,7 +282,7 @@ Default fields can be established for each Template, as well as assigning defaul
 
 This section should be viewed at the end of creating a cruise to see if anything was missed. Here NatCruise will display error or warning messages to let the user know where there may be a design flaw or mistake (Figure 18).
 
-![Figure 18 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignChecks.PNG)
+![Figure 18 – Design Checks](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/DesignChecks.PNG)
 
 <p align = "center">Figure 18 – <i>Design Checks Messages</i></p>
 
