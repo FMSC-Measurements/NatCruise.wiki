@@ -266,7 +266,7 @@ Templates for each cruise method can be edited or new templates can be created u
 
 A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be set for each cruise method. To create a new template, type the code into the box on the left and hit the green “+” button (Figure 16).
 
-![Figure 16 – Stratum Template setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/DesignTemplates.PNG)
+![Figure 16 – Stratum Template setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/DesignTemplates.PNG)
 
 <p align = "center">Figure 16 – <i>Stratum Template setup</i></p>
 
