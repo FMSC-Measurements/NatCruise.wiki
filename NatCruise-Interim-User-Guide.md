@@ -254,7 +254,7 @@ To delete an Audit Rule or to delete a Population from an audit rule, highlight 
 
 The Tree Defaults table displays a list of species code/product combinations present in the Template File. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
 
-![Figure 15 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/TreeDefaultValues.PNG)
+![Figure 15 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/TreeDefault.PNG)
 
 <p align = "center">Figure 15 – <i>Tree Default Values setup</i></p>
 
