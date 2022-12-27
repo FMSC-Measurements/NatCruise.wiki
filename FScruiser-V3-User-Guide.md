@@ -84,12 +84,15 @@ The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click
 
 Downloading Cruise Files
 
-FSCruiser V3 can access the cruise file folder on the Android's internal storage. Select **Select Cruise** on the Main Screen to access the storage.
+FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select **Select Cruise** on the Main Screen to access the storage.
 
 <p align="center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p>
 
 <p align = "center">Figure 3 - <i>Import Screen</i></p>
 
+<p align = "center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG></p>
+
+<p align = "center">Figure 4 - <i>Browse Screen</i></p>
 Settings: behavior, sounds, etc.
 
 cruiser initials
