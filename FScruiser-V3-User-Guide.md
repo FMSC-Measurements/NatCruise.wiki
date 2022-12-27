@@ -88,17 +88,9 @@ Downloading Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select `select Cruise` on the Main Screen to access the storage.
 
-<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p> 
-
-Figure 3 - <i>Import Screen</i></p>
-
-<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG></p>
-
-Figure 4 - <i>Browse Screen</i></p>
-
-<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCruise.jpg></p>
-
-figure 5 - <i>Select Cruise</i></p>
+|Initial Import Screen|Browse Screen|Select Cruise|
+|:-:|:-:|:-:|
+![initial Import Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG)|![Browse Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG)|![Select Cruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseBrowse.PNG)|
 
 <img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeImport.jpg></p>
 
