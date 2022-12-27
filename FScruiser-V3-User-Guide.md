@@ -70,7 +70,7 @@ To locate cruise files on the Android device:
 3. Select `Internal Storage` to access files. 
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
-To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder` (Figure 4).
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`.
 
 ## Using FScruiser V3
 
@@ -86,7 +86,7 @@ Figure 2 - <i>FSCruiser Main Screen</i></p>
 
 Downloading Cruise Files
 
-FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select **Select Cruise** on the Main Screen to access the storage.
+FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select `select Cruise` on the Main Screen to access the storage.
 
 <img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p> 
 
@@ -106,7 +106,9 @@ Figure 6 -
 
 <img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseOptionPag.jpg></P>
 
-Figure 7 - 
+Figure 7 - <i>Cruise Options Page</i></p>
+
+This page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
 Settings: behavior, sounds, etc.
 
