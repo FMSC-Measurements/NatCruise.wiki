@@ -94,6 +94,10 @@ FSCruiser V3 has access to the cruise file folder on the Android's internal stor
 
 <p align = "center">Figure 4 - <i>Browse Screen</i></p>
 
+<p align="center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCruise.jpg></p>
+
+<p align="center">figure 5 - <i>Select Cruise</i></p>
+
 Settings: behavior, sounds, etc.
 
 cruiser initials
