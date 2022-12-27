@@ -67,8 +67,10 @@ To locate cruise files on the Android device:
 2. Select `My Files` to open storage.
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
 
-3. Select `Internal Storage` to access cruise files. 
+3. Select `Internal Storage` to access files. 
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
+
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder` (Figure 4).
 
 ## Using FScruiser V3
 
