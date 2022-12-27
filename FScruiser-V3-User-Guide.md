@@ -62,13 +62,13 @@ Once a user is added to the list of beta testers the application can be found in
 To locate cruise files on the Android device:
 
 1. Select `Samsung` box from apps page (top left corner).
-<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
 
 2. Select `My Files` to open storage.
-<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
 
 3. Select `Internal Storage` to access cruise files. 
-<p align="left"><img width="40%" height="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
 ## Using FScruiser V3
 
@@ -76,9 +76,9 @@ To locate cruise files on the Android device:
 
 The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from NatCruise.
 
-<p align="center"><img width="500" height="350" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
+<img width="500" height="350" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
-<p align = "center">Figure 2 - <i>FSCruiser Main Screen</i></p>
+Figure 2 - <i>FSCruiser Main Screen</i></p>
 
 ### Basic navigation
 
@@ -86,17 +86,25 @@ Downloading Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select **Select Cruise** on the Main Screen to access the storage.
 
-<p align="center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p> 
+<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG></p> 
 
-<p align = "Center">Figure 3 - <i>Import Screen</i></p>
+Figure 3 - <i>Import Screen</i></p>
 
-<p align = "center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG></p>
+<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG></p>
 
-<p align = "center">Figure 4 - <i>Browse Screen</i></p>
+Figure 4 - <i>Browse Screen</i></p>
 
-<p align="center"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCruise.jpg></p>
+<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCruise.jpg></p>
 
-<p align="center">figure 5 - <i>Select Cruise</i></p>
+figure 5 - <i>Select Cruise</i></p>
+
+<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeImport.jpg></p>
+
+Figure 6 -
+
+<img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseOptionPag.jpg></P>
+
+Figure 7 - 
 
 Settings: behavior, sounds, etc.
 
