@@ -60,8 +60,7 @@ Once a user is added to the list of beta testers the application can be found in
 ### Locating files on Android
 
 To locate cruise files on the Android device:
-|Select `Samsung` box|Select `My Files`|Select `Internal Storage`|
-|:-:|:-:|:-:|
+
 1. Select `Samsung` box from apps page (top left corner).
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
 
