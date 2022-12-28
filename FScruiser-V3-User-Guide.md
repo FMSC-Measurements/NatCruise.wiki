@@ -22,9 +22,11 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Using FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#using-fscruiser-v3)
 
+[Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
+
 [Data Entry](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#data-entry)
 
-
+[Navigating Cruise File](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#navigation-with-cruise-file)
 
 ***
 
