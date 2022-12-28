@@ -103,6 +103,16 @@ To access the cruise file on the device begin with selecting `Import`. Next, Sel
 
 Once at the Return Screen select the cruise file and clock `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
+### Navigation with Cruise File
+
+<img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
+
+Figure - <i>Select Cutting Units</i>
+
+<img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
+
+Figure - <i>Cutting Units</i>
+
 Settings: behavior, sounds, etc.
 
 cruiser initials
