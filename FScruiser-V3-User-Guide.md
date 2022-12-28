@@ -109,6 +109,8 @@ Once at the Return Screen select the cruise file and clock `Import`. On the `Sel
 
 Figure - <i>Select Cutting Units</i>
 
+To pull up the `Cuttings Unit` page select the `Select Cutting Units`
+
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
 Figure - <i>Cutting Units</i>
