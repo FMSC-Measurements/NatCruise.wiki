@@ -105,6 +105,8 @@ Once at the Return Screen select the cruise file and clock `Import`. On the `Sel
 
 ### Navigation with Cruise File
 
+The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit. The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
+
 <img width="60%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
 Figure - <i>Select Cutting Units</i>
