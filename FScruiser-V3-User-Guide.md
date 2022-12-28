@@ -94,7 +94,7 @@ FSCruiser V3 has access to the cruise file folder on the Android's internal stor
 ![initial Import Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG)|![Browse Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG)|![Select Cruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseBrowse.PNG)|
 
 
-To access the cruise file on the device begin with selecting `Import`. Next, Select `Browse'. Then Choose desired file. Once the file is selected FSCruiser will take you to the `Return Screen`.
+To access the cruise file on the device begin with selecting `Import`. Next, Select `Browse`. Then Choose desired file. Once the file is selected FSCruiser will take you to the `Return Screen`.
 
 
 |Return Screen|Final Import|Cruise Options|
