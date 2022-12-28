@@ -109,13 +109,13 @@ Once at the Return Screen select the cruise file and clock `Import`. On the `Sel
 
 The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit. The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
 
-<img width="60%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
+<img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
 Figure - <i>Select Cutting Units</i>
 
 To pull up the `Cuttings Unit` page select the `Select Cutting Units`
 
-<img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
 Figure - <i>Cutting Units</i>
 
@@ -124,6 +124,16 @@ Figure - <i>Cutting Units</i>
 This page displays the Cutting Unit Code and Description.
 
 ### Plots
+Depending on the cruise method for the selected cutting unit FSCruiser V3's home page will appear different.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
+
+Figure - <i>Tally Home Screen</p>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
+
+Figure - <i>Plots Home Screen</p>
+
 
 ### Tally
 
