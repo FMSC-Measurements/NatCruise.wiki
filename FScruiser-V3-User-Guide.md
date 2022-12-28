@@ -86,7 +86,7 @@ Figure 2 - <i>FSCruiser Main Screen</i></p>
 
 ### Basic navigation
 
-Downloading Cruise Files
+### Downloading Cruise Files on to FSCruiser V3
 
 FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select `select Cruise` on the Main Screen to access the storage.
 
@@ -136,6 +136,18 @@ Figure - <i>Plots Home Screen</p>
 
 
 ### Tally
+
+On this page the user is able to tally the trees in the selected strata. The green tally buttons at the bottom of the screen have four different sets of characters. From left to right the characters are Stratum, Sample Group, Species, and Live/Dead. When the three vertical dots are selected it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency. This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees.
+
+When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
+
+Figure - <i>Tally Page</i>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
+
+Figure - <i>Edit Tree Count</i>
 
 ### Trees
 
