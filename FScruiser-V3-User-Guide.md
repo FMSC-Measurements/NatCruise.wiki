@@ -98,7 +98,7 @@ To access the cruise file on the device begin with selecting `Import`. Next, Sel
 
 |Return Screen|Final Import|Cruise Options|
 |:-:|:-:|:-:|
-![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseOrange.PNG)|![Cruise Options](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG)|![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Finalimport.PNG)|
+![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseOrange.PNG)|![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Finalimport.PNG)|![Cruise Options](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG)|
 
 
 The `Cruise Option` page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
