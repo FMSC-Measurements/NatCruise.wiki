@@ -105,7 +105,7 @@ Once at the Return Screen select the cruise file and clock `Import`. On the `Sel
 
 ### Navigation with Cruise File
 
-<img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
+<img width="60%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
 Figure - <i>Select Cutting Units</i>
 
