@@ -117,6 +117,18 @@ To pull up the `Cuttings Unit` page select the `Select Cutting Units`
 
 Figure - <i>Cutting Units</i>
 
+### Cutting Unit Info
+
+This page displays the Cutting Unit Code and Description.
+
+### Plots
+
+### Tally
+
+### Trees
+
+### Plot Trees
+
 Settings: behavior, sounds, etc.
 
 cruiser initials
