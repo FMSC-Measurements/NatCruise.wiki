@@ -125,13 +125,35 @@ This page displays the Cutting Unit Code and Description.
 
 ### Plot Based Cruise Methods
 
-Depending on the cruise method for the selected cutting unit FSCruiser V3's home page will appear different.
-
+FSCruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure ).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
 Figure - <i>Plots Home Screen</p>
 
+The `Plots` page displays the plots for the selected cutting unit <i>Figure</i>. To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page <i>Figure</i>. By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plots.PNG></p>
+
+Figure - <i>Plots</i>
+
+The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit. The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot.PNG></p>
+
+Figure - <i>Edit Plot</i>
+
+The individual plot page gives the user full access to data entry. Initially the drop down box at the top of screen will not appear. To engage this feature select one of the trees. This box gives the user the ability to enter the measurements for this specific tree. For more detailed data entry select the `EDIT` button. For cruises with logs select the `LOGS` button to open the logs entry page. To close the drop down page select the `HIDE` option. The `PREV` and `NEXT` buttons at the top of the box will the previous or next tree on the list. 
+
+The green rectangles at the bottom of the plot entry sheet displays the trees that were entered into the cruise file from National Cruise Systems. Each box displays the Stratum, Sample Group, Species, and Live/Dead. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plotsdropdown.PNG></p>
+
+Figure - <i>Plot One</i>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlotTreesPage.PNG></p>
+
+Figure - <i>Plot Trees</i>
 
 ### Tree Based Cruise Methods
 
