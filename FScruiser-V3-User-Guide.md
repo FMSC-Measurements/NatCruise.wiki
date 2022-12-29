@@ -158,6 +158,11 @@ The green rectangles at the bottom of the plot entry sheet displays the trees th
 
 Figure - <i>Plot One</i>
 
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tree%235.PNG></p>
+
+Figure - <i>Edit Tree #</i>
+
+
 The `Plot Tree` page is useful as the user can see all the trees from every plot in one place. This page can be navigated to from the Plots Main Screen (Figure). The option `Only Trees With Errors` will show trees that have error messages. To edit a tree first select the desired tree row then select the green edit symbol in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlotTreesPage.PNG></p>
@@ -181,6 +186,8 @@ When a tree is tallied it will appear at the top of the screen and the counter o
 <img width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
 
 <p align = "left">Figure - <i>Edit Tree Count</i></p>
+
+FSCruiser V3 will indicate an `Insurance` tree by audible noise and the tree row will be highlighted purple.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
 
