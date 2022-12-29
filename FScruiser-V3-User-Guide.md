@@ -173,6 +173,12 @@ When a tree is tallied it will appear at the top of the screen and the counter o
 <p align = "left">Figure - <i>Tally Page</i></p> 
 <p align = "center">Figure - <i>Edit Tree Count</i></p>
 
+The `Trees` page for Tree Based Methods look slightly different than Plot Based. This page allows the user to view all measured trees from the cutting unit. At the bottom of the page the user can add measure trees using the orange `+` button. To edit trees select the edit button on the bottom left corner of the screen. To delete measure trees select the desired tree row and press `DELETE`.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/TallyTreesCount.PNG></p>
+
+Figure - <i>Tally Trees Page</i>
+
 ### Trees
 
 ### Plot Trees
