@@ -179,10 +179,6 @@ The `Trees` page for Tree Based Methods look slightly different than Plot Based.
 
 Figure - <i>Tally Trees Page</i>
 
-### Trees
-
-### Plot Trees
-
 ### Logs
 
 Settings: behavior, sounds, etc.
