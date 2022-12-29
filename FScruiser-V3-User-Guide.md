@@ -141,13 +141,10 @@ On this page the user is able to tally the trees in the selected strata. The gre
 
 When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
 
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
+<img align="left" width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p><img align="center" width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
 
-Figure - <i>Tally Page</i>
-
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
-
-Figure - <i>Edit Tree Count</i>
+***
+<p align = "left">Figure - <i>Tally Page</i></p> <p align = "center">Figure - <i>Edit Tree Count</i></p>
 
 ### Trees
 
