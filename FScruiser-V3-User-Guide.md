@@ -151,6 +151,8 @@ The green rectangles at the bottom of the plot entry sheet displays the trees th
 
 Figure - <i>Plot One</i>
 
+The `Plot Tree` page is useful as the user can see all the trees from every plot in one place. This page can be navigated to from the Plots Main Screen (Figure). The option `Only Trees With Errors` will show trees that have error messages. To edit a tree first select the desired tree row then select the green edit symbol in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner.
+
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlotTreesPage.PNG></p>
 
 Figure - <i>Plot Trees</i>
