@@ -158,6 +158,8 @@ The green rectangles at the bottom of the plot entry sheet displays the trees th
 
 Figure - <i>Plot One</i>
 
+The tree edit page allows the the user to fully edit the tree selected. On this screen you can edit: Tree #, Stratum, Sample Group, Species, Live/Dead, Initials, Count/Measure, and desired tree measurements.
+
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tree%235.PNG></p>
 
 Figure - <i>Edit Tree #</i>
