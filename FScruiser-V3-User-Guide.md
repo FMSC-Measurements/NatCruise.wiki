@@ -123,19 +123,21 @@ Figure - <i>Cutting Units</i>
 
 This page displays the Cutting Unit Code and Description.
 
-### Plots
+### Plot Based Cruise Methods
+
 Depending on the cruise method for the selected cutting unit FSCruiser V3's home page will appear different.
 
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
-
-Figure - <i>Tally Home Screen</p>
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
 Figure - <i>Plots Home Screen</p>
 
 
-### Tally
+### Tree Based Cruise Methods
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
+
+Figure - <i>Tally Home Screen</p>
 
 On this page the user is able to tally the trees in the selected strata. The green tally buttons at the bottom of the screen have four different sets of characters. From left to right the characters are Stratum, Sample Group, Species, and Live/Dead. When the three vertical dots are selected it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency. This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees.
 
