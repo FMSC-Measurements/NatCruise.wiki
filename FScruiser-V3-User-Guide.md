@@ -61,7 +61,7 @@ Once a user is added to the list of beta testers the application can be found in
 
 ### Locating files on Android
 
-To locate cruise files on the Android device:
+Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android device that can store the cruise file. This can be done with the tablet attached to a computer or laptop with a USB connection. A folder can also be created on the Android device by using the following steps:
 
 1. Select `Samsung` box from apps page (top left corner).
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
@@ -72,7 +72,7 @@ To locate cruise files on the Android device:
 3. Select `Internal Storage` to access files. 
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
-To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`.
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This is where all the cruise files can be stored on the device.
 
 ## Using FScruiser V3
 
