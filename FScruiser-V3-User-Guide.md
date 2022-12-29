@@ -143,8 +143,9 @@ When a tree is tallied it will appear at the top of the screen and the counter o
 
 <img align="left" width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p><img align="center" width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
 
-***
-<p align = "left">Figure - <i>Tally Page</i></p> <p align = "center">Figure - <i>Edit Tree Count</i></p>
+
+<p align = "left">Figure - <i>Tally Page</i></p> 
+<p align = "center">Figure - <i>Edit Tree Count</i></p>
 
 ### Trees
 
