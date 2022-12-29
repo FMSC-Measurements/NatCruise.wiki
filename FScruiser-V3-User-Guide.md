@@ -153,6 +153,8 @@ Figure - <i>Edit Tree Count</i>
 
 ### Plot Trees
 
+### Logs
+
 Settings: behavior, sounds, etc.
 
 cruiser initials
