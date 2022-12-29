@@ -174,11 +174,17 @@ On this page the user is able to tally the trees in the selected strata. The gre
 
 When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
 
-<img align="left" width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p><img align="center" width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
-
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
 
 <p align = "left">Figure - <i>Tally Page</i></p> 
-<p align = "center">Figure - <i>Edit Tree Count</i></p>
+
+<img width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
+
+<p align = "left">Figure - <i>Edit Tree Count</i></p>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
+
+<p align = "left">Figure - <i>Insurance Tree</i></p>
 
 The `Trees` page for Tree Based Methods look slightly different than Plot Based. This page allows the user to view all measured trees from the cutting unit. At the bottom of the page the user can add measure trees using the orange `+` button. To edit trees select the edit button on the bottom left corner of the screen. To delete measure trees select the desired tree row and press `DELETE`.
 
