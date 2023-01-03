@@ -203,6 +203,20 @@ Figure - <i>Tally Trees Page</i>
 
 ### Logs
 
+On the Tree Edit screen select `Logs` to get to the log entry page (Figure). On this screen the user is able to input logs by select the orange `+` symbol at the bottom of the page. To edit the logs select the log row to open the page for the individual log.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogPage.PNG></p>
+
+Figure - <i>Logs Page</i>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogEditPage.PNG></p>
+
+Figure - <i>Log Edit</i>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogGradeSelect.PNG></p>
+
+Figure - <i>Log Grade Select</i>
+
 Settings: behavior, sounds, etc.
 
 cruiser initials
