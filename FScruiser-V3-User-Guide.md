@@ -128,7 +128,11 @@ Figure - <i>Cutting Units</i>
 
 ### Cutting Unit Info
 
-This page displays the Cutting Unit Code and Description.
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CuttingUnitInfo.PNG></p>
+
+Figure - <i>Cutting Unit Info</i>
+
+This page displays the Cutting Unit Code, Description, and any Remarks for the user.
 
 ### Plot Based Cruise Methods
 
