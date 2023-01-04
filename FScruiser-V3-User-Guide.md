@@ -30,11 +30,11 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ***
 
-## About FScruiser V3
+## About FSCruiser V3
 
-FScruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FScruiser V3 is designed to operate on the Android operating systems.
+FSCruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FSCruiser V3 is designed to operate on the Android operating systems.
 
-FScruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, classical 3P, fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
+FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, classical 3P, fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
 
 
 Notes/reminders for writer:
@@ -61,7 +61,7 @@ The application can be found in the Google Play Store by searching for FSCruiser
 
 ### Locating files on Android
 
-Before using FScruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
+Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
 
 1. Select `Samsung` box from apps page (top left corner).
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
@@ -72,21 +72,21 @@ Before using FScruiser V3 in the field the user must ensure there is a folder on
 3. Select `Internal Storage` to access files. 
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
-To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This folder is where the user can put cruise files. This folder can be accessed by FScruiser when importing the cruise file.
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This folder is where the user can put cruise files. This folder can be accessed by FSCruiser when importing the cruise file.
 
-## Using FScruiser V3
+## Using FSCruiser V3
 
 ### Main Screen
 
-The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from NatCruise.
+The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from National Cruise System.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
 Figure 2 - <i>FSCruiser Main Screen</i></p>
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure).
 
-<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitingDistance.PNG></p>
+<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
 
 Figure - <i>Limiting Distance</i>
 
@@ -95,22 +95,24 @@ Figure - <i>Limiting Distance</i>
 
 ### Downloading Cruise Files on to FSCruiser V3
 
-FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `select Cruise` on the Main Screen to access the storage. To import a cruise file follow the images below left to right.
+FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Main Screen to access the storage.
+1. First Select `Import`
+2. Then Select `Browse`
+3. Choose desired cruise file
+4. Select cruise file and hit `Import`
+5. Select the cruise file a final time
+6. Finally select `Open`
 
 |Initial Import|Browse Selection|Select Cruise|
 |:-:|:-:|:-:|
 ![initial Import Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Import.PNG)|![Browse Screen](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseFull.PNG)|![Select Cruise](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseBrowse.PNG)|
 
-
-To access the cruise file on the device begin with selecting `Import`. Next, Select `Browse`. Then Choose desired file. Once the file is selected FSCruiser will take you to the `Return Screen`.
-
-
 |Return Screen|Select Sale|Select Cruise|
 |:-:|:-:|:-:|
 ![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseOrange.PNG)|![Final Import](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Finalimport.PNG)|![Cruise Options](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG)|
 
-
 Once at the Return Screen select the cruise file and clock `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
+
 
 ### Navigation with Cruise File
 
@@ -136,7 +138,7 @@ This page displays the Cutting Unit Code, Description, and any Remarks for the u
 
 ### Plot Based Cruise Methods
 
-FSCruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure ).
+FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure ).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
@@ -148,7 +150,7 @@ The `Plots` page displays the plots for the selected cutting unit <i>Figure</i>.
 
 Figure - <i>Plots</i>
 
-The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit. The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. 
+The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit. The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
