@@ -233,6 +233,14 @@ etc.
 
 ## Data Entry
 
+### 3P
+
+When conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree.  
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PKPI.PNG></p>
+
+Figure - <i>KPI Entry</i>
+
    * tree-based methods (examples of each w/ screen shots: 100, STR, 3P, S3P)
       * the tally ledger
       * insurance trees
