@@ -51,17 +51,17 @@ etc.
 
 FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). While the software is in beta testing it is available from the Google Play Store only with permission granted to the user’s Google account.
 
-To install FScruiser V3 open the google play store on tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `open` to run the application. 
+To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `Open` to run the application. 
 
 <p align="center"><img width="50%" height="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
 
 <p align = "center">Figure 1 - <i>Google Play Store</i></p>
 
-Once a user is added to the list of beta testers the application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
+The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
 ### Locating files on Android
 
-Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android device that can store the cruise file. This can be done with the tablet attached to a computer or laptop with a USB connection. A folder can also be created on the Android device by using the following steps:
+Before using FScruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
 
 1. Select `Samsung` box from apps page (top left corner).
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
@@ -72,7 +72,7 @@ Before using FSCruiser V3 in the field the user must ensure there is a folder on
 3. Select `Internal Storage` to access files. 
 <p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
 
-To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This is where all the cruise files can be stored on the device.
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This folder is where the user can put cruise files. This folder can be accessed by FScruiser when importing the cruise file.
 
 ## Using FScruiser V3
 
@@ -84,7 +84,7 @@ The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click
 
 Figure 2 - <i>FSCruiser Main Screen</i></p>
 
-The Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitingDistance.PNG></p>
 
@@ -95,7 +95,7 @@ Figure - <i>Limiting Distance</i>
 
 ### Downloading Cruise Files on to FSCruiser V3
 
-FSCruiser V3 has access to the cruise file folder on the Android's internal storage. Select `select Cruise` on the Main Screen to access the storage.
+FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `select Cruise` on the Main Screen to access the storage. To import a cruise file follow the images below left to right.
 
 |Initial Import|Browse Selection|Select Cruise|
 |:-:|:-:|:-:|
