@@ -20,7 +20,11 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#installation)
 
+[Locating Files on Android Device](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android)
+
 [Using FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#using-fscruiser-v3)
+
+[Importing Cruise Files](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#basic-navigation)
 
 [Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
 
@@ -93,7 +97,7 @@ Figure - <i>Limiting Distance</i>
 
 ### Basic navigation
 
-### Downloading Cruise Files on to FSCruiser V3
+### Importing Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Main Screen to access the storage.
 1. First Select `Import`
