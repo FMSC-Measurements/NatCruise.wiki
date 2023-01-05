@@ -28,6 +28,12 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
 
+[Plot Based Cruise Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#plot-based-cruise-methods)
+
+[Tree Based Cruise Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#tree-based-cruise-methods)
+
+[Log Data](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#log-data)
+
 [Data Entry](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#data-entry)
 
 [Navigating Cruise File](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#navigation-with-cruise-file)
@@ -211,7 +217,7 @@ The `Trees` page for Tree Based Methods look slightly different than Plot Based.
 
 Figure - <i>Tally Trees Page</i>
 
-### Logs
+### Log Data
 
 On the Tree Edit screen select `Logs` to get to the log entry page (Figure). On this screen the user is able to input logs by select the orange `+` symbol at the bottom of the page. To edit the logs select the log row to open the page for the individual log.
 
