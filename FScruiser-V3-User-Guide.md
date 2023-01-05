@@ -246,6 +246,14 @@ etc.
 
 When conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree. Type in the desired KPI then select `OK` to tally tree.
 
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/F3PKPI.PNG></p>
+
+Figure - <i>3P Plots</i>
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PTally.PNG></p>
+
+Figure - <i>3P Tally</i>
+
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PKPI.PNG></p>
 
 Figure - <i>KPI Entry</i>
