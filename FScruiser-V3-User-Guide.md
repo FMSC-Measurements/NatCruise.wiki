@@ -102,9 +102,6 @@ The `Utilities` option has the Limiting Distance Calculator tool allows the user
 
 Figure - <i>Limiting Distance</i>
 
-
-### Basic navigation
-
 ### Importing Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Main Screen to access the storage.
