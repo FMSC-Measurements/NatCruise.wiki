@@ -20,13 +20,15 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 [Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#installation)
 
-[Locating Files on Android Device](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android)
+[- Locating Files on Android Device](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android)
 
 [Using FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#using-fscruiser-v3)
 
-[Importing Cruise Files](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#basic-navigation)
+[- Main Screen](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#main-screen)
 
-[Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
+[- Importing Cruise Files](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#basic-navigation)
+
+[- Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
 
 [Plot Based Cruise Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#plot-based-cruise-methods)
 
