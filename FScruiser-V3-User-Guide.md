@@ -235,7 +235,7 @@ etc.
 
 ### 3P
 
-When conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree.  
+When conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree. Type in the desired KPI then select `OK` to tally tree.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PKPI.PNG></p>
 
