@@ -44,7 +44,7 @@ Figure 1 - <i>Google Play Store</i></p>
 
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
-## Using FSCruiser V3
+## Starting FSCruiser V3
 
 ### Main Screen
 
@@ -80,7 +80,6 @@ FSCruiser V3 has access to the cruise file folder on the Android Operating syste
 
 Once at the Return Screen select the cruise file and clock `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
-
 ### Navigation with Cruise File
 
 The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit. The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
@@ -103,7 +102,9 @@ Figure - <i>Cutting Unit Info</i>
 
 This page displays the Cutting Unit Code, Description, and any Remarks for the user.
 
-## Plot Based Cruise Methods
+## Cruising
+
+### Plot Based Cruise Methods
 
 FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure ).
 
@@ -137,14 +138,13 @@ The tree edit page allows the the user to fully edit the tree selected. On this 
 
 Figure - <i>Edit Tree #</i>
 
-
 The `Plot Tree` page is useful as the user can see all the trees from every plot in one place. This page can be navigated to from the Plots Main Screen (Figure). The option `Only Trees With Errors` will show trees that have error messages. To edit a tree first select the desired tree row then select the green edit symbol in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlotTreesPage.PNG></p>
 
 Figure - <i>Plot Trees</i>
 
-## Tree Based Cruise Methods
+### Tree Based Cruise Methods
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
@@ -246,8 +246,8 @@ It is recommended that users store cruise files on their devices in the director
 
 Glossary
 
-Appendices
-***
+## Appendices
+
 ### Locating files on Android
 
 Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
