@@ -15,33 +15,6 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ***
 
-## Table of Contents
-[About FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#table-of-contents)
-
-[Installation](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#installation)
-
-[- Locating Files on Android Device](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android)
-
-[Using FScruiser V3](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#using-fscruiser-v3)
-
-[- Main Screen](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#main-screen)
-
-[- Importing Cruise Files](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#basic-navigation)
-
-[- Cutting Unit Info](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#cutting-unit-info)
-
-[Plot Based Cruise Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#plot-based-cruise-methods)
-
-[Tree Based Cruise Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#tree-based-cruise-methods)
-
-[Log Data](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide/_edit#log-data)
-
-[Data Entry](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#data-entry)
-
-[Navigating Cruise File](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#navigation-with-cruise-file)
-
-***
-
 ## About FSCruiser V3
 
 FSCruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FSCruiser V3 is designed to operate on the Android operating systems.
@@ -70,21 +43,6 @@ To install FScruiser V3 open the Google Play store on Android tablet/device. Typ
 Figure 1 - <i>Google Play Store</i></p>
 
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
-
-### Locating files on Android
-
-Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
-
-1. Select `Samsung` box from apps page (top left corner).
-<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
-
-2. Select `My Files` to open storage.
-<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
-
-3. Select `Internal Storage` to access files. 
-<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
-
-To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This folder is where the user can put cruise files. This folder can be accessed by FSCruiser when importing the cruise file.
 
 ## Using FSCruiser V3
 
@@ -290,3 +248,17 @@ Glossary
 
 Appendices
 ***
+### Locating files on Android
+
+Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
+
+1. Select `Samsung` box from apps page (top left corner).
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/AppsPage.PNG></p>
+
+2. Select `My Files` to open storage.
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/FilesPage.PNG></p>
+
+3. Select `Internal Storage` to access files. 
+<p align="left"><img width="30%" height="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InternalStorage%20(2).PNG></p>
+
+To create a folder for cruise files select the settings symbol (three vertical dots) in the top right corner. Then select `Create folder`. This folder is where the user can put cruise files. This folder can be accessed by FSCruiser when importing the cruise file.
