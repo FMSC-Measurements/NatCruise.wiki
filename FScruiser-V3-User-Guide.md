@@ -145,7 +145,7 @@ Figure - <i>Cutting Unit Info</i>
 
 This page displays the Cutting Unit Code, Description, and any Remarks for the user.
 
-### Plot Based Cruise Methods
+## Plot Based Cruise Methods
 
 FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure ).
 
@@ -186,7 +186,7 @@ The `Plot Tree` page is useful as the user can see all the trees from every plot
 
 Figure - <i>Plot Trees</i>
 
-### Tree Based Cruise Methods
+## Tree Based Cruise Methods
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
