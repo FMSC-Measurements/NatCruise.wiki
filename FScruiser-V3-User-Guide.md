@@ -65,9 +65,9 @@ FSCruiser V3 is designed to be compatible with Android Operating systems, and cu
 
 To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `Open` to run the application. 
 
-<p align="center"><img width="50%" height="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
 
-<p align = "center">Figure 1 - <i>Google Play Store</i></p>
+Figure 1 - <i>Google Play Store</i></p>
 
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
