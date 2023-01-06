@@ -159,7 +159,7 @@ The `Plots` page displays the plots for the selected cutting unit <i>Figure</i>.
 
 Figure - <i>Plots</i>
 
-The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit. The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System.
+The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit. The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
