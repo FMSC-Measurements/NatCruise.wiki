@@ -63,29 +63,29 @@ Figure - <i>Limiting Distance</i>
 ### Importing Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Main Screen to access the storage.
-1. First Select `Import`
+1. To Begin, first Select `Import`.
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Importbutton.PNG></p>
 
 Figure - <i>Import Button</i>
 
-2. Then Select `Browse`
+2. Then Select `Browse`. This will bring the user to the internal storage of the Android device.
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseButton.PNG></p>
 
 Figure - <i>Browse Button</i>
 
-3. Choose desired cruise file from folder
+3. Select the desired cruise file from the Android device.
 
-4. Select cruise file and select `Import` at the bottom of the page
+4. Highlight the cruise file by pressing on the cruise file's row. Then select `Import` at the bottom of the page.
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseimportBrowse.PNG></p>
 
 Figure - <i>Highlighted Cruise</i>
 
-5. Select the cruise file a final time
+5. Select the cruise file a final time on the `Select Sale` page. This will bring the user to the `Select Cruise` page.
 
-6. Finally select `Open`
+6. Finally select `Open` to load cruise.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG></p>
 
