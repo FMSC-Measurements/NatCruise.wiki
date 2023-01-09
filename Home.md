@@ -1,4 +1,4 @@
-Welcome to the NatCruise Documentation.
+Welcome to the NatCruise & FScruiser Wiki.
 
 Here you will find user guides for V3 of the National Cruise System. As well as other useful information and tips that will help you
 more maximize your use our applications
