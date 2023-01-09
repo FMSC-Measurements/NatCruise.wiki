@@ -4,7 +4,7 @@ Here you will find user guides for V3 of the National Cruise System. As well as 
 more maximize your use our applications
 
 # User Guides
- - [NatCruise Desktop User Guide](/FMSC-Measurements/NatCruise/wiki/NatCruise-Interim-User-Guide)
+ - [NatCruise Desktop User Guide](/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide)
  - [FScruiser V3 User Guide](/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide)
 
 # General Cruising Information
