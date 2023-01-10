@@ -38,26 +38,21 @@ FSCruiser V3 is designed to be compatible with Android Operating systems, and cu
 
 To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `Open` to run the application. 
 
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
+<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
 
 Figure 1 - <i>Google Play Store</i></p>
 
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
-## File Management
-
-Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise Interim desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting Backup Database. Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
-
-It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
 ## Starting FSCruiser V3
 
-### Main Screen
+### Home Screen
 
-The Main Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from National Cruise System.
+The Home Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from National Cruise System.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
-Figure 2 - <i>FSCruiser Main Screen</i></p>
+Figure 2 - <i>FSCruiser Home Screen</i></p>
 
 The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure).
 
@@ -65,9 +60,16 @@ The `Utilities` option has the Limiting Distance Calculator tool allows the user
 
 Figure - <i>Limiting Distance</i>
 
+## File Management
+
+Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise Interim desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting Backup Database. Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
+
+It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
+
 ### Importing Cruise Files
 
-FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Main Screen to access the storage.
+FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Home Screen to access the storage.
+
 1. To Begin, first Select `Import`.
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Importbutton.PNG></p>
