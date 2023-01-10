@@ -295,3 +295,47 @@ The information in Template Files can be edited directly using Cruise Manager (a
 ![Figure 19 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
 
 <p align = "center">Figure 19 - <i>Template Editor in Cruise Manager</i></p>
+
+# Combine Files
+The Combine Files page, located under the **Tools** menu, provides the ability to combine data from multiple devices for a given cruise into a single file so that your data can be easily viewed all at once and be processed in [**Cruise Processing**](https://www.fs.usda.gov/forestmanagement/products/measurement/cruising/cruiseprocessing/index.php).
+
+> **Note:** This system that allow you to cruise using multiple devices at one time is a bit different from the system used in V2 with Cruise Manager and FScruiser. You are longer required to create component files ahead of time. When you export your files from FScruiser, it will automatically chose a file name based on the time you exported the file and the name of your device. This is purely to help you keep track of your files and you can the change file names however works best in your situation. 
+
+The combine file process works by combining the data from each of your Crew files one at a time into a single Output file. It will also check for and update records that exist in multiple files. Updating records based on when they were last modified. When inserting or updating records from each file it will also check for conflicts from records in the Output file that have come from any of the previously combined files.
+
+To get started combining file, click on **Add Crew File**. You add file individually or by holding your `ctrl` key select multiple files at a time. After at least one file is selected, a location for your output file will be automatically chosen. You can change this path if you wish to use a filename or directory for your output file. 
+
+![Select Crew Files](https://github.com/FMSC-Measurements/NatCruise/raw/master/doc/screenshots/NatCruise/CombineFiles.PNG)
+
+Once you have selected all the files you wish to combine, click **Start Combining Files**. One at a time, each file is first checked to see if it has any conflicts and then if no conflicts are found it is data is copied into the output file. 
+
+> **Note:** because files are combined one at a time, data from one file can affect how data from proceeding files are combined. The order that files are combined might be something to consider, specifically when dealing with [deleted records](#deleted-records). 
+
+## Conflicts
+If any conflicts are found, you will see a page listing the conflicts by record type i.e. Cutting Unit, Tree, Plot.
+For each conflict you will see two panels side-by-side displaying the record from the Crew File as well as the conflicting record already in the Output from one of the previously combined files. After a resolution has be selected for all the conflicts, click **Resolve Conflicts and Continue**. The resolution options you chose will be applied and the file will be rechecked. You will see an notification if any conflicts weren't resolved or if any new conflicts found. Otherwise, the process will continue combining files until all files are combined or other conflicts are found.
+
+![Conflicts Page](https://github.com/FMSC-Measurements/NatCruise/raw/master/doc/screenshots/NatCruise/CombineFiles_conflicts.PNG)
+
+### Resolution Options
+Above the two records you will also see a *Resolution* dropdown with different options for resolving the conflict. There are tree core resolution options but with a variation for both the output and crew file for a total of six options. 
+
+ - Keep ____ File Record 
+    - keeps the file record from the chosen file and discards the other, as well as all child records that may belong to it. This would be a likely option if you accidently entered the same plot data into two files, and wished to only keep one of the copies of the data.
+ - Keep ___ File Record and Merge Downstream Records 
+    - keeps the file record from the chosen file and discards the other, child records from both files if any will kept. This would be a likely option if you had two conflicting Cutting Units but wanted to keep all the tree data from both devices.  
+ - Modify ___ File Record
+    - this allow you to modify the identifying field on the record so that is no longer causing a conflict. This would be a likely option if you had forgotten to enter the correct number on a plot and just need change it to the correct plot number.
+
+![Resolution Options](https://github.com/FMSC-Measurements/NatCruise/raw/master/doc/screenshots/NatCruise/CombineFiles_resolutionOptions.PNG)
+
+### Downstream Conflicts
+For some record types you may also see a list of *Downstream conflicts*. This refers to conflicts between child records of that record. These Downstream Conflicts are show separate from other conflicts of the same given record type, because how you chose to resolve the conflict for the parent record will determine whether or not you will need to resolve the downstream conflicts. You will only need to select resolutions for the downstream conflicts if you chose one of the resolution options that merge the downstream records. 
+
+## Design Mismatch Errors
+In addition to checking for conflicts the combine file process also will check Strata and Sample Groups records to insure compatibility of any cruise data 
+belonging to them. This will check the Cruise Method as well as any other parameter that effect how the data was collected, so that if the files contain any cruise data, that cruise data can be combined without compromising the statistical accuracy of the data. These design checks are only performed when a population contains data.
+
+
+## Deleted Records
+When are record is deleted either directly from the crew file using NatCruise or deleted in FScruiser, NatCruise will not delete it if it exists in other crew files. Each cruise file keeps track of records that have been deleted, so that when a record is deleted it wont be "undeleted" when data from another file is combined with it. This is were combining files in a particular order could be worth considering. If you delete a record it will prevent the same record from being reimported from other files that are combined after it. So if you have multiple records you need to delete from multiple files, a quick way to do so would be to delete the records from one file and then when combining files make sure that you select that crew file as the first file to be combined.
