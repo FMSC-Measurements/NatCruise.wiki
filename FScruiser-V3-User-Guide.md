@@ -34,7 +34,7 @@ etc.
 
 ## Installation
 
-FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). While the software is in beta testing it is available from the Google Play Store only with permission granted to the user’s Google account.
+FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). The application is available through the Google Play store. 
 
 To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `Open` to run the application. 
 
@@ -45,9 +45,10 @@ Figure 1 - <i>Google Play Store</i></p>
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
 ## File Management
+
 Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise Interim desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting Backup Database. Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
 
-It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card.
+It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
 ## Starting FSCruiser V3
 
 ### Main Screen
@@ -97,7 +98,9 @@ Figure - <i>Cruise Options</i>
 
 At the Return Screen select the cruise file and click `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete. The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
-### Navigation with Cruise File
+## Cruising
+
+### Starting a Cruise
 
 The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit. The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
 
@@ -118,8 +121,6 @@ Figure - <i>Cutting Units</i>
 Figure - <i>Cutting Unit Info</i>
 
 This page displays the Cutting Unit Code, Description, and any Remarks for the user.
-
-## Cruising
 
 ### Plot Based Cruise Methods
 
@@ -262,7 +263,7 @@ Glossary
 
 ## Appendices
 
-### Locating files on Android
+### Locating Files on Android
 
 Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
 
