@@ -222,7 +222,7 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 ## Field Data
 
-Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The arrow on the right can be used to pull up specific tree data (Figure 12).
+Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. The arrow on the right can be used to pull up specific tree data (Figure 12).
 
 ![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/FieldData.PNG)
 
@@ -252,7 +252,7 @@ To delete an Audit Rule or to delete a Population from an audit rule, highlight 
 
 ## Tree Default Values
 
-The Tree Defaults table displays a list of species code/product combinations present in the Template File. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
+The Tree Defaults table displays a list of species code/product combinations present in the Template File. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
 
 ![Figure 15 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/TreeDefault.PNG)
 
@@ -270,7 +270,7 @@ A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be
 
 <p align = "center">Figure 16 – <i>Stratum Template setup</i></p>
 
-### Tree Fields
+### Tree Fields and Log Fields
 
 Default fields can be established for each Template, as well as assigning default values and either locking or hiding each one. Highlight the desired template on the left to edit the associated fields. Fields can be added and removed using the green “+” or the red “-“ buttons (Figure 17).
 
