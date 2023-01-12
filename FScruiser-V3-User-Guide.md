@@ -236,6 +236,26 @@ Figure - <i>3P Tally</i>
 
 Figure - <i>KPI Entry</i>
 
+### FIXCNT
+FIXCNT is another cruise method designed to estimate the number of trees per acre. This is typically done by tallying trees by species and diameter classes. FSCruisver V3 allows the user to do just that. Begin by creating a plot. When the user selects the plot they will be given the option on the `Show FixCNT Tally Page` between `STANDARD` or `FIXCNT`.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/showtallypage.PNG></p>
+
+Figure - <i>Show FIXCNT Tally Page</i>
+
+The FIXCNT page is the preferable option for tallying trees as it gives the user the option to select the diameter of each tree and by selecting that diameter button it will tally that tree. 
+
+<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/fixcnttally.PNG></p>
+
+Figure - <i>FIXCNT Page</i>
+
+The `STANDARD` option is similar to a typical tally screen with the option to tally the specific species. However, The user will have to manually input the trees `DBH` and `THT`. In the tree edit page the user is able to input the correct count for the tree.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/fixcntstandard.PNG></p>
+
+Figure - <i>Standard Page</i>
+
+
    * tree-based methods (examples of each w/ screen shots: 100, STR, 3P, S3P)
       * the tally ledger
       * insurance trees
