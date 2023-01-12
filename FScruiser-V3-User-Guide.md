@@ -212,31 +212,30 @@ Figure - <i>Log Edit</i>
 
 Figure - <i>Log Grade Select</i>
 
-Settings: behavior, sounds, etc.
-
-cruiser initials
-
-etc.
-
 ## Data Entry
 
 ### 3P
 
-When conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree. Type in the desired KPI then select `OK` to tally tree.
-
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/F3PKPI.PNG></p>
-
-Figure - <i>3P Plots</i>
-
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PTally.PNG></p>
-
-Figure - <i>3P Tally</i>
+3P Sampling can be used in conjunction with both `Tree Based` and `Area Based` cruise methods. Entering data in FSCruiser V3 for 3P cruises are the same as other Area and Tree based cruises. The only difference is when conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree or plot tree. When selecting the tree button the window below (Figure KPI Entry) will appear. Type in the desired KPI then select `OK` to tally or enter tree into the plot.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PKPI.PNG></p>
 
 Figure - <i>KPI Entry</i>
 
+The interface for 3P plots is the same for other areas based cruise methods but has the trees KPI displayed next to the tree number.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/F3PKPI.PNG></p>
+
+Figure - <i>3P Plots</i>
+
+Tally based 3P cruises. At the bottom of each tally button the cumulative total KPI and tree count is displayed for the specific cutting unit. By selecting the three vertical dots will open up the menu for the tree species. In this menu the user has the option to add or subtract the tree count along with the KPI. This page also shows the KZ.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/3PTally.PNG></p>
+
+Figure - <i>3P Tally</i>
+
 ### FIXCNT
+
 FIXCNT is another cruise method designed to estimate the number of trees per acre. This is typically done by tallying trees by species and diameter classes. FSCruisver V3 allows the user to do just that. Begin by creating a plot. When the user selects the plot they will be given the option on the `Show FixCNT Tally Page` between `STANDARD` or `FIXCNT`.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/showtallypage.PNG></p>
