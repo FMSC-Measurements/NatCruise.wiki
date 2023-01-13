@@ -36,7 +36,7 @@ etc.
 
 FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). The application is available through the Google Play store. 
 
-To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app. Once downloaded select `Open` to run the application. 
+To install FScruiser V3 open the Google Play store on Android tablet/device. Type `fscruiser` into the search bar at the top of the page.  Once navigated to the applications page select `install` to download app (Figure 1). Once downloaded select `Open` to run the application. 
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlayStoreInstall%20(2).jpg></p>
 
@@ -48,13 +48,13 @@ The application can be found in the Google Play Store by searching for FSCruiser
 
 ### Home Screen
 
-The Home Screen has three options: Select Cruise, Cruisers, and Utilities. Click `Select Cruise` to import a cruise file from National Cruise System.
+The Home Screen of FSCruiser V3 has few options prior to uploading a cruise file. The Home Screen has three options: Select Cruise, Cruisers, and Utilities (Figure 2). Click `Select Cruise` to import a cruise file from National Cruise System.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/HomeScreen.png></p>
 
 Figure 2 - <i>FSCruiser Home Screen</i></p>
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure).
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 3).
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
 
@@ -104,7 +104,7 @@ At the Return Screen select the cruise file and click `Import`. On the `Select S
 
 ### Starting a Cruise
 
-The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit. The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
+The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 8). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 9). The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
