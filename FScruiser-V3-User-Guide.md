@@ -110,7 +110,7 @@ The home screen has four options: Select Cutting Units, Sale, Cruisers, and Util
 
 Figure 8 - <i>Select Cutting Units</i>
 
-To pull up the `Cuttings Unit` page select the `Select Cutting Units`
+To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop up will display the cutting unit number and descriptions for each unit that was entered into the cruise file from National Cruise Systems.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
