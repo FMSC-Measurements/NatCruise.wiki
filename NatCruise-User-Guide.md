@@ -42,11 +42,11 @@ Once a cruise file is created or an existing cruise file is opened, the best way
 
 ### Saving Changes
 
-There is no Save option in the File menu because changes are automatically saved whenever you check a box or click into a new textbox. If the program crashes all changes prior to that point will be retained.
+There is no `Save` option in the File menu because changes are automatically saved whenever you check a box or click into a new textbox. If the program crashes all changes prior to that point will be retained.
 
 ## Create New Cruise
 
-The New Cruise button will launch a Create New Cruise window (Figure 3).
+The `New Cruise` button will launch a Create New Cruise window (Figure 3).
 
 ![Figure 3 - Cruise File Creation Prompt](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/NewCruise.PNG)
 
