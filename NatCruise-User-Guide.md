@@ -78,7 +78,7 @@ The Sale screen shows the Sale Name, Sale Number (usually 5 digits), Region, For
 
 The Cruise screen shows the Cruise Number, Purpose, Unit of Measure, and a Remarks field along with an option to number plot trees sequentially across strata. If purpose is set to Timber Sale the cruise number defaults to the Sale Number. If a different purpose is selected a code indicating the purpose of the cruise will be appended to the end of the sale number. If the box for numbering plot trees sequentially is checked, all trees on a plot will be numbered sequentially in the order they are entered into FSCruiser regardless of strata. 
 
-> This screen was added to NatCruise Interim in anticipation of a future release which will allow for multiple cruises (e.g. Recon, Timber Sale, and Check Cruise) to be stored within one Sale-level file.
+> This screen was added to NatCruise in anticipation of a future release which will allow for multiple cruises (e.g. Recon, Timber Sale, and Check Cruise) to be stored within one Sale-level file.
 
 ![Figure 5 – Cruise level information ](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/CruiseInfo.PNG)
 
@@ -96,7 +96,7 @@ Each unit requires a Description and Area (in acres). In addition, Logging Metho
 
 ## Strata Setup
 
-In NatCruise Interim Strata, Sample Groups, and Sampling Frequency are all set up using the submenus within the Strata page. Complete data can be entered one stratum at a time (recommended), or each submenu can be completed for all strata at once.
+In NatCruise Strata, Sample Groups, and Sampling Frequency are all set up using the submenus within the Strata page. Complete data can be entered one stratum at a time (recommended), or each submenu can be completed for all strata at once.
 
 ### Stratum Details
 
@@ -222,7 +222,7 @@ This section should be viewed at the end of creating a cruise to see if anything
 
 ## Template (.cut) Files
 
-In the current version of NatCruise Interim, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
+In the current version of NatCruise, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
 
 The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 19). 
 
