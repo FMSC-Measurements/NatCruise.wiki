@@ -20,7 +20,7 @@
 
 - **Point Count Measure (PCM)** - In ratio double sampling, count all sample trees at all points but measure volume a proportion of the trees. Use the data from the sample trees estimate a ratio of volume to basal area. 
 
-- **Point Sampling w/ 3P Subsampling P3P** - This is a two-stage sampling system. The first stage is a point sample where sample trees are selected in proportion to tree basal area. The second stage is a 3P sample of the point-sampled trees.
+- **Point Sampling w/ 3P Subsampling (P3P)** - This is a two-stage sampling system. The first stage is a point sample where sample trees are selected in proportion to tree basal area. The second stage is a 3P sample of the point-sampled trees.
 
 - **Point Sample w/ 3P Cluster Subsampling (3PPNT)** - This is a two-stage sampling system. The first stage is a variable plot sample where the probability of the point being selected as a sample point is proportional to the estimate of the cubic foot per acre within the point sample. The second stage is a 3P sample of the estimated cubic volume per acre on the variable plots. 
 
