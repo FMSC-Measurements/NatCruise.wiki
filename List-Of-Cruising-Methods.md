@@ -23,3 +23,7 @@
 - **Point Sampling w/ 3P Subsampling P3P** - This is a two-stage sampling system. The first stage is a point sample where sample trees are selected in proportion to tree basal area. The second stage is a 3P sample of the point-sampled trees.
 
 - **Point Sample w/ 3P Cluster Subsampling (3PPNT)** - This is a two-stage sampling system. The first stage is a variable plot sample where the probability of the point being selected as a sample point is proportional to the estimate of the cubic foot per acre within the point sample. The second stage is a 3P sample of the estimated cubic volume per acre on the variable plots. 
+
+***
+
+The above definitions are pulled directly from the [Timber Cruising Handbook](https://usdagcc.sharepoint.com/sites/fs-orms/orms-directives/Pages/Browse-Directives.aspx) (FSH 2409.12). 
