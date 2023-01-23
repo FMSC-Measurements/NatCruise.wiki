@@ -3,7 +3,7 @@
 U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC_Round_Logo2.gif" width=60%>
 --: | :--
 
-> Updated October 2021
+> Updated January 2023
 
 > _This document is currently a work in progress and may be changed frequently._
 
@@ -91,17 +91,18 @@ Figure 5 - <i>Highlighted Cruise</i>
 
 6. Finally select `Open` to load cruise.
 
+At the Return Screen select the cruise file and click `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete (Figure 6). The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
+
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG></p>
 
 Figure 6 - <i>Cruise Options</i>
 
-At the Return Screen select the cruise file and click `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete (Figure 6). The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
 ## Cruising
 
 ### Starting a Cruise
 
-The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 7). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 8). See more below ont he specifics of the selected cutting units. 
+The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 8). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 9). See more below on the specifics of the selected cutting units. 
 
 ### Sale
 
@@ -113,22 +114,22 @@ The `CRUISERS` option allows the user to input their initials for the cruise. Th
 
 ### Utilities 
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 9).
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 7).
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
 
-Figure 9 - <i>Limiting Distance</i>
+Figure 7 - <i>Limiting Distance</i>
 `Utilities` has the Limiting Distance Calculator tool.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
-Figure 10 - <i>Select Cutting Units</i>
+Figure 8 - <i>Select Cutting Units</i>
 
 To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop up will display the cutting unit number and descriptions for each unit that was entered into the cruise file from National Cruise Systems.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
-Figure 11 - <i>Cutting Units</i>
+Figure 9 - <i>Cutting Units</i>
 
 ### Cutting Unit Info
 
@@ -136,15 +137,15 @@ This page displays the Cutting Unit Code, Description, and any Remarks for the u
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CuttingUnitInfo.PNG></p>
 
-Figure 12 - <i>Cutting Unit Info</i>
+Figure 10 - <i>Cutting Unit Info</i>
 
 ### Plot Based Cruise Methods
 
-FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 13).
+FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 11).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
-Figure 14 - <i>Plots Home Screen</p>
+Figure 11 - <i>Plots Home Screen</p>
 
 The `Plots` page displays the plots for the selected cutting unit (Figure 12). To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 15). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
 
