@@ -71,13 +71,13 @@ FSCruiser V3 has access to the cruise file folder on the Android Operating syste
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Importbutton.PNG></p>
 
-Figure 4 - <i>Import Button</i>
+Figure 3 - <i>Import Button</i>
 
 2. Then Select `Browse`. This will bring the user to the internal storage of the Android device.
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/BrowseButton.PNG></p>
 
-Figure 5 - <i>Browse Button</i>
+Figure 4 - <i>Browse Button</i>
 
 3. Select the desired cruise file from the Android device.
 
@@ -85,7 +85,7 @@ Figure 5 - <i>Browse Button</i>
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseimportBrowse.PNG></p>
 
-Figure 6 - <i>Highlighted Cruise</i>
+Figure 5 - <i>Highlighted Cruise</i>
 
 5. Select the cruise file a final time on the `Select Sale` page. This will bring the user to the `Select Cruise` page.
 
@@ -93,15 +93,15 @@ Figure 6 - <i>Highlighted Cruise</i>
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG></p>
 
-Figure 7 - <i>Cruise Options</i>
+Figure 6 - <i>Cruise Options</i>
 
-At the Return Screen select the cruise file and click `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete (Figure 7). The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
+At the Return Screen select the cruise file and click `Import`. On the `Select Sale` page select the cruise file a final time and FSCruiser will take the user to the `Select Cruise` page. The `Select Cruise` page has four options: Open, Export, Share, and Delete (Figure 6). The `OPEN` option will bring the user back to the main screen with the selected cruise file loaded. The `EXPORT` option allows the user to save the updated cruise file back to the device's internal storage. FSCruiser V3 will put a date and time stamp on the file that is exported. The `SHARE` option gives the user the ability to distribute the cruise file through Email, Wi-Fi direct, Nearby Share, etc.
 
 ## Cruising
 
 ### Starting a Cruise
 
-The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 8). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 9). See more below ont he specifics of the selected cutting units. 
+The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 7). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 8). See more below ont he specifics of the selected cutting units. 
 
 ### Sale
 
@@ -113,22 +113,22 @@ The `CRUISERS` option allows the user to input their initials for the cruise. Th
 
 ### Utilities 
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 3).
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 9).
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
 
-Figure 3 - <i>Limiting Distance</i>
+Figure 9 - <i>Limiting Distance</i>
 `Utilities` has the Limiting Distance Calculator tool.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
-Figure 8 - <i>Select Cutting Units</i>
+Figure 10 - <i>Select Cutting Units</i>
 
 To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop up will display the cutting unit number and descriptions for each unit that was entered into the cruise file from National Cruise Systems.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
-Figure 9 - <i>Cutting Units</i>
+Figure 11 - <i>Cutting Units</i>
 
 ### Cutting Unit Info
 
@@ -136,17 +136,17 @@ This page displays the Cutting Unit Code, Description, and any Remarks for the u
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CuttingUnitInfo.PNG></p>
 
-Figure 10 - <i>Cutting Unit Info</i>
+Figure 12 - <i>Cutting Unit Info</i>
 
 ### Plot Based Cruise Methods
 
-FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 11).
+FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 13).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
-Figure 11 - <i>Plots Home Screen</p>
+Figure 14 - <i>Plots Home Screen</p>
 
-The `Plots` page displays the plots for the selected cutting unit (Figure 12). To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 13). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
+The `Plots` page displays the plots for the selected cutting unit (Figure 12). To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 15). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plots.PNG></p>
 
