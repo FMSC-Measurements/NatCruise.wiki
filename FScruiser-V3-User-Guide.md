@@ -56,11 +56,6 @@ The Home Screen of FSCruiser V3 has few options prior to uploading a cruise file
 
 Figure 2 - <i>FSCruiser Home Screen</i></p>
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. Select `Variable Radius` and enter BAF/FPS. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 3).
-
-<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
-
-Figure 3 - <i>Limiting Distance</i>
 
 ## File Management
 
@@ -106,7 +101,24 @@ At the Return Screen select the cruise file and click `Import`. On the `Select S
 
 ### Starting a Cruise
 
-The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 8). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 9). The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. `Utilities` has the Limiting Distance Calculator tool.
+The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 8). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 9). See more below ont he specifics of the selected cutting units. 
+
+### Sale
+
+The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. 
+
+### Cruisers
+
+The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. 
+
+### Utilities 
+
+The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 3).
+
+<img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
+
+Figure 3 - <i>Limiting Distance</i>
+`Utilities` has the Limiting Distance Calculator tool.
 
 <img width="50%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SelectCuttingUnit.PNG></p>
 
