@@ -231,11 +231,11 @@ The information in Template Files can be edited directly using Cruise Manager (a
 <p align = "center">Figure 19 - <i>Template Editor in Cruise Manager</i></p>
 
 # Combine Files
-The Combine Files page, located under the **Tools** menu, provides the ability to combine data from multiple devices for a given cruise into a single file so that your data can be easily viewed all at once and be processed in [**Cruise Processing**](https://www.fs.usda.gov/forestmanagement/products/measurement/cruising/cruiseprocessing/index.php).
+The Combine Files page, located under the **Tools** menu, provides the ability to combine data from multiple devices for a given cruise into a single file. This will allow you to process your data in [**Cruise Processing**](https://www.fs.usda.gov/forestmanagement/products/measurement/cruising/cruiseprocessing/index.php), as well as see all you data at once.
 
 > **Note:** This system that allow you to cruise using multiple devices at one time is a bit different from the system used in V2 with Cruise Manager and FScruiser. You are longer required to create component files ahead of time. When you export your files from FScruiser, it will automatically chose a file name based on the time you exported the file and the name of your device. This is purely to help you keep track of your files and you can the change file names however works best in your situation. 
 
-The combine file process works by combining the data from each of your Crew files one at a time into a single Output file. It will also check for and update records that exist in multiple files. Updating records based on when they were last modified. When inserting or updating records from each file it will also check for conflicts from records in the Output file that have come from any of the previously combined files.
+The combine file process works by combining the data from each of your Crew files one after the other into a single Output file. It will also check for and update records that exist in multiple files. Updating records based on when they were last modified. When inserting or updating records from each file it will also check for [conflicts](#conflicts) against records in the seen that have come from any of the previously combined files. 
 
 To get started combining file, click on **Add Crew File**. You add file individually or by holding your `ctrl` key select multiple files at a time. After at least one file is selected, a location for your output file will be automatically chosen. You can change this path if you wish to use a filename or directory for your output file. 
 
@@ -246,6 +246,8 @@ Once you have selected all the files you wish to combine, click **Start Combinin
 > **Note:** because files are combined one at a time, data from one file can affect how data from proceeding files are combined. The order that files are combined might be something to consider, specifically when dealing with [deleted records](#deleted-records). 
 
 ## Conflicts
+In the National Cruise System each record in a cruise is treated as unique when it is created, regardless of what its identifying values are: Tree Number, Plot Number, Cutting Unit Code. This is to help track data as it moves on an off the device and as it is combined and moved between files. This also helps to prevent issues with duplicated data and incorrectly entered data. 
+Conflicts arise when two separately created records share the same identifying values. Such as two trees with the same tree number, or two plots with the same plot number. 
 If any conflicts are found, you will see a page listing the conflicts by record type i.e. Cutting Unit, Tree, Plot.
 For each conflict you will see two panels side-by-side displaying the record from the Crew File as well as the conflicting record already in the Output from one of the previously combined files. After a resolution has be selected for all the conflicts, click **Resolve Conflicts and Continue**. The resolution options you chose will be applied and the file will be rechecked. You will see a notification if any conflicts weren't resolved or if any new conflicts found. Otherwise, the process will continue combining files until all files are combined or other conflicts are found.
 
