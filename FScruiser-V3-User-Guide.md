@@ -21,17 +21,6 @@ FSCruiser V3 is the latest generation of timber cruising field data collection s
 
 FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, classical 3P, fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
 
-
-Notes/reminders for writer:
-
-Relationship with National Cruise
-
-History / periodic modernization (as appendix?)
-
-Perspective, scope and marketing - who uses - #crews, other agencies
-
-etc.
-
 ## Installation
 
 FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). The application is available through the Google Play store. 
@@ -96,7 +85,6 @@ At the Return Screen select the cruise file and click `Import`. On the `Select S
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/OrangeCrzOptions.PNG></p>
 
 Figure 6 - <i>Cruise Options</i>
-
 
 ## Cruising
 
@@ -268,32 +256,6 @@ Figure 29 - <i>Log Edit</i>
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogGradeSelect.PNG></p>
 
 Figure 30 - <i>Log Grade Select</i>
-
-
-   * tree-based methods (examples of each w/ screen shots: 100, STR, 3P, S3P)
-      * the tally ledger
-      * insurance trees
-      * Recording an xyz point (GPS waypoint + distance + direction using module from TwoTrails)
-      * clicker tallying
-      * Digital STR (need variance letter?) 
-   * area-based methods (examples of each w/ screen shots: FIX, FCM, F3P, FIXCNT, PNT, PCM, P3P, 3PPNT) 
-      * stress need for accurate area determination, TwoTrails
-   * field data audits and warnings
-   * add population
-   * log data 
-
-
-
-## Misc topics for authors to integrate
-
-* table of cruise methods
-* pictures of timber crews and Allegro 2's
-   * crew briefing
-   * plot cruising
-   * tree-based cruising
-   * clicker tallying
-   * destroyed FDR (backups and data safety)
-* sample selection (mostly written - simple random, 3P, systematic, blocked, etc)
 
 ## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
