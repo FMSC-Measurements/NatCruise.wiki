@@ -295,7 +295,7 @@ Figure 30 - <i>Log Grade Select</i>
    * destroyed FDR (backups and data safety)
 * sample selection (mostly written - simple random, 3P, systematic, blocked, etc)
 
-Glossary
+## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
 ## Appendices
 
