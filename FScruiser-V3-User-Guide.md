@@ -247,7 +247,7 @@ The `STANDARD` option is similar to a typical tally screen with the option to ta
 
 Figure 27 - <i>Standard Page</i>
 
-## PCM
+### PCM
 
 Point Count Measure has three different approaches of determining the sample trees that are to be measured. 
 
