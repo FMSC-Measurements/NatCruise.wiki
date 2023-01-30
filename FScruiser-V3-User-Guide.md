@@ -135,17 +135,23 @@ FScruiser V3's home page will appear different depending on the cutting units cr
 
 Figure 11 - <i>Plots Home Screen</p>
 
+### Plots Page
+
 The `Plots` page displays the plots for the selected cutting unit (Figure 12). To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 15). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plots.PNG></p>
 
 Figure 12 - <i>Plots</i>
 
+### Edit Plots
+
 The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit (Figure 13). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
 Figure 13 - <i>Edit Plot</i>
+
+### Tree Edit
 
 Once a plot is selected it gives the user access to tree data entry (Figure 14). The green boxes at the bottom of the plot entry screen displays the trees that were entered into the cruise file from National Cruise Systems. Each box displays the Stratum, Sample Group, Species, and Live/Dead. To enter a tree select the green box that coincides with the tree in the field. The `Measure Trees` will be highlighted green. To enter data select the highlighted row. This will create a drop down box at the top of screen. This drop down gives the user the ability to enter the measurements for the specific tree. For more detailed data entry select the `EDIT` button. For cruises with logs select the `LOGS` button to open the logs entry page. To close the drop down page select the `HIDE` option. The `PREV` and `NEXT` buttons at the top of the box will take the user to the previous or next tree on the plot list. 
 
@@ -157,7 +163,9 @@ The tree edit page allows the the user to fully edit the tree selected (Figure 1
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tree%235.PNG></p>
 
-Figure 15 - <i>Edit Tree #</i>
+Figure 15 - <i>Edit Tree</i>
+
+### Plot Trees
 
 The `Plot Trees` page is useful as the user can see all the trees from every plot in one place (Figure 16). This page can be navigated to from the Plots Home Screen (Figure 11). The option `Only Trees With Errors` will show trees that have error messages. To edit a tree first select the desired tree row then select the green edit symbol in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner.
 
