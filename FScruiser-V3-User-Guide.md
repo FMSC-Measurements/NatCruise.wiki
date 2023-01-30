@@ -127,7 +127,7 @@ This page displays the Cutting Unit Code, Description, and any Remarks for the u
 
 Figure 10 - <i>Cutting Unit Info</i>
 
-### Plot Based Cruise Methods
+## Plot Based Cruise Methods
 
 FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 11).
 
