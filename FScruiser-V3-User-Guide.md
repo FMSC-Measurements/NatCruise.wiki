@@ -247,6 +247,17 @@ The `STANDARD` option is similar to a typical tally screen with the option to ta
 
 Figure 27 - <i>Standard Page</i>
 
+## PCM
+
+Point Count Measure has three different approaches of determining the sample trees that are to be measured. 
+
+The first approach is **Measure Points**.  This is where all the trees on some of the points are measured. This method provides clusters of measure trees. In this approach the user must ensure that they change all the trees on the plot to either `Count` or `Measure`. This can be accomplished by navigating to the `Tree Edit` page (Figure 16) and changing the `Count/Measure` to the desired `C` or `M` (Figure x). This can be done by the user either on the plot page or plot trees page. Another tip when setting up this cruise is setting the `Frequency` to 1 in NatCruise. 
+ 
+The second approach to PCM is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across points or a random sample with a 1 in n probability of selection is used to determine the sample trees for each sample group. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page in NatCruise.  
+
+The third approach is the **Big BAF Method**. This method uses a second, larger BAF angle gauge to determine the sample trees on each point. This distributes the samples across all points in an unbiased manner. The `Big BAF` can also be set up in NatCruise on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page.  
+
+
 ### Log Data
 
 On the Tree Edit screen select `Logs` to get to the log entry page (Figure 28). On this screen the user is able to input logs by select the orange `+` symbol at the bottom of the page. To edit the logs select the log row to open the page for the individual log.
