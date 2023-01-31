@@ -173,7 +173,7 @@ The `Plot Trees` page is useful as the user can see all the trees from every plo
 
 Figure 16 - <i>Plot Trees</i>
 
-### Tree Based Cruise Methods
+## Tree Based Cruise Methods
 
 User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 17). On this page the user is able to tally the trees in the selected strata.
 
@@ -181,11 +181,15 @@ User experience for Tree Based Cruise Methods is a little different than Plot Ba
 
 Figure 17 - <i>Tally Home Screen</p>
 
+### Tally Page
+
 The green tally buttons at the bottom of the screen have four different sets of characters (Figure 18). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
 
 Figure 18 - <i>Tally Page</i></p> 
+
+### Edit Tree Count
 
 When the three vertical dots are selected it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency (Figure 19). This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees.
 
@@ -193,17 +197,21 @@ When the three vertical dots are selected it will take the user to the `Edit Tre
 
 Figure 19 - <i>Edit Tree Count</i></p>
 
-FSCruiser V3 will indicate an `Insurance` tree by audible noise and the tree row will be highlighted purple (Figure 20).
-
-<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
-
-Figure 20 - <i>Insurance Tree</i></p>
+### Tally Trees Page
 
 The `Trees` page for Tree Based Methods look slightly different than Plot Based. This page allows the user to view all measured trees from the cutting unit. At the bottom of the page the user can add measure trees using the orange `+` button (Figure 21). To edit trees select the edit button on the bottom left corner of the screen. To delete measure trees select the desired tree row and press `DELETE`.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/TallyTreesCount.PNG></p>
 
 Figure 21 - <i>Tally Trees Page</i>
+
+### Tally Insurance Trees
+
+FSCruiser V3 will indicate an `Insurance` tree by audible noise and the tree row will be highlighted purple (Figure 20).
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
+
+Figure 20 - <i>Insurance Tree</i></p>
 
 ## Data Entry
 
