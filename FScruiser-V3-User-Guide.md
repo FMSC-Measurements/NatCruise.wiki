@@ -203,7 +203,7 @@ The `Trees` page for Tree Based Methods look slightly different than Plot Based.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/TallyTreesCount.PNG></p>
 
-Figure 21 - <i>Tally Trees Page</i>
+Figure 20 - <i>Tally Trees Page</i>
 
 ### Tally Insurance Trees
 
@@ -211,7 +211,7 @@ FSCruiser V3 will indicate an `Insurance` tree by audible noise and the tree row
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
 
-Figure 20 - <i>Insurance Tree</i></p>
+Figure 21 - <i>Insurance Tree</i></p>
 
 ## Data Entry
 
@@ -255,11 +255,25 @@ The `STANDARD` option is similar to a typical tally screen with the option to ta
 
 Figure 27 - <i>Standard Page</i>
 
+## FCM
+
+Fixed Plot Count Measure is a sampling technique where all the sample trees are counted on each plot but only a portion are measured. There are three different approaches to accomplishing this cruise. 
+
+The first approach is **Measure plots**. This is where all the trees on some of the plots are measured and all the trees on other plots are counted. In this approach the user must ensure that they change all the trees on the plot to either `Count` or `Measure`. This can be accomplished by navigating to the `Tree Edit` page (Figure 16) and changing the `Count/Measure` to the desired `C` or `M` (Figure 28). This can be done by the user either on the plot page or plot trees page. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/C-I-M.PNG></p> 
+
+Figure 28 - <i>Count/Measure</i>
+
+The second approach is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across the plots or a random sample with a 1 in n<sup>th</sup> probability of selection is used to determine the sample trees. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page in NatCruise.  
+
+The third approach is **Small Fixed Plot**. This method uses a second, smaller-radius fixed plot to determine the sample trees for each plot. The smaller plot size will be determined prior to the cruise to ensure there is no bias in tree sampling.
+
 ### PCM
 
 Point Count Measure has three different approaches of determining the sample trees that are to be measured. 
 
-The first approach is **Measure Points**.  This is where all the trees on some of the points are measured. This method provides clusters of measure trees. In this approach the user must ensure that they change all the trees on the plot to either `Count` or `Measure`. This can be accomplished by navigating to the `Tree Edit` page (Figure 16) and changing the `Count/Measure` to the desired `C` or `M` (Figure x). This can be done by the user either on the plot page or plot trees page. Another tip when setting up this cruise is setting the `Frequency` to 1 in NatCruise. 
+The first approach is **Measure Points**.  This is where all the trees on some of the points are measured. This method provides clusters of measure trees. In this approach the user must ensure that they change all the trees on the plot to either `Count` or `Measure`. This can be accomplished by navigating to the `Tree Edit` page (Figure 16) and changing the `Count/Measure` to the desired `C` or `M` (Figure 28). This can be done by the user either on the plot page or plot trees page. Another tip when setting up this cruise is setting the `Frequency` to 1 in NatCruise. 
  
 The second approach to PCM is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across points or a random sample with a 1 in n probability of selection is used to determine the sample trees for each sample group. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page in NatCruise.  
 
@@ -272,17 +286,17 @@ On the Tree Edit screen select `Logs` to get to the log entry page (Figure 28). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogPage.PNG></p>
 
-Figure 28 - <i>Logs Page</i>
+Figure 29 - <i>Logs Page</i>
 
 To edit a log measurement select the desired row and enter data (Figure 29). When selecting `Grade` a box will appear with grade options `1-9` (Figure 30).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogEditPage.PNG></p>
 
-Figure 29 - <i>Log Edit</i>
+Figure 30 - <i>Log Edit</i>
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogGradeSelect.PNG></p>
 
-Figure 30 - <i>Log Grade Select</i>
+Figure 31 - <i>Log Grade Select</i>
 
 ## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
