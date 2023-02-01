@@ -129,7 +129,7 @@ Figure 10 - <i>Cutting Unit Info</i>
 
 ## Plot Based Cruise Methods
 
-FScruiser V3's home page will appear different depending on the cutting units cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will appear as such (Figure 11).
+FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 11). Plot based cruse methods include FIX, FCM, F3P, FIXCNT, PNT, PCM, P3P, and 3PPNT. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
@@ -175,7 +175,7 @@ Figure 16 - <i>Plot Trees</i>
 
 ## Tree Based Cruise Methods
 
-User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 17). On this page the user is able to tally the trees in the selected strata.
+User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 17). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include 100, STR, 3P, and S3P. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
