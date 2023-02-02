@@ -288,7 +288,7 @@ On the Tree Edit screen select `Logs` to get to the log entry page (Figure 28). 
 
 Figure 29 - <i>Logs Page</i>
 
-To edit a log measurement select the desired row and enter data (Figure 29). When selecting `Grade` a box will appear with grade options `1-9` (Figure 30).
+To edit a log measurement select the desired row and enter data (Figure 29). When selecting `Grade` a box will appear with grade options `0-9` (Figure 30).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogEditPage.PNG></p>
 
