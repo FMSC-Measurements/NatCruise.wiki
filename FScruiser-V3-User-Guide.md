@@ -185,6 +185,8 @@ Figure 17 - <i>Tally Home Screen</p>
 
 The green tally buttons at the bottom of the screen have four different sets of characters (Figure 18). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
 
+**Note:** When using `ClickerSelecter` **Sample Selector Type** with the STR cruse method, the behavior of the tally buttons change. When a tally button is pressed the tree count is incremented by the sampling frequency and a sample tree is created. This is to help with the process of [Clicker Tallying](../Cruising-Glossary#clicker-tallying)
+
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
 
 Figure 18 - <i>Tally Page</i></p> 
