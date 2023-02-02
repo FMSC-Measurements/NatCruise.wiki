@@ -132,11 +132,11 @@ Select the desired Stratum from the list on the left and check the boxes for the
 
 <p align = "center">Figure 9 – <i>Stratum Cutting Units setup</i></p>
 
-### Sample Groups
+## Sample Groups
 
 You will establish sample groups, frequencies (if applicable), and subpopulations (species lists) through the two submenus within Sample Groups.
 
-#### Sample Group Details
+### Sample Group Details
 
 Sample Group Details is where you will enter the sample group Code that will be displayed on the tally/plot page in FS Cruiser V3. Code and Primary Product are required fields. In addition, a Description, Secondary Product, Biomass Product, Cut/Leave designation, and Live/Dead Default can be set. If no choices are made, the program will default to Cut and Live (Figure 10). If the sample method selected involves frequency sampling, related field entry will be available (frequency, insurance frequency, sample selector type, big BAF, KZ, etc. depending on cruise method).
 
@@ -146,7 +146,7 @@ Sample Group Details is where you will enter the sample group Code that will be 
 
 There is a checkbox in this menu for Tally by Species. If checked, trees will be tallied at the Species Level. If left unchecked, trees will be tallied at the Sample Group level.
 
-#### Subpopulations
+### Subpopulations
 
 Use this menu to assign species to the selected Sample Group. Species codes can be selected from the drop down, or a new code can be typed in. Press the green plus button to add the species to the list. The default Live/Dead indicator is determined by the Sample Group default but can be changed after the species code is added. Adding a duplicate of an existing species code will create a copy with the opposite Live/Dead default (Figure 11). The program will not allow more than two replicates of the same species code.
 
