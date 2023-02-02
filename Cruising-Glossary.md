@@ -10,6 +10,7 @@ Cruise Method: [Point Sampling using Probability Proportional to Prediction](../
 
 # B
 ### Blocked Sampling 
+A method of sampling trees where samples are distributed in blocks. Typically `frequency x 10 = block size`. This method balances a guaranteed number of samples with hard to predict sampling. This is the default for [STR](#str) cruise method.
 
 ### BAF 
 Stratum Field: Basal Area Factor
@@ -17,6 +18,9 @@ Stratum Field: Basal Area Factor
 # C
 ### Child Record  
 A record that is one of many belonging to another record. i.e. trees with in a plot, plots with in a cutting unit. 
+
+### Clicker Tallying
+Method of sampling trees using a hand clicker. With this sampling method, the user rather than the cruising application determins when a sample should be taken.
 
 ### Cutting Unit 
 Area of timber designated for harvest
@@ -100,6 +104,7 @@ A subdivision of a forest based on the group of trees with the same species, com
 A subset of the total population, under a sample group, that define what species belong to a sample group.
 
 ### Systematic Sampling
+A method of sampling where one sample is guaranteed to occur once over a given frequency. This is the sampling method used for all [plot based cruise methods](../List-Of-Cruising-Methods#plot-based-cruising-methods) that use a sampling frequency. This sampling method is also an option for [STR](#str), where it may be a better option when expected number of samples is low.
 
 # T
 ### TIM 
