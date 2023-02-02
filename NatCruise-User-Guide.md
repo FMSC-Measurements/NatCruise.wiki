@@ -15,18 +15,18 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ***
 
-## About NatCruise 
+# About NatCruise 
 
 NatCruise is part of the third generation of software for the U.S. Forest Service’s [National Cruise System](http://www.fs.fed.us/fmsc/measure/cruising/). It is used to establish new sales, customize data entry forms, and modify cruise designs. It is designed to work with the latest versions of Cruise Processing and Cruise Design. NatCruise serves as an intermediate desktop software solution while a server-based cruise management system is developed (anticipated release in fall 2023).
 NatCruise currently supports the cruise methods outlined in the [Timber Cruising Handbook](https://usdagcc.sharepoint.com/sites/fs-orms/orms-directives/Pages/Browse-Directives.aspx) (FSH 2409.12), including 100 percent cruise, fixed plot, fixed count-measure, point sampling, point count-measure, sample tree, 3P, fixed plot-3P, point-3P, 3P-point, and fixed plot-count.
 This document is a work in progress and may be changed frequently.
 
-## Installation
+# Installation
 
 Installation files for NatCruise can be obtained from the Forest Management Service Center personnel while in testing. Following production release installation files will be available on the Software Center for Forest Service users, or from the [Forest Management Service Center website](https://www.fs.usda.gov/forestmanagement/aboutus/fmsc.shtml) for others. The default directory for all cruise files and template files is
 ```C:/users/<username>/Documents/CruiseFiles/```
 
-## Using NatCruise
+# Using NatCruise
 
 The opening screen for NatCruise contains a File menu and a Tool menu. The File menu has five options: New Cruise, New Template, Open File, Open Recent, and Exit. The Tool menu has one option to combine files. Version information is found at the top of the window (Figure 1). 
 
@@ -40,11 +40,11 @@ Once a cruise file is created or an existing cruise file is opened, the best way
 
 <p align = "center">Figure 2 – <i>nested menus within NatCruise</i></p>
 
-### Saving Changes
+## Saving Changes
 
 There is no `Save` option in the File menu because changes are automatically saved whenever you check a box or click into a new textbox. If the program crashes all changes prior to that point will be retained.
 
-## Create New Cruise
+# Create New Cruise
 
 The `New Cruise` button will launch a Create New Cruise window (Figure 3).
 
@@ -154,7 +154,7 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 <p align = "center">Figure 11 – <i>Subpopulations setup</i></p>
 
-## Field Data
+# Field Data
 
 Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. The arrow on the right can be used to pull up specific tree data (Figure 12).
 
@@ -162,7 +162,7 @@ Once data is collected in the field it can be viewed in this section. The data c
 
 <p align = "center">Figure 12 – <i>Field Data</i></p>
 
-## Species
+# Species
 
 The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 13). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
 
@@ -170,7 +170,7 @@ The Species menu shows species codes present in the Template File, as well as an
 
 <p align = "center">Figure 13 – <i>Species Setup</i></p>
 
-## Audit Rules
+# Audit Rules
 
 Audit rules can be used to test entered tree data. If data violates the Audit Rules a warning will be generated within FS Cruiser V3 as well as within the Cruise Processing program. Errors triggered by audit rules can be suppressed to enable processing, so audit rules like minimum heights can be used even if they may be violated on rare occasions.
 
@@ -184,7 +184,7 @@ To apply the audit rule to a Species, Product, and Live/Dead combination, highli
 
 To delete an Audit Rule or to delete a Population from an audit rule, highlight the desired line and press the appropriate Delete button at the bottom of the screen.
 
-## Tree Default Values
+# Tree Default Values
 
 The Tree Defaults table displays a list of species code/product combinations present in the Template File. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
 
@@ -192,11 +192,11 @@ The Tree Defaults table displays a list of species code/product combinations pre
 
 <p align = "center">Figure 15 – <i>Tree Default Values setup</i></p>
 
-## Design Templates
+# Design Templates
 
 Templates for each cruise method can be edited or new templates can be created using the Design Templates menu.
 
-### Stratum Template
+## Stratum Template
 
 A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be set for each cruise method. To create a new template, type the code into the box on the left and hit the green “+” button (Figure 16).
 
@@ -204,7 +204,7 @@ A default Code, Yield Component, and Basal Area Factor or Fixed Plot Size can be
 
 <p align = "center">Figure 16 – <i>Stratum Template setup</i></p>
 
-### Tree Fields and Log Fields
+## Tree Fields and Log Fields
 
 Default fields can be established for each Template, as well as assigning default values and either locking or hiding each one. Highlight the desired template on the left to edit the associated fields. Fields can be added and removed using the green “+” or the red “-“ buttons (Figure 17).
 
@@ -212,7 +212,7 @@ Default fields can be established for each Template, as well as assigning defaul
 
 <p align = "center">Figure 17 – <i>Tree Fields setup</i></p>
 
-## Design Checks
+# Design Checks
 
 This section should be viewed at the end of creating a cruise to see if anything was missed. Here NatCruise will display error or warning messages to let the user know where there may be a design flaw or mistake (Figure 18).
 
@@ -220,7 +220,7 @@ This section should be viewed at the end of creating a cruise to see if anything
 
 <p align = "center">Figure 18 – <i>Design Checks Messages</i></p>
 
-## Template (.cut) Files
+# Template (.cut) Files
 
 In the current version of NatCruise, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
 
