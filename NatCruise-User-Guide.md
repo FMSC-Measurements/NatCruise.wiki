@@ -140,6 +140,8 @@ You will establish sample groups, frequencies (if applicable), and subpopulation
 
 Sample Group Details is where you will enter the sample group Code that will be displayed on the tally/plot page in FS Cruiser V3. Code and Primary Product are required fields. In addition, a Description, Secondary Product, Biomass Product, Cut/Leave designation, and Live/Dead Default can be set. If no choices are made, the program will default to Cut and Live (Figure 10). If the sample method selected involves frequency sampling, related field entry will be available (frequency, insurance frequency, sample selector type, big BAF, KZ, etc. depending on cruise method).
 
+For STR cruise method **sample selector type** field will be visible and allow for three options: BlockSelecter, SystematicSelecter, or ClickerSelecter. The default is BlockSelecter which uses [Blocked Sampling](../Cruising-Glossary#blocked-sampling). The ClickerSelecter option allows for [clicker tallying](../Cruising-Glossary#clicker-tallying). Where the cruiser is keeping track of the tally using a hand clicker and entering trees at the desired frequency. When clicker tallying, FScruiser will increase the tree count by the frequency and generate a tree record when the tally button is pressed, rather than incrementing it by just one. 
+
 ![Figure 10 – Sample Group Details page](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/SampleGroups.PNG)
 
 <p align = "center">Figure 10 – <i>Sample Group Details page</i></p>
