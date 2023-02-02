@@ -1,68 +1,101 @@
-**100** - 100 Percent Cruise Method
+# 100  
+Cruise Method: 100 Percent
 
-**3P** - Probability Proportional to Prediction
+# 3P 
+Cruise Method: Probability Proportional to Prediction
 
-**3PPNT** -  Point Sampling using Probability Proportional to Prediction
+# 3PPNT 
+Cruise Method: Point Sampling using Probability Proportional to Prediction
 
-**Blocked Sampling** - 
+# Blocked Sampling 
 
-**BAF**- Basal Area Factor
+# BAF 
+Tree Field: Basal Area Factor
 
-**Cutting Unit** - Area of timber designated for harvest
+# Child Record  
+A record that is one of many belonging to another record. i.e. trees with in a plot, plots with in a cutting unit. 
 
-**DBH** - Diameter and Basal Height
+# Cutting Unit 
+Area of timber designated for harvest
 
-**DOB** - 
+# DBH 
+Tree Field: Diameter and Basal Height
 
-**F3P** - Fixed Area Plot with 3P Subsampling
+# DOB 
+Tree Field: Diameter Outside Bark
 
-**FCM** - Fixed Count/Measure
+# F3P 
+Cruise Method: Fixed Area Plot with 3P Subsampling
 
-**FIA Code** - Forest Inventory and Analysis
+# FCM
+Cruise Method: Fixed Count/Measure
 
-**FIX** - Fixed Plot
+# FIA Code
+Species Field: Forest Inventory and Analysis
 
-**FIXCNT** - Fixed Count Plot Method
+# FIX
+Cruise Method: Fixed Plot
 
-**FMSC** - Forest Management Service Center
+# FIXCNT 
+Cruise Method: Fixed Count Plot Method
 
-**FPS** - Fixed Plot Size
+# FMSC 
+Forest Management Service Center
 
-**Insurance Tree** - 
+# FPS 
+Stratum Field: Fixed Plot Size.
 
-**Insurance Frequency** - 
+# Insurance Tree
 
-**KZ** - Total estimated volume of a population divided by the number of desired 3P sample trees.
 
-**KPI** - Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
+# Insurance Frequency 
 
-**NatCruise** - National Cruise Systems
+# KZ
+Total estimated volume of a population divided by the number of desired 3P sample trees.
 
-**P3P** - Point Sampling with 3P Subsampling
+# KPI
+Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
 
-**PCM** - Point Count/Measure
+# NatCruise
+National Cruise Systems
 
-**Plot** - Area selected that can be used to survey and expanded to estimate the entire population.
+# P3P
+Cruise Method: Point Sampling with 3P Subsampling
 
-**PNT** - Point Sampling
+# PCM 
+Cruise Method: Point Count/Measure
 
-**PCM** - Point Count/Measure
+# Plot 
+Area selected that can be used to survey and expanded to estimate the entire population.
 
-**Sample Group** - 
+# PNT 
+Cruise Method: Point Sampling
 
-**S3P** - Sample Tree with 3P
+# PCM 
+Cruise Method: Point Count/Measure
 
-**STR** - Single trees are sampled with equal probability of selection
+# Sample Group
+Part of the Stratum Design. This is where most options that determine rate of sampling are defined. 
 
-**Stratum** - A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
+# S3P 
+Cruise Method: Sample Tree with 3P
 
-**Subpopulation** - A subset of the total population
+# STR 
+Cruise Method: Single trees are sampled with equal probability of selection
 
-**Systematic Sampling** -
+# Stratum 
+A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
 
-**TIM** - Timber Information Manager
+# Subpopulation 
+A subset of the total population, under a sample group, that define what species belong to a sample group.
 
-**UOM** - Unit of Measure
+# Systematic Sampling
+
+# TIM 
+Timber Information Manager
+
+# UOM 
+Cruise Field: Unit of Measure. Although, FixCNT cruise method allow for different UOM at the Sample Group level. 
 
 
 
