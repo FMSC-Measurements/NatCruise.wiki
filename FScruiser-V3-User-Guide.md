@@ -301,6 +301,27 @@ Figure 31 - <i>Log Grade Select</i>
 ## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
 ## Appendices
+### Settings
+
+To reach the settings page select the gear symbol at the bottom of the home page of FSCruiser. The settings page will display five options. The first option is to turn on the `Analytics`. The second option is to turn on the `Crash/Error Reports`. The third option is to `Use New Limitin Distance Calculator`. Users should leave the limiting distance calculator unchecked. This option may not remain long as creators of this system are ensuring there is only one limiting distance calculation.
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/SettingsPage.PNG></p>
+
+Figure 32 - <i>Settings Page</i>
+
+### Database Utilities
+
+The `DATABASE UTILITIES` button will open up another page with useful options. The first option is to `RESET DATABASE`. This will erase all of the cruise files that are uploaded onto FSCruiser V3. Prior to being deleted the program will ask the user if they would like to backup the cruise data prior to resetting the database. By selecting `Yes` it will take the user to a page similar to the `Importing cruise files` to save the database. The second option is `BACKUP DATEBASE`. This is the same as backing up the database prior to resetting it. This will take the user to the same files page as importing a cruise file. The final option in the database utilities page is `LOAD DATABASE`. This option allows the user to upload a saved database. 
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/DatabaseUtilities.PNG></p>
+
+Figure 33 -<i>Database Utilities</i>
+
+### Privacy Policy
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PrivacyPolicy.PNG></p>
+
+Figure 34 - <i>Privacy Policy</i>
 
 ### Locating Files on Android
 
