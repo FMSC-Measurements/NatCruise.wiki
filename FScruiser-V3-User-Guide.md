@@ -255,7 +255,7 @@ The `STANDARD` option is similar to a typical tally screen with the option to ta
 
 Figure 27 - <i>Standard Page</i>
 
-## FCM
+### FCM
 
 Fixed Plot Count Measure is a sampling technique where all the sample trees are counted on each plot but only a portion are measured. There are three different approaches to accomplishing this cruise. 
 
