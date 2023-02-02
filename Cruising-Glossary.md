@@ -1,16 +1,16 @@
 # 100  
-Cruise Method: 100 Percent
+Cruise Method: [100 Percent](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 # 3P 
-Cruise Method: Probability Proportional to Prediction
+Cruise Method: [Probability Proportional to Prediction]](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 # 3PPNT 
-Cruise Method: Point Sampling using Probability Proportional to Prediction
+Cruise Method: [Point Sampling using Probability Proportional to Prediction](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # Blocked Sampling 
 
 # BAF 
-Tree Field: Basal Area Factor
+Stratum Field: Basal Area Factor
 
 # Child Record  
 A record that is one of many belonging to another record. i.e. trees with in a plot, plots with in a cutting unit. 
@@ -25,19 +25,19 @@ Tree Field: Diameter and Basal Height
 Tree Field: Diameter Outside Bark
 
 # F3P 
-Cruise Method: Fixed Area Plot with 3P Subsampling
+Cruise Method: [Fixed Area Plot with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # FCM
-Cruise Method: Fixed Count/Measure
+Cruise Method: [Fixed Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # FIA Code
 Species Field: Forest Inventory and Analysis
 
 # FIX
-Cruise Method: Fixed Plot
+Cruise Method: [Fixed Plot](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # FIXCNT 
-Cruise Method: Fixed Count Plot Method
+Cruise Method: [Fixed Count Plot Method](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # FMSC 
 Forest Management Service Center
@@ -51,7 +51,7 @@ Stratum Field: Fixed Plot Size.
 # Insurance Frequency 
 
 # KZ
-Total estimated volume of a population divided by the number of desired 3P sample trees.
+Sample Group Field: Total estimated volume of a population divided by the number of desired 3P sample trees.
 
 # KPI
 Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
@@ -60,28 +60,28 @@ Estimated volume or value given to an individual tree by the cruiser during a 3P
 National Cruise Systems
 
 # P3P
-Cruise Method: Point Sampling with 3P Subsampling
+Cruise Method: [Point Sampling with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # PCM 
-Cruise Method: Point Count/Measure
+Cruise Method: [Point Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # Plot 
 Area selected that can be used to survey and expanded to estimate the entire population.
 
 # PNT 
-Cruise Method: Point Sampling
+Cruise Method: [Point Sampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # PCM 
-Cruise Method: Point Count/Measure
+Cruise Method: [Point Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # Sample Group
 Part of the Stratum Design. This is where most options that determine rate of sampling are defined. 
 
 # S3P 
-Cruise Method: Sample Tree with 3P
+Cruise Method: [Sample Tree with 3P](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 # STR 
-Cruise Method: Single trees are sampled with equal probability of selection
+Cruise Method: [Single trees are sampled with equal probability of selection](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 # Stratum 
 A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
