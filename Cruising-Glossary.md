@@ -95,7 +95,7 @@ Part of the Stratum Design. This is where most options that determine rate of sa
 Cruise Method: [Sample Tree with 3P](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 ### STR 
-Cruise Method: [Single trees are sampled with equal probability of selection](../List-Of-Cruising-Methods#tree-based-cruising-methods)
+Cruise Method: [Single trees are sampled with equal probability of selection](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#sample-tree-with-complete-tally-str)
 
 ### Stratum 
 A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
