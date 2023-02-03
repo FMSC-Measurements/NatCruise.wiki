@@ -19,7 +19,7 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 FSCruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FSCruiser V3 is designed to operate on the Android operating systems. 
 
-FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including [100 percent cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), fixed plot, fixed count-measure, point sampling, point count-measure, [sample tree](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), classical 3P, fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
+FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including [100 percent cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), fixed plot, fixed count-measure, point sampling, point count-measure, [sample tree](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), classical [3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), fixed plot-3P, point-3P, 3P-point, sample tree-3P, and fix-count.
 
 ## Installation
 
