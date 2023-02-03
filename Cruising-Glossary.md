@@ -3,7 +3,7 @@
 Cruise Method: [100 Percent](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#100-percent-cruise-100)
 
 ### 3P 
-Cruise Method: [Probability Proportional to Prediction](../List-Of-Cruising-Methods#tree-based-cruising-methods)
+Cruise Method: [Probability Proportional to Prediction](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
 
 ### 3PPNT 
 Cruise Method: [Point Sampling using Probability Proportional to Prediction](../List-Of-Cruising-Methods#plot-based-cruising-methods)
