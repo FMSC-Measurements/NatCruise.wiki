@@ -3,7 +3,7 @@
 Cruise Method: [100 Percent](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 ### 3P 
-Cruise Method: [Probability Proportional to Prediction]](../List-Of-Cruising-Methods#tree-based-cruising-methods)
+Cruise Method: [Probability Proportional to Prediction](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 ### 3PPNT 
 Cruise Method: [Point Sampling using Probability Proportional to Prediction](../List-Of-Cruising-Methods#plot-based-cruising-methods)
