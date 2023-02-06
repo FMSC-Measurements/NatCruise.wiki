@@ -107,7 +107,7 @@ The `CRUISERS` option allows the user to input their initials for the cruise. Th
 
 ### Utilities 
 
-The `Utilities` option has the Limiting Distance Calculator tool allows the user to calculate limiting distance. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 8).
+The `Utilities` option has the Limiting Distance Calculator tool. This allows the user to calculate limiting distance while ensuring a uniformed equation is being applied across the forest. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 8).
 
 <img width="40%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LimitDistance.PNG></p>
 
@@ -117,7 +117,7 @@ Figure 8 - <i>Limiting Distance</i>
 
 Figure 9 - <i>Select Cutting Units</i>
 
-To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop up will display the cutting unit number and descriptions for each unit that was entered into the cruise file from National Cruise Systems.
+To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop-up menu will display the cutting unit number and descriptions for each unit as they were entered into the cruise file from National Cruise Systems.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/UnitsTab.PNG></p>
 
@@ -141,7 +141,7 @@ Figure 12 - <i>Plots Home Screen</p>
 
 ### Plots Page
 
-The `Plots` page displays the plots for the selected cutting unit (Figure 13). To create a new plot select the orange `+` symbol at the bottom of the page. To edit a plot select the `pencil` symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 14). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. 
+The `Plots` page gives the user the ability to create plots for the selected cutting unit (Figure 13). To create a new plot select the orange `+` symbol at the bottom of the page. To edit the plot select the edit (pencil) symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 14). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. If the three vertical dots are accidently selected the user can `swipe` the row left to make the `DELETE` option disappear.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plots.PNG></p>
 
@@ -149,7 +149,7 @@ Figure 13 - <i>Plots</i>
 
 ### Edit Plots
 
-The `Edit plot` page allows the user to create a new plot by inputting the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum that is associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
+The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
@@ -157,13 +157,13 @@ Figure 14 - <i>Edit Plot</i>
 
 ### Tree Edit
 
-Once a plot is selected it gives the user access to tree data entry (Figure 15). The green boxes at the bottom of the plot entry screen displays the trees that were entered into the cruise file from National Cruise Systems. Each box displays the Stratum, Sample Group, Species, and Live/Dead. To enter a tree select the green box that coincides with the tree in the field. The `Measure Trees` will be highlighted green. To enter data select the highlighted row. This will create a drop down box at the top of screen. This drop down gives the user the ability to enter the measurements for the specific tree. For more detailed data entry select the `EDIT` button. For cruises with logs select the `LOGS` button to open the logs entry page. To close the drop down page select the `HIDE` option. The `PREV` and `NEXT` buttons at the top of the box will take the user to the previous or next tree on the plot list. 
+Once a plot is selected it gives the user access to enter tree data (Figure 15). The green boxes at the bottom of the plot entry screen displays the trees that were entered into the cruise file from National Cruise Systems. Each box displays the Stratum, Sample Group, Species, and Live/Dead. To enter a tree select the green box that coincides with the tree in the field. When a `Measure Trees` is selected it will be highlighted green. To enter data select the highlighted row. This will create a drop down menu at the top of screen. This drop down menu allows the user to enter the measurements for the specific tree. For more detailed data entry select the `EDIT` button. For cruises with log data select the `LOGS` button to open the logs entry page. To close the drop down page select the `HIDE` option. The `PREV` and `NEXT` buttons at the top of the drop down menu will take the user to the previous or next tree in that plot. 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Plotsdropdown.PNG></p>
 
 Figure 15 - <i>Plot One</i>
 
-The tree edit page allows the the user to fully edit the tree selected (Figure 16). On this screen you can edit: Tree #, Stratum, Sample Group, Species, Live/Dead, Initials, Count/Measure, and desired tree measurements.
+The tree edit page allows the user to fully edit the selected tree (Figure 16). On this screen you can edit: Tree #, Stratum, Sample Group, Species, Live/Dead, Initials, Count/Measure, and desired tree measurements.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tree%235.PNG></p>
 
@@ -171,7 +171,7 @@ Figure 16 - <i>Edit Tree</i>
 
 ### Plot Trees
 
-The `Plot Trees` page is useful as the user can see all the trees from every plot in one place (Figure 17). This page can be navigated to from the Plots Home Screen (Figure 12). The option `Only Trees With Errors` will show trees that have error messages. To edit a tree first select the desired tree row then select the green edit symbol in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner.
+The `Plot Trees` page is useful as the user can view all the trees from the cutting unit (Figure 17). This page can be navigated to from the Plots Home Screen (Figure 12). The option `Only Trees With Errors` in the top right hand corner will only show trees that have error messages. To edit a tree first select the desired tree row. Once selected the tree row should turn blue. Then select the green edit symbol (pencil) in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner. By selecting `ALL` a pop-up menu will appear showing the plots that have trees. This is useful if the user wants to look at a specific plot without going to the data entry page.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PlotTreesPage.PNG></p>
 
@@ -179,7 +179,7 @@ Figure 17 - <i>Plot Trees</i>
 
 ## Tree Based Cruise Methods
 
-User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include 100, STR, 3P, and S3P. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
+User experience for Tree Based Cruise Methods is slightly different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include 100, STR, 3P, and S3P. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
@@ -187,7 +187,7 @@ Figure 18 - <i>Tally Home Screen</p>
 
 ### Tally Page
 
-The green tally buttons at the bottom of the screen have four different sets of characters (Figure 19). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound and the tally row will appear green with the tree number to alert the user. 
+The green tally buttons at the bottom of the screen have four different sets of characters (Figure 19). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound from the device (or vibrate if that setting is on) and the tally row will appear green with the tree number to alert the user. 
 
 **Note:** When using `ClickerSelecter` **Sample Selector Type** with the STR cruse method, the behavior of the tally buttons change. When a tally button is pressed the tree count is incremented by the sampling frequency and a sample tree is created. This is to help with the process of [Clicker Tallying](../Cruising-Glossary#clicker-tallying)
 
@@ -197,7 +197,7 @@ Figure 19 - <i>Tally Page</i></p>
 
 ### Edit Tree Count
 
-When the three vertical dots are selected it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency (Figure 20). This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees.
+When the three vertical dots are selected on a green box it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency (Figure 20). This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees. Note that if there are already trees tallied the 'Tree Count' entered will add to the already tallied trees. The new tree count will appear adjacent to the entered value.
 
 <img width="29.5%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditTreeCount.PNG></p>
 
@@ -213,7 +213,7 @@ Figure 21 - <i>Tally Trees Page</i>
 
 ### Tally Insurance Trees
 
-FSCruiser V3 will indicate an `Insurance` tree by audible noise and the tree row will be highlighted purple (Figure 22).
+FSCruiser V3 will indicate an `Insurance` tree by audible noise (or vibration) and the tree row will be highlighted purple (Figure 22).
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/InsuranceTree.PNG></p>
 
