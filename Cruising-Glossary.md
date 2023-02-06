@@ -27,7 +27,7 @@ Area of timber designated for harvest
 
 # D
 ### DBH 
-Tree Field: Diameter and Basal Height
+Tree Field: Diameter at breast Height
 
 ### DOB 
 Tree Field: Diameter Outside Bark
