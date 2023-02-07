@@ -133,7 +133,7 @@ Figure 11 - <i>Cutting Unit Info</i>
 
 ## Plot Based Cruise Methods
 
-FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 12). Plot based cruse methods include FIX, FCM, F3P, FIXCNT, PNT, PCM, P3P, and 3PPNT. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
+FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 12). Plot based cruse methods include [FIX](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fix), [FCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fcm), [F3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#f3p), [FIXCNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fixcnt),[PNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pnt), [PCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pcm-1), [P3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#p3p), and [3PPNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3ppnt). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
@@ -179,7 +179,7 @@ Figure 17 - <i>Plot Trees</i>
 
 ## Tree Based Cruise Methods
 
-User experience for Tree Based Cruise Methods is slightly different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include 100, STR, 3P, and S3P. To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
+User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include [100](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), [STR](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), [3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), and [S3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#s3p). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods).  
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
