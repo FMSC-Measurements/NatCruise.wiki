@@ -149,7 +149,7 @@ Figure 13 - <i>Plots</i>
 
 ### Edit Plots
 
-The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a `Null plot`. By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
+The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a [Null plot](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#null-plot). By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
