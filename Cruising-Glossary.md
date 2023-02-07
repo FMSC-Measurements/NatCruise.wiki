@@ -71,6 +71,9 @@ Estimated volume or value given to an individual tree by the cruiser during a 3P
 ### NatCruise
 National Cruise Systems
 
+### Null Plot
+Is a plot that is established during a cruise that does not contain any trees.
+
 # P
 ### P3P
 Cruise Method: [Point Sampling with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
