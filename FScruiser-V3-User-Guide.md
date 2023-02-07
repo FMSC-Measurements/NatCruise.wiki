@@ -53,7 +53,7 @@ Figure 3 - <i>Landscape Mode</i>
 
 ## File Management
 
-Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting Backup Database. Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
+Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting [Backup Database](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#database-utilities). Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
 
 It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
 
