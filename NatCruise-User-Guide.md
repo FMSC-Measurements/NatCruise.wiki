@@ -226,7 +226,7 @@ This section should be viewed at the end of creating a cruise to see if anything
 
 In the current version of NatCruise, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
 
-The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.fed.us/forestmanagement/products/measurement/cruising/cruisemanager/index.php)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 19). 
+The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.usda.gov/forestmanagement/aboutus/fmsc.shtml)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 19). 
 
 ![Figure 19 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
 
@@ -272,7 +272,7 @@ Above the two records you will also see a **Resolution** dropdown list with diff
 ![Resolution Options](https://github.com/FMSC-Measurements/NatCruise/raw/master/doc/screenshots/NatCruise/CombineFiles_resolutionOptions.PNG)
 
 ### Downstream Conflicts
-For some record types you may also see a list of *Downstream conflicts*. This refers to conflicts between [child records](../Cruising-Glossary#child-record) of a given record. These Downstream Conflicts are show separate from other conflicts of the same given record type, because how you chose to resolve the conflict for the parent record will determine whether or not you will need to resolve the downstream conflicts. You will only need to select resolutions for the downstream conflicts if you chose one of the resolution options that merge the downstream records. 
+For some record types you may also see a list of *Downstream conflicts*. This refers to conflicts between child records of a given record. These Downstream Conflicts are show separate from other conflicts of the same given record type, because how you chose to resolve the conflict for the parent record will determine whether or not you will need to resolve the downstream conflicts. You will only need to select resolutions for the downstream conflicts if you chose one of the resolution options that merge the downstream records. 
 
 ## Design Mismatch Errors
 In addition to checking for conflicts the combine file process also will check Strata and Sample Groups records to insure compatibility of any cruise data 
