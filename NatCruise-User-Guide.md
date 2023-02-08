@@ -263,7 +263,7 @@ After a resolution has be selected for all the conflicts, click **Resolve Confli
 Above the two records you will also see a **Resolution** dropdown list with different options for resolving the conflict. There are three core resolution options but with a variation for both the output and crew file for a total of six options. 
 
  - Keep ____ File Record 
-    - keeps the file record from the chosen file and discards the other, as well as all child records that may belong to it. This would be a likely option if you accidently entered the same plot data into two files, and wished to only keep one of the copies of the data.
+    - keeps the file record from the chosen file and discards the other, as well as all [child records](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#child-record) that may belong to it. This would be a likely option if you accidently entered the same plot data into two files, and wished to only keep one of the copies of the data.
  - Keep ___ File Record and Merge Downstream Records 
     - keeps the file record from the chosen file and discards the other, child records from both files if any will kept. This would be a likely option if you had two conflicting Cutting Units but wanted to keep all the tree data from both devices.  
  - Modify ___ File Record
