@@ -29,9 +29,6 @@ Area of timber designated for harvest
 ### DBH 
 Tree Field: Diameter at breast Height
 
-### DOB 
-Tree Field: Diameter Outside Bark
-
 # F
 ### F3P 
 Cruise Method: [Fixed Area Plot with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
