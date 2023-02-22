@@ -222,15 +222,35 @@ This section should be viewed at the end of creating a cruise to see if anything
 
 <p align = "center">Figure 18 – <i>Design Checks Messages</i></p>
 
-# Template (.cut) Files
+# Templates
+For many users configuration information that is unlikely to change from cruise to cruse, such as, audit rules, species codes, field defaults, and field headings. Template Files allow you to create a cruise with that information already setup. Note that if you are coming from using Cruise Manager, NatCruise has some changes in how Template Information is set up.
 
-In the current version of NatCruise, Template Files from Version 2 of the National Cruise software suite are used in setup. These .cut files contain information that will be used to fill in default values in new cruises, including species information and field setup settings. 
+Information contained in Template Files
+ - Species Codes
+ - Tree Default Values
+ - Audit Rules
+ - Stratum Templates
+    - Default Field Setups
+ - Field Headings
+ - Reports*
+ - Volume Equations*
+ - Value Equations*
+ - Biomass Equations*
 
-The information in Template Files can be edited directly using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.usda.gov/forestmanagement/aboutus/fmsc.shtml)). To edit a Template File, Click on the Open File button. In the Open File dialog box, use the pull down list at the bottom for Files of type: and select Cruise Template File (*.cut). By default, Template Files will be stored in My Documents/Cruise Files/Template Files. Select a Template File and click Open. The Template Editor allows the user to setup and edit Template data (Figure 19). 
+* only viewable in Cruise Processing
 
-![Figure 19 - Template Editor in Cruise Manager](https://github.com/FMSC-Measurements/NatCruise/raw/Dev/doc/NatCruiseUserGuide/media/image23.png)
+## V2 Template (.cut) Files
 
-<p align = "center">Figure 19 - <i>Template Editor in Cruise Manager</i></p>
+Although NatCruise uses a new format for Template file (.crz3t) it will still allow you to use older V2 (.cut) template files. Either when creating a new cruise or by opening it using the File->Open menu item, it will allow you to convert your V2 template to a V3 template. 
+
+V2 template files can be obtained by installing Cruise Manager. By default, V2 Template Files will be stored in `My Documents/Cruise Files/Template Files`. Editing of V2 templates is only supported by using Cruise Manager (available in the Forest Service Software Center or from the [Forest Management Service Center website](https://www.fs.usda.gov/forestmanagement/aboutus/fmsc.shtml)). 
+
+There are some notable differences when using a V2 template or converting a V2 template:
+ - V3 template add some connivances, such as adding descriptions to Audit Rules and the ability to set Species or Product to _any_ for Tree Defaults and Audit Rules. If converting a V2 Template file, consider taking advantage of some of these new features. 
+ - V2 allowed for multiple FIA codes per species. If there were more than one FIA code associated with a species code. The FIA code will be blank in V3.
+ - V2 allowed each cruise method to have a default field setup. In V3 this was replaced with the ability to have stratum templates. When a V2 template is used to create a cruise, each cruise method will have a stratum template with its default field setup. 
+ - The Tree Default Table removed the Live/Dead column. Instead for some fields there is now a [fieldName]Dead column that is applied instead when the tree is dead. If there was previously both a live and dead Tree Default associated with a given Species/Product, those two Tree Default records will be combined into a single V3 record.
+ - V2 allowed for multiple Tree Defaults to have the same Species/LiveDead/Product values. This can create an error when converting to V3 and prevent you from using a V2 template file in NatCruise. 
 
 # Combine Files
 The Combine Files page, located under the **Tools** menu, provides the ability to combine data from multiple devices for a given cruise into a single file. This will allow you to process your data in [**Cruise Processing**](https://www.fs.usda.gov/forestmanagement/products/measurement/cruising/cruiseprocessing/index.php), as well as see all you data at once.
