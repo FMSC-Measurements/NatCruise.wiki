@@ -237,7 +237,7 @@ Information contained in Template Files
  - Value Equations*
  - Biomass Equations*
 
-* only viewable in Cruise Processing
+\* only viewable in Cruise Processing
 
 ## V2 Template (.cut) Files
 
