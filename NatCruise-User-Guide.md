@@ -271,7 +271,7 @@ Once you have selected all the files you wish to combine, click **Start Combinin
 In the National Cruise System each record in a cruise is treated as unique when it is created, regardless of its identifying values (Tree Number, Plot Number, Cutting Unit Code...). This helps track data as it moves on an off the device and as it is combined and moved between files. This also helps to prevent issues with duplicated data and incorrectly entered data. Conflicts arise when two separately created records share the same identifying values. Such as two trees with the same tree number, or two plots with the same plot number. 
 
 If any conflicts are found, you will see a page listing the conflicts by record type i.e. Cutting Unit, Tree, Plot.
-For each conflict you will see two panels side-by-side displaying the record from the Crew File as well as the conflicting record already in the Output from one of the previously combined files. 
+For each conflict you will see two panels side-by-side displaying the record from the Crew File as well as the conflicting record already in the Output from one of the previously combined files. Each record will also display the device name where it was originally created.
 
 After a resolution has be selected for all the conflicts, click **Resolve Conflicts and Continue**. The resolution options you chose will be applied and the file will be rechecked. You will see a notification if any conflicts weren't resolved or if any new conflicts found. Otherwise, the process will continue combining files until all files are combined or other conflicts are found.
 
