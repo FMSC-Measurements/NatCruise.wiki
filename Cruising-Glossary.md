@@ -59,7 +59,7 @@ Stratum Field: Fixed Plot Size.
 
 # K
 ### KZ
-Sample Group Field: Total estimated volume of a population divided by the number of desired 3P sample trees.
+Sample Group Field: Indicates the Sampling Rate in a 3P cruise. It is the estimated stratum volume divided by the desired number of sample trees. See section 36.3--4 in the [Cruising Handbook](https://www.fs.usda.gov/im/directives/fsh/2409.12/2409.12_35.6-38.3.pdf)
 
 ### KPI
 Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
