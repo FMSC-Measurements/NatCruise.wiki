@@ -18,13 +18,13 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 ***
 
-## About FSCruiser V3
+# About FSCruiser V3
 
 FSCruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FSCruiser V3 is designed to operate on the Android operating systems. 
 
 FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including [100 percent cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), [fixed plot](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fix), [fixed count-measure](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fcm), [point sampling](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pnt), [point count-measure](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pcm-1), [sample tree](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), [classical 3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), [fixed plot-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#f3p), [point-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#p3p), [3P-point](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3ppnt), [sample tree-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#s3p), and [fix-count](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fixcnt).
 
-## Installation
+# Installation
 
 FSCruiser V3 is designed to be compatible with Android Operating systems, and currently works on Android 5.0 and higher, although some exceptions may exist when Operating Systems are modified by hardware manufacturers (including Trimble and Juniper Systems). The application is available through the Google Play store. 
 
@@ -38,9 +38,9 @@ Figure 1 - <i>Google Play Store</i></p>
 
 The application can be found in the Google Play Store by searching for FSCruiser or USDA Forest Service. By default any software updates will be automatically installed.
 
-## Starting FSCruiser V3
+# Starting FSCruiser V3
 
-### Home Screen
+## Home Screen
 
 The Home Screen of FSCruiser V3 has few options prior to uploading a cruise file. The Home Screen has three options: Select Cruise, Cruisers, and Utilities (Figure 2). Click `Select Cruise` to import a cruise file from National Cruise System. 
 
@@ -54,13 +54,13 @@ If FSCrusier in used in landscape mode the home screen will appear different tha
 
 Figure 3 - <i>Landscape Mode</i>
 
-## File Management
+# File Management
 
 Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting [Backup Database](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#database-utilities). Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
 
 It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
 
-### Importing Cruise Files
+## Importing Cruise Files
 
 FSCruiser V3 has access to the cruise file folder on the Android Operating systems internal storage. Select `Select Cruise` on the Home Screen to access the storage.
 
@@ -94,21 +94,21 @@ At the Return Screen select the cruise file and click `Import`. On the `Select S
 
 Figure 7 - <i>Cruise Options</i>
 
-## Cruising
+# Cruising
 
-### Starting a Cruise
+## Starting a Cruise
 
 The home screen has four options: Select Cutting Units, Sale, Cruisers, and Utilities. `Select Cutting Units` allows the user to select each unit (Figure 9). Selecting `Select Cutting Units` will bring up a drop down with all the cutting units associated with the timber sale (Figure 10). See more below on the specifics of the selected cutting units. 
 
-### Sale
+## Sale
 
 The `SALE` option displays the Sale Name, Sale Number, Region, Forest, and District. 
 
-### Cruisers
+## Cruisers
 
 The `CRUISERS` option allows the user to input their initials for the cruise. The page has the option to ask cruisers initials when tree created. 
 
-### Utilities 
+## Utilities 
 
 The `Utilities` option has the Limiting Distance Calculator tool. This allows the user to calculate limiting distance while ensuring a uniformed equation is being applied across the forest. If variable radius, select the `Variable Radius` tab to turn it green and enter BAF/FPS. If the tab is grey, then it is set for a FIX Radius. Then enter DBH, Slope, Slope Distance, Measuring To, and Azimuth. The `Limiting Distance` will appear at the top of the Orange Box and tell the user whether it `Tree is IN` or the `Tree is OUT` (Figure 8).
 
@@ -126,7 +126,7 @@ To pull up the `Cuttings Unit` page select the `Select Cutting Units`. This pop-
 
 Figure 10 - <i>Cutting Units</i>
 
-### Cutting Unit Info
+## Cutting Unit Info
 
 This page displays the Cutting Unit Code, Description, and any Remarks for the user that was entered in National Cruise System.
 
@@ -134,7 +134,7 @@ This page displays the Cutting Unit Code, Description, and any Remarks for the u
 
 Figure 11 - <i>Cutting Unit Info</i>
 
-## Plot Based Cruise Methods
+# Plot Based Cruise Methods
 
 FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 12). Plot based cruse methods include [FIX](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fix), [FCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fcm), [F3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#f3p), [FIXCNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fixcnt),[PNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pnt), [PCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pcm-1), [P3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#p3p), and [3PPNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3ppnt). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
 
@@ -142,7 +142,7 @@ FScruiser V3's home page will appear different depending on the selected cutting
 
 Figure 12 - <i>Plots Home Screen</p>
 
-### Plots Page
+## Plots Page
 
 The `Plots` page gives the user the ability to create plots for the selected cutting unit (Figure 13). To create a new plot select the orange `+` symbol at the bottom of the page. To edit the plot select the edit (pencil) symbol on the right side of the plot row. The edit button will bring the user to the `Edit Plot` page (Figure 14). By selecting the three vertical dots on the far right side it will give the user the option to delete the plot. If the three vertical dots are accidently selected the user can `swipe` the row left to make the `DELETE` option disappear.
 
@@ -150,7 +150,7 @@ The `Plots` page gives the user the ability to create plots for the selected cut
 
 Figure 13 - <i>Plots</i>
 
-### Edit Plots
+## Edit Plots
 
 The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a [Null plot](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#null-plot). By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
@@ -158,7 +158,7 @@ The `Edit plot` page gives the user the ability to enter all the plot data inclu
 
 Figure 14 - <i>Edit Plot</i>
 
-### Tree Edit
+## Tree Edit
 
 Once a plot is selected it gives the user access to enter tree data (Figure 15). The green boxes at the bottom of the plot entry screen displays the trees that were entered into the cruise file from National Cruise Systems. Each box displays the Stratum, Sample Group, Species, and Live/Dead. To enter a tree select the green box that coincides with the tree in the field. When a `Measure Trees` is selected it will be highlighted green. To enter data select the highlighted row. This will create a drop down menu at the top of screen. This drop down menu allows the user to enter the measurements for the specific tree. For more detailed data entry select the `EDIT` button. For cruises with log data select the `LOGS` button to open the logs entry page. To close the drop down page select the `HIDE` option. The `PREV` and `NEXT` buttons at the top of the drop down menu will take the user to the previous or next tree in that plot. 
 
@@ -172,7 +172,7 @@ The tree edit page allows the user to fully edit the selected tree (Figure 16). 
 
 Figure 16 - <i>Edit Tree</i>
 
-### Plot Trees
+## Plot Trees
 
 The `Plot Trees` page is useful as the user can view all the trees from the cutting unit (Figure 17). This page can be navigated to from the Plots Home Screen (Figure 12). The option `Only Trees With Errors` in the top right hand corner will only show trees that have error messages. To edit a tree first select the desired tree row. Once selected the tree row should turn blue. Then select the green edit symbol (pencil) in the bottom left corner. To filter trees select the `ALL` option next to plot in the top left corner. By selecting `ALL` a pop-up menu will appear showing the plots that have trees. This is useful if the user wants to look at a specific plot without going to the data entry page.
 
@@ -180,7 +180,7 @@ The `Plot Trees` page is useful as the user can view all the trees from the cutt
 
 Figure 17 - <i>Plot Trees</i>
 
-## Tree Based Cruise Methods
+# Tree Based Cruise Methods
 
 User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include [100](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), [STR](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), [3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), and [S3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#s3p). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods).  
 
@@ -188,7 +188,7 @@ User experience for Tree Based Cruise Methods is a little different than Plot Ba
 
 Figure 18 - <i>Tally Home Screen</p>
 
-### Tally Page
+## Tally Page
 
 The green tally buttons at the bottom of the screen have four different sets of characters (Figure 19). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound from the device (or vibrate if that setting is on) and the tally row will appear green with the tree number to alert the user. 
 
@@ -198,7 +198,7 @@ The green tally buttons at the bottom of the screen have four different sets of 
 
 Figure 19 - <i>Tally Page</i></p> 
 
-### Edit Tree Count
+## Edit Tree Count
 
 When the three vertical dots are selected on a green box it will take the user to the `Edit Tree Count` page. This page displays the Tree Count, Frequency, and Insurance Frequency (Figure 20). This page allows the user to edit the `Tree Count` by inputting the new count. Be sure to add a "-" symbol if subtracting trees. Note that if there are already trees tallied the 'Tree Count' entered will add to the already tallied trees. The new tree count will appear adjacent to the entered value.
 
@@ -206,7 +206,7 @@ When the three vertical dots are selected on a green box it will take the user t
 
 Figure 20 - <i>Edit Tree Count</i></p>
 
-### Tally Trees Page
+## Tally Trees Page
 
 The `Trees` page for Tree Based Methods look slightly different than Plot Based. This page allows the user to view all measured trees from the cutting unit. At the bottom of the page the user can add measure trees using the orange `+` button (Figure 21). To edit trees select the edit button on the bottom left corner of the screen. To delete measure trees select the desired tree row and press `DELETE`.
 
@@ -214,7 +214,7 @@ The `Trees` page for Tree Based Methods look slightly different than Plot Based.
 
 Figure 21 - <i>Tally Trees Page</i>
 
-### Tally Insurance Trees
+## Tally Insurance Trees
 
 FSCruiser V3 will indicate an `Insurance` tree by audible noise (or vibration) and the tree row will be highlighted purple (Figure 22).
 
@@ -222,9 +222,9 @@ FSCruiser V3 will indicate an `Insurance` tree by audible noise (or vibration) a
 
 Figure 22 - <i>Insurance Tree</i></p>
 
-## Data Entry
+# Data Entry
 
-### 3P
+## 3P
 
 3P Sampling can be used in conjunction with both `Tree Based` and `Area Based` cruise methods. Entering data in FSCruiser V3 for 3P cruises are the same as other Area and Tree based cruises. The only difference is when conducting a 3P cruise FSCruiser will ask the user to enter the KPI for each tallied tree or plot tree. When selecting the tree button the window below (Figure 23) will appear. Type in the desired KPI then select `OK` to tally or enter tree into the plot.
 
@@ -244,7 +244,7 @@ Tally based 3P cruises. At the bottom of each tally button the cumulative total 
 
 Figure 25 - <i>3P Tally</i>
 
-### FIXCNT
+## FIXCNT
 
 FIXCNT is another cruise method designed to estimate the number of trees per acre. This is typically done by tallying trees by species and diameter classes. FSCruisver V3 allows the user to do just that. Begin by creating a plot. When the user selects the plot they will be given the option on the `Show FixCNT Tally Page` between `STANDARD` or `FIXCNT` (Figure 26).
 
@@ -264,7 +264,7 @@ The `STANDARD` option is similar to a typical tally screen with the option to ta
 
 Figure 28 - <i>Standard Page</i>
 
-### FCM
+## FCM
 
 Fixed Plot Count Measure is a sampling technique where all the sample trees are counted on each plot but only a portion are measured. There are three different approaches to accomplishing this cruise. 
 
@@ -278,7 +278,7 @@ The second approach is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup
 
 The third approach is **Small Fixed Plot**. This method uses a second, smaller-radius fixed plot to determine the sample trees for each plot. The smaller plot size will be determined prior to the cruise to ensure there is no bias in tree sampling.
 
-### PCM
+## PCM
 
 Point Count Measure has three different approaches of determining the sample trees that are to be measured. 
 
@@ -289,7 +289,7 @@ The second approach to PCM is the **N<sup>th</sup> Sample** method. Every n<sup>
 The third approach is the **Big BAF Method**. This method uses a second, larger BAF angle gauge to determine the sample trees on each point. This distributes the samples across all points in an unbiased manner. The `Big BAF` can also be set up in NatCruise on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page.  
 
 
-### Log Data
+## Log Data
 
 On the Tree Edit screen select `Logs` to get to the log entry page (Figure 30). On this screen the user is able to input logs by select the orange `+` symbol at the bottom of the page. To edit the logs select the log row to open the page for the individual log.
 
@@ -322,10 +322,11 @@ For [tree based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruisi
 
 Manually Added trees will also show up in the tally page along side the rest of your tallies. But manually added trees can be differentiated from regular tallied trees because they will be indicated by light green rather than green.
 
-## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
+# Glossary
+See: [Cruising Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
-## Appendices
-### Settings
+# Appendices
+## Settings
 
 To reach the settings page select the gear symbol at the bottom of the home page of FSCruiser. The settings page will display five options. The first option is to turn on the `Analytics`. The second option is to turn on the `Crash/Error Reports`. The third option is to `Use New Limitin Distance Calculator`. Users should leave the limiting distance calculator unchecked. This option may not remain long as creators of this system are ensuring there is only one limiting distance calculation.
 
@@ -333,7 +334,7 @@ To reach the settings page select the gear symbol at the bottom of the home page
 
 Figure 33 - <i>Settings Page</i>
 
-### Database Utilities
+## Database Utilities
 
 The `DATABASE UTILITIES` button will open up another page with useful options. The first option is to `RESET DATABASE`. This will erase all of the cruise files that are uploaded onto FSCruiser V3. Prior to being deleted the program will ask the user if they would like to backup the cruise data prior to resetting the database. By selecting `Yes` it will take the user to a page similar to the `Importing cruise files` to save the database. The second option is `BACKUP DATEBASE`. This is the same as backing up the database prior to resetting it. This will take the user to the same files page as importing a cruise file. The final option in the database utilities page is `LOAD DATABASE`. This option allows the user to upload a saved database. 
 
@@ -341,13 +342,13 @@ The `DATABASE UTILITIES` button will open up another page with useful options. T
 
 Figure 34 -<i>Database Utilities</i>
 
-### Privacy Policy
+## Privacy Policy
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/PrivacyPolicy.PNG></p>
 
 Figure 35 - <i>Privacy Policy</i>
 
-### Locating Files on Android
+## Locating Files on Android
 
 Before using FSCruiser V3 in the field the user must ensure there is a folder on the Android Operating device that can store the cruise file created in National Cruise System. This can be done with the tablet attached to a computer or laptop with a USB connection in `File Explorer`. A folder can also be created on the Android device by using the following steps:
 
