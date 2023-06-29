@@ -1,11 +1,14 @@
+
 <!-- # FScruiser V3 User Guide -->
 
 U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC_Round_Logo2.gif" width=60%>
 --: | :--
 
-> Updated Febuary 2023
+> Updated for FScruiser version 3.1.7 (June 2023)
 
-> _This document is currently a work in progress and may be changed frequently._
+> _This user guide may  change periodically to reflect changes to the application or add additional information._
+
+> _The latest version can be found at www.github.com/FMSC-Measurements/NatCruise/wiki_
 
 <details>
     <summary>Non-Discrimination Disclosure</summary>
@@ -303,6 +306,21 @@ Figure 31 - <i>Log Edit</i>
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/LogGradeSelect.PNG></p>
 
 Figure 32 - <i>Log Grade Select</i>
+
+# Manually adding Tree Data
+Sometimes you may need to manual enter tree records. Currently adding tree, plots and logs records is only supported in FScruiser running on an Android Device. However records already in your cruise can be edited using NatCruise Desktop also. 
+
+## Adding Plot Trees
+For [plot based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#plot-based-cruising-methods) trees can be added using the same process you would normally use for tallying. The difference is you would just need to change the Count Measure value on your trees.
+
+## Tree Based Cruise Methods
+For [tree based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#tree-based-cruising-methods) trees can be manually added from the tree page. At the bottom of the tree page is a add tree button (➕), clicking it will add a new tree record. You can then enter your measurement data by selecting the tree and clicking the edit button (✏)
+
+<img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/tablet/portrait/treesPage_addTree.PNG></p>
+
+> note: manually added trees do not automatically count towards your tree count.  This is so you will not need to subtract your measured tree count from your overall tree count when entering the tree count for your tally populations. 
+
+Manually Added trees will also show up in the tally page along side the rest of your tallies. But manually added trees can be differentiated from regular tallied trees because they will be indicated by light green rather than green.
 
 ## [Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
 
