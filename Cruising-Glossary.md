@@ -22,6 +22,9 @@ A record that is one of many belonging to another record. i.e. trees with in a p
 ### Clicker Tallying
 Method of sampling trees using a hand clicker. With this sampling method, the user rather than the cruising application determins when a sample should be taken.
 
+### Contract Species
+
+
 ### Cutting Unit 
 Area of timber designated for harvest
 
@@ -37,7 +40,8 @@ Cruise Method: [Fixed Area Plot with 3P Subsampling](../List-Of-Cruising-Methods
 Cruise Method: [Fixed Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### FIA Code
-Species Field: Forest Inventory and Analysis
+2 - 4 digit numeric code used to represent a single or family of tree species.
+Used by the Timber Information Manager (TIM). Can be edited in NatCruise Species Page.
 
 ### FIX
 Cruise Method: [Fixed Plot](../List-Of-Cruising-Methods#plot-based-cruising-methods)
