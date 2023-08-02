@@ -3,7 +3,7 @@
 U.S. Forest Service<br />Washington Office, Forest Management Service Center | <img src="https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/NatCruiseUserGuide/media/FMSC_Round_Logo2.gif" width=60%>
 --: | :--
 
-> Updated October 2021
+> Updated July 2023
 
 > _This document is currently a work in progress and may be changed frequently._
 
