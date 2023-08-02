@@ -118,9 +118,12 @@ A method of sampling where one sample is guaranteed to occur once over a given f
 ### TIM 
 Timber Information Manager
 
+### Tree Default Value
+Set of default values that can be applied to tree records based on Species/Product codes.
+
 # U
 ### UOM 
-Cruise Field: Unit of Measure. Although, FixCNT cruise method allow for different UOM at the Sample Group level. 
+Unit of Measure. Editable in the Cruise page. Although, when using the [FixCNT](#fixcnt) cruise method a UOM of '04' will be applied at the Sample Group level. 
 
 
 
