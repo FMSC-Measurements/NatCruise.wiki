@@ -62,9 +62,11 @@ Once a template has been selected:
 * The checkbox labeled Number Plot Trees Sequentially Across Strata will determine how tree numbers auto populate within plots (1 through n for each stratum vs 1 through n for the plot as a whole).
 
 
-Note that all information entered in this screen can be edited later, except for the Template file applied. Once all the information has been entered, click on the Save As button, navigate to your desired save location, edit the file name if desired, and press Save to move on to subsequent setup steps. Unlike in V2, there is not currently an option to create a sale folder; this will need to be done manually if desired.
+Note that all information entered in this screen can be edited later, except for the Template file applied. Once all the information has been entered, click on the Save As button. I dialog will popup allowing you to select the file name, location, and optionally to create a sale folder to contain your cruise file. 
 
-From this point onwards, the interface does not differ between new sale entry and editing an existing file.
+![Figure - Save Cruise Dialog](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruise_saveDialog.PNG)
+
+<p align = "center">Figure - <i>Save Cruise Dialog</i></p>
 
 ## Sale Information
 
@@ -158,9 +160,9 @@ Use this menu to assign species to the selected Sample Group. Species codes can 
 
 # Field Data
 
-Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. The arrow on the right can be used to pull up specific tree data (Figure 12).
+Once data is collected in the field it can be viewed in this section. The data can be sorted by Cutting Unit, Plot, Strata, Sample Group, or a combination of the four. The columns can also be moved left and right to and rearranged the data fields to your preferred order for your project needs. The arrow on the right can be used to pull up specific tree data (Figure 12). To the right of the Sample Group dropdown is an **Export** button that will allow you to export the currently viewed data to a csv file.
 
-![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/FieldData.PNG)
+![Figure 12 – Field Data](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/FieldData.PNG)
 
 <p align = "center">Figure 12 – <i>Field Data</i></p>
 
