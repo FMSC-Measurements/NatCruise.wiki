@@ -41,7 +41,7 @@ Cruise Method: [Fixed Count/Measure](../List-Of-Cruising-Methods#plot-based-crui
 
 ### FIA Code
 2 - 4 digit numeric code used to represent a single or family of tree species.
-Used by the Timber Information Manager (TIM). Can be edited in NatCruise Species Page.
+Used used by Cruise Processing to link species with volume equations. Can be edited in NatCruise Species Page.
 
 ### FIX
 Cruise Method: [Fixed Plot](../List-Of-Cruising-Methods#plot-based-cruising-methods)
