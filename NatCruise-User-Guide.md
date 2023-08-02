@@ -62,7 +62,7 @@ Once a template has been selected:
 * The checkbox labeled Number Plot Trees Sequentially Across Strata will determine how tree numbers auto populate within plots (1 through n for each stratum vs 1 through n for the plot as a whole).
 
 
-Note that all information entered in this screen can be edited later, except for the Template file applied. Once all the information has been entered, click on the Save As button. I dialog will popup allowing you to select the file name, location, and optionally to create a sale folder to contain your cruise file. 
+Note that all information entered in this screen can be edited later, except for the Template file applied. Once all the information has been entered, click on the Save As button. A dialog will then popup allowing you to select the file name, location, and optionally to create a sale folder to contain your cruise file. 
 
 ![Figure - Save Cruise Dialog](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NewCruise_saveDialog.PNG)
 
