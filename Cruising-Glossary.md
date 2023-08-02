@@ -1,9 +1,9 @@
 # 0-9
 ### 100  
-Cruise Method: [100 Percent](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#100-percent-cruise-100)
+Cruise Method: [100 Percent](../List-Of-Cruising-Methods#100-percent-cruise-100)
 
 ### 3P 
-Cruise Method: [Probability Proportional to Prediction](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
+Cruise Method: [Probability Proportional to Prediction](../List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
 
 ### 3PPNT 
 Cruise Method: [Point Sampling using Probability Proportional to Prediction](../List-Of-Cruising-Methods#plot-based-cruising-methods)
@@ -20,7 +20,7 @@ Stratum Field: Basal Area Factor
 A record that is one of many belonging to another record. i.e. trees with in a plot, plots with in a cutting unit. 
 
 ### Clicker Tallying
-Method of sampling trees using a hand clicker. With this sampling method, the user rather than the cruising application determins when a sample should be taken.
+Method of sampling trees using a hand clicker. With this sampling method, the user rather than the cruising application determines when a sample should be taken.
 
 ### Contract Species
 
@@ -92,14 +92,18 @@ Cruise Method: [Point Sampling](../List-Of-Cruising-Methods#plot-based-cruising-
 Cruise Method: [Point Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # S
-### Sample Group
-Part of the Stratum Design. This is where most options that determine rate of sampling are defined. 
 
 ### S3P 
 Cruise Method: [Sample Tree with 3P](../List-Of-Cruising-Methods#tree-based-cruising-methods)
 
+### Sample Group
+Part of the Stratum Design. This is where most options that determine rate of sampling are defined. 
+
+### Species Code
+Code used to identify a species or class of species being cruised.
+
 ### STR 
-Cruise Method: [Single trees are sampled with equal probability of selection](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#sample-tree-with-complete-tally-str)
+Cruise Method: [Single trees are sampled with equal probability of selection](../List-Of-Cruising-Methods#sample-tree-with-complete-tally-str)
 
 ### Stratum 
 A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
