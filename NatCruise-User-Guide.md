@@ -166,7 +166,7 @@ Once data is collected in the field it can be viewed in this section. The data c
 
 # Species
 
-The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and FIA code (Figure 13). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
+The Species menu shows species codes present in the Template File, as well as any additional species codes entered into the cruise setup. Each species code can be assigned a Contract Species and [FIA code](../Cruising-Glossary#fia-code) (Figure 13). The FIA code links the species to volume equations within Cruise Processing, although this can also be done manually if the field is left blank.
 
 ![Figure 13 – Species Setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/SpeciesPage.PNG)
 
@@ -188,7 +188,7 @@ To delete an Audit Rule or to delete a Population from an audit rule, highlight 
 
 # Tree Default Values
 
-The Tree Defaults table displays a list of species code/product combinations present in the Template File. The columns can also be moved left and right to and rearranged the data fields to your prefered order for your project needs. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
+The Tree Defaults table displays a list of species code/product combinations present in the Template File. The columns can also be moved left and right to and rearranged the data fields to your preferred order for your project needs. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
 
 ![Figure 15 – Tree Default Values setup](https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/NatCruise/NCS%20V%203.1.1.3/TreeDefault.PNG)
 
@@ -223,20 +223,19 @@ This section should be viewed at the end of creating a cruise to see if anything
 <p align = "center">Figure 18 – <i>Design Checks Messages</i></p>
 
 # Templates
-For many users configuration information that is unlikely to change from cruise to cruse, such as, audit rules, species codes, field defaults, and field headings. Template Files allow you to create a cruise with that information already setup. Note that if you are coming from using Cruise Manager, NatCruise has some changes in how Template Information is set up.
+Template files can be used to reduce the amount of work needed to design your cruise files. The can be set up beforehand to contain information that can help tailor your cruise to your specific region or area.
 
-Information contained in Template Files
- - Species Codes
- - Tree Default Values
- - Audit Rules
- - Stratum Templates
+Information that can be configured in template files:
+ - [Species](#species)
+ - [Tree Default Values](#tree-default-values)
+ - [Audit Rules](#audit-rules)
+ - [Stratum Templates](#stratum-template)
     - Default Field Setups
- - Field Headings
+ - [Field Headings](#tree-fields-and-log-fields)
  - Reports*
  - Volume Equations*
  - Value Equations*
  - Biomass Equations*
-
 \* only viewable in Cruise Processing
 
 ## V2 Template (.cut) Files
