@@ -22,7 +22,7 @@ _The U.S. Department of Agriculture (USDA) prohibits discrimination in all its p
 
 FSCruiser V3 is the latest generation of timber cruising field data collection software for the U.S. Forest Service’s National Cruise System. The mobile version of FSCruiser V3 is designed to operate on the Android operating systems. 
 
-FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including [100 percent cruise](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), [fixed plot](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fix), [fixed count-measure](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fcm), [point sampling](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pnt), [point count-measure](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pcm-1), [sample tree](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), [classical 3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), [fixed plot-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#f3p), [point-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#p3p), [3P-point](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3ppnt), [sample tree-3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#s3p), and [fix-count](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fixcnt).
+FSCruiser V3 currently supports the cruise methods outlined in the Timber Cruising Handbook (FSH 2409.12), including [100 percent cruise](./Cruising-Glossary#100), [fixed plot](./Cruising-Glossary#fix), [fixed count-measure](./Cruising-Glossary#fcm), [point sampling](./Cruising-Glossary#pnt), [point count-measure](./Cruising-Glossary#pcm-1), [sample tree](./Cruising-Glossary#str), [classical 3P](./Cruising-Glossary#3p), [fixed plot-3P](./Cruising-Glossary#f3p), [point-3P](./Cruising-Glossary#p3p), [3P-point](./Cruising-Glossary#3ppnt), [sample tree-3P](./Cruising-Glossary#s3p), and [fix-count](./Cruising-Glossary#fixcnt).
 
 # Installation
 
@@ -56,9 +56,9 @@ Figure 3 - <i>Landscape Mode</i>
 
 # File Management
 
-Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting [Backup Database](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#database-utilities). Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
+Cruises are imported into FSCruiser V3 using crz3 files established using NatCruise desktop software. Any data collected or changes made within FSCruiser V3 are stored within the application and not automatically written to the crz3 file. The cruise file must be exported from the program to retrieve a .crz3 file with collected data. The entirety of the data being stored by the app can be backed up by going to the settings menu and selecting [Backup Database](#database-utilities). Files exported from FS Cruiser V3 will have a date and time stamp and unique device identifier appended to the end of the file name.
 
-It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](https://github.com/FMSC-Measurements/NatCruise/wiki/FScruiser-V3-User-Guide#locating-files-on-android) in appendices.
+It is recommended that users store cruise files on their devices in the directory Documents/Cruise Files, either on their device's internal storage or an SD card. To see instructions on how to create/find a cruise files folder see [Locating Files on Android](#locating-files-on-android) in appendices.
 
 ## Importing Cruise Files
 
@@ -136,7 +136,7 @@ Figure 11 - <i>Cutting Unit Info</i>
 
 # Plot Based Cruise Methods
 
-FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 12). Plot based cruse methods include [FIX](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fix), [FCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fcm), [F3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#f3p), [FIXCNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#fixcnt),[PNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pnt), [PCM](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#pcm-1), [P3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#p3p), and [3PPNT](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3ppnt). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods). 
+FScruiser V3's home page will appear different depending on the selected cutting unit's cruise method. For plot based cruise methods such as Fixed Plot and Point Sampling the home page will have the `Plots` option (Figure 12). Plot based cruse methods include [FIX](./Cruising-Glossary#fix), [FCM](./Cruising-Glossary#fcm), [F3P](./Cruising-Glossary#f3p), [FIXCNT](./Cruising-Glossary#fixcnt),[PNT](./Cruising-Glossary#pnt), [PCM](./Cruising-Glossary#pcm-1), [P3P](./Cruising-Glossary#p3p), and [3PPNT](./Cruising-Glossary#3ppnt). To learn more about these cruise methods see [List of Cruising Methods](./List-Of-Cruising-Methods). 
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodPlots.PNG></p>
 
@@ -152,7 +152,7 @@ Figure 13 - <i>Plots</i>
 
 ## Edit Plots
 
-The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a [Null plot](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#null-plot). By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
+The `Edit plot` page gives the user the ability to enter all the plot data including the Plot Number, Slope, and Aspect. On the right side of the page it displays the stratum(s) that are associated with the cutting unit (Figure 14). The user has the ability to `ADD/REMOVE` the stratum from the plot as well as mark it as a [Null plot](./Cruising-Glossary#null-plot). By removing a stratum from the plot the stratum trees will not appear on the tree data entry page. The Stratum details section also displays the BAF or FPS. This section will also show the Big BAF if one is entered in National Cruise System. From this page the user has access to the Limiting Distance Tool that will automatically input the BAF or FPS for that Stratum.
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/EditPlot2Stratum.PNG></p>
 
@@ -182,7 +182,7 @@ Figure 17 - <i>Plot Trees</i>
 
 # Tree Based Cruise Methods
 
-User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include [100](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#100), [STR](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#str), [3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), and [S3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#s3p). To learn more about these cruise methods see [List of Cruising Methods](https://github.com/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods).  
+User experience for Tree Based Cruise Methods is a little different than Plot Based Methods (Figure 18). On this page the user is able to tally the trees in the selected strata. Tree base cruise methods include [100](./Cruising-Glossary#100), [STR](./Cruising-Glossary#str), [3P](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary#3p), and [S3P](./Cruising-Glossary#s3p). To learn more about these cruise methods see [List of Cruising Methods](./List-Of-Cruising-Methods).  
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/CruiseMethodTally.PNG></p>
 
@@ -192,7 +192,7 @@ Figure 18 - <i>Tally Home Screen</p>
 
 The green tally buttons at the bottom of the screen have four different sets of characters (Figure 19). From left to right the characters are Stratum, Sample Group, Species, and Live/Dead.  When a tree is tallied it will appear at the top of the screen and the counter on that tally button will increase. When a `Measure` tree appears a audible noise will sound from the device (or vibrate if that setting is on) and the tally row will appear green with the tree number to alert the user. 
 
-**Note:** When using `ClickerSelecter` **Sample Selector Type** with the STR cruse method, the behavior of the tally buttons change. When a tally button is pressed the tree count is incremented by the sampling frequency and a sample tree is created. This is to help with the process of [Clicker Tallying](../Cruising-Glossary#clicker-tallying)
+**Note:** When using `ClickerSelecter` **Sample Selector Type** with the STR cruse method, the behavior of the tally buttons change. When a tally button is pressed the tree count is incremented by the sampling frequency and a sample tree is created. This is to help with the process of [Clicker Tallying](./Cruising-Glossary#clicker-tallying)
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/Tablet%20Portrait/Tallmeasuretree.PNG></p>
 
@@ -274,7 +274,7 @@ The first approach is **Measure plots**. This is where all the trees on some of 
 
 Figure 29 - <i>Count/Measure</i>
 
-The second approach is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across the plots or a random sample with a 1 in n<sup>th</sup> probability of selection is used to determine the sample trees. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page in NatCruise.  
+The second approach is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across the plots or a random sample with a 1 in n<sup>th</sup> probability of selection is used to determine the sample trees. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](./NatCruise-User-Guide#sample-groups) page in NatCruise.  
 
 The third approach is **Small Fixed Plot**. This method uses a second, smaller-radius fixed plot to determine the sample trees for each plot. The smaller plot size will be determined prior to the cruise to ensure there is no bias in tree sampling.
 
@@ -284,9 +284,9 @@ Point Count Measure has three different approaches of determining the sample tre
 
 The first approach is **Measure Points**.  This is where all the trees on some of the points are measured. This method provides clusters of measure trees. In this approach the user must ensure that they change all the trees on the plot to either `Count` or `Measure`. This can be accomplished by navigating to the `Tree Edit` page (Figure 16) and changing the `Count/Measure` to the desired `C` or `M` (Figure 29). This can be done by the user either on the plot page or plot trees page. Another tip when setting up this cruise is setting the `Frequency` to 1 in NatCruise. 
  
-The second approach to PCM is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across points or a random sample with a 1 in n probability of selection is used to determine the sample trees for each sample group. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page in NatCruise.  
+The second approach to PCM is the **N<sup>th</sup> Sample** method. Every n<sup>th</sup> tree across points or a random sample with a 1 in n probability of selection is used to determine the sample trees for each sample group. For this type of cruise the user must enter the desired frequency on the [Sample Group Details](./NatCruise-User-Guide#sample-groups) page in NatCruise.  
 
-The third approach is the **Big BAF Method**. This method uses a second, larger BAF angle gauge to determine the sample trees on each point. This distributes the samples across all points in an unbiased manner. The `Big BAF` can also be set up in NatCruise on the [Sample Group Details](https://github.com/FMSC-Measurements/NatCruise/wiki/NatCruise-User-Guide#sample-groups) page.  
+The third approach is the **Big BAF Method**. This method uses a second, larger BAF angle gauge to determine the sample trees on each point. This distributes the samples across all points in an unbiased manner. The `Big BAF` can also be set up in NatCruise on the [Sample Group Details](./NatCruise-User-Guide#sample-groups) page.  
 
 
 ## Log Data
@@ -311,10 +311,10 @@ Figure 32 - <i>Log Grade Select</i>
 Sometimes you may need to manual enter tree records. Currently adding tree, plots and logs records is only supported in FScruiser running on an Android Device. However records already in your cruise can be edited using NatCruise Desktop also. 
 
 ## Adding Plot Trees
-For [plot based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#plot-based-cruising-methods) trees can be added using the same process you would normally use for tallying. The difference is you would just need to change the Count Measure value on your trees.
+For [plot based cruise methods](./List-Of-Cruising-Methods#plot-based-cruising-methods) trees can be added using the same process you would normally use for tallying. The difference is you would just need to change the Count Measure value on your trees.
 
 ## Tree Based Cruise Methods
-For [tree based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruising-Methods#tree-based-cruising-methods) trees can be manually added from the tree page. At the bottom of the tree page is a add tree button (➕), clicking it will add a new tree record. You can then enter your measurement data by selecting the tree and clicking the edit button (✏)
+For [tree based cruise methods](./List-Of-Cruising-Methods#tree-based-cruising-methods) trees can be manually added from the tree page. At the bottom of the tree page is a add tree button (➕), clicking it will add a new tree record. You can then enter your measurement data by selecting the tree and clicking the edit button (✏)
 
 <img width="30%" src=https://github.com/FMSC-Measurements/NatCruise/blob/master/doc/screenshots/FScruiser/tablet/portrait/treesPage_addTree.PNG></p>
 
@@ -323,7 +323,7 @@ For [tree based cruise methods](/FMSC-Measurements/NatCruise/wiki/List-Of-Cruisi
 Manually Added trees will also show up in the tally page along side the rest of your tallies. But manually added trees can be differentiated from regular tallied trees because they will be indicated by light green rather than green.
 
 # Glossary
-See: [Cruising Glossary](https://github.com/FMSC-Measurements/NatCruise/wiki/Cruising-Glossary)
+See: [Cruising Glossary](./Cruising-Glossary)
 
 # Appendices
 ## Settings
