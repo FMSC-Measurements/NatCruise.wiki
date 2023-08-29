@@ -3,10 +3,10 @@
 Cruise Method: [100 Percent](./List-Of-Cruising-Methods#100-percent-cruise-100)
 
 ### 3P 
-Cruise Method: [Probability Proportional to Prediction](../List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
+Cruise Method: [Probability Proportional to Prediction](./List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
 
 ### 3PPNT 
-Cruise Method: [Point Sampling using Probability Proportional to Prediction](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Point Sampling using Probability Proportional to Prediction](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # B
 ### Blocked Sampling 
@@ -34,20 +34,20 @@ Tree Field: Diameter at breast Height
 
 # F
 ### F3P 
-Cruise Method: [Fixed Area Plot with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Fixed Area Plot with 3P Subsampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### FCM
-Cruise Method: [Fixed Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Fixed Count/Measure](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### FIA Code
 2 - 4 digit numeric code used to represent a single or family of tree species.
 Used used by Cruise Processing to link species with volume equations. Can be edited in NatCruise Species Page.
 
 ### FIX
-Cruise Method: [Fixed Plot](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Fixed Plot](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### FIXCNT 
-Cruise Method: [Fixed Count Plot Method](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Fixed Count Plot Method](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### FMSC 
 Forest Management Service Center
@@ -77,24 +77,24 @@ Is a plot that is established during a cruise that does not contain any trees.
 
 # P
 ### P3P
-Cruise Method: [Point Sampling with 3P Subsampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Point Sampling with 3P Subsampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### PCM 
-Cruise Method: [Point Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Point Count/Measure](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### Plot 
 Area selected that can be used to survey and expanded to estimate the entire population.
 
 ### PNT 
-Cruise Method: [Point Sampling](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Point Sampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### PCM 
-Cruise Method: [Point Count/Measure](../List-Of-Cruising-Methods#plot-based-cruising-methods)
+Cruise Method: [Point Count/Measure](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 # S
 
 ### S3P 
-Cruise Method: [Sample Tree with 3P](../List-Of-Cruising-Methods#tree-based-cruising-methods)
+Cruise Method: [Sample Tree with 3P](./List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 ### Sample Group
 Part of the Stratum Design. This is where most options that determine rate of sampling are defined. 
@@ -103,7 +103,7 @@ Part of the Stratum Design. This is where most options that determine rate of sa
 Code used to identify a species or class of species being cruised.
 
 ### STR 
-Cruise Method: [Single trees are sampled with equal probability of selection](../List-Of-Cruising-Methods#sample-tree-with-complete-tally-str)
+Cruise Method: [Single trees are sampled with equal probability of selection](./List-Of-Cruising-Methods#sample-tree-with-complete-tally-str)
 
 ### Stratum 
 A subdivision of a forest based on the group of trees with the same species, composition, age, height, etc.
@@ -112,7 +112,7 @@ A subdivision of a forest based on the group of trees with the same species, com
 A subset of the total population, under a sample group, that define what species belong to a sample group.
 
 ### Systematic Sampling
-A method of sampling where one sample is guaranteed to occur once over a given frequency. This is the sampling method used for all [plot based cruise methods](../List-Of-Cruising-Methods#plot-based-cruising-methods) that use a sampling frequency. This sampling method is also an option for [STR](#str), where it may be a better option when expected number of samples is low.
+A method of sampling where one sample is guaranteed to occur once over a given frequency. This is the sampling method used for all [plot based cruise methods](./List-Of-Cruising-Methods#plot-based-cruising-methods) that use a sampling frequency. This sampling method is also an option for [STR](#str), where it may be a better option when expected number of samples is low.
 
 # T
 ### TIM 
