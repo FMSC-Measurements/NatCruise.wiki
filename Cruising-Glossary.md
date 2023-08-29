@@ -1,6 +1,6 @@
 # 0-9
 ### 100  
-Cruise Method: [100 Percent](../List-Of-Cruising-Methods#100-percent-cruise-100)
+Cruise Method: [100 Percent](./List-Of-Cruising-Methods#100-percent-cruise-100)
 
 ### 3P 
 Cruise Method: [Probability Proportional to Prediction](../List-Of-Cruising-Methods#probability-proportional-to-prediction-3p)
