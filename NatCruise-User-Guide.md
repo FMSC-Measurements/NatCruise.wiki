@@ -188,6 +188,8 @@ To apply the audit rule to a Species, Product, and Live/Dead combination, highli
 
 To delete an Audit Rule or to delete a Population from an audit rule, highlight the desired line and press the appropriate Delete button at the bottom of the screen.
 
+Audit rules only validate when the stratum belonging to a tree has the field being validated selected in its tree fields list. See [Fields](#fields)
+
 # Tree Default Values
 
 The Tree Defaults table displays a list of species code/product combinations present in the Template File. The columns can also be moved left and right to and rearranged the data fields to your preferred order for your project needs. If any additional species codes have been used, or if no Template file was collected, those codes will need to be added to the Tree Default Values list before the cruise file can be processed. Many default values can be set for each species. Primary Product Cull, Primary Product Hidden Defect, and Tree Grade can be assigned different default values for Live and Dead trees using the same species code (Figure 15). If you wish to have multiple Hidden Primary Defect percent for the same Species, Primary Product, and Live/Dead combination, you will have to create a new record with a different Species code to distinguish it from the original code. This list can be edited, new records can be added, and existing records can be deleted.
