@@ -37,6 +37,9 @@ Tree Field: Diameter at breast Height.
 ### DIB
 Diameter inside bark. Found on tree fields TopDIBPrimary and TopDIBSecondary
 
+### DOB
+Diameter outside bark
+
 ### DRC
 Tree Field: Diameter at root collar. 
 
