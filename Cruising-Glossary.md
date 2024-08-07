@@ -92,7 +92,7 @@ Cruise Method: [Point Sampling with 3P Subsampling](./List-Of-Cruising-Methods#p
 Cruise Method: [Point Count/Measure](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
 ### Plot 
-Geographic point location or area around a location selected for cruising that can be used to surveyed and expanded to estimate the entire population.
+Geographic point location or area around a location within a [Cutting Unit](#cutting-unit) selected for cruising that can be used to surveyed and expanded to estimate the entire population.
 
 ### PNT 
 Cruise Method: [Point Sampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
@@ -106,7 +106,7 @@ Two digit code used to indicate the product type of timber being cruised. e.g. `
 Cruise Method: [Sample Tree with 3P](./List-Of-Cruising-Methods#tree-based-cruising-methods)
 
 ### Sample Group
-Sub-component of a [Stratum](#stratum). Which defines product type and sample selection frequencies. Under which one or more species can be added: See [Subpopulation](#subpopulation)
+Sub-component of a [Stratum](#stratum). Which defines product type, sample selection frequencies, and whether the sample group should be cruise by species or by sample group (See [Tally Population](#tally-population)). Under which one or more species can be added: See [Subpopulation](#subpopulation)
 
 ### Species Code
 Code used to identify a species or class of species being cruised. Some regions use the [FIA code](#fia-code) and others use an abbreviation of the species name. 
@@ -124,8 +124,11 @@ A sub-component [Sample Group](#sample-group) that define what species belong to
 A method of sampling where one sample is guaranteed to occur once over a given frequency. This is the sampling method used for all [plot based cruise methods](./List-Of-Cruising-Methods#plot-based-cruising-methods) that use a sampling frequency. This sampling method is also an option for [STR](#str), where it may be a better option when expected number of samples is low.
 
 # T
+### Tally Population
+Represents the level at which the cruiser will sample trees using their data recorder. Whether they chose to tally by species or by sample group, which is selected on the [Sample Group](#sample-group) record. Each tally button in FScruiser equates to a tally population. 
+
 ### TIM 
-Timber Information Manager. A server based application that stores information about and calculated data from completed timber cruises. 
+Timber Information Manager. A server based application that stores design information and calculated data from completed timber cruises. 
 
 ### Tree Default Value
 Set of default values that are applied to tree records for fields where values weren't/can't be measured during cruising. Tree default values are applied based on [Species Code](#species-code) and/or [Product Code](#product-code) of a given tree. Although a single tree default value can be defined to apply to any or all species/products.
