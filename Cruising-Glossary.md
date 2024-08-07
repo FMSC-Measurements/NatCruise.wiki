@@ -77,6 +77,10 @@ Sample Group Field: Indicates the Sampling Rate in a 3P cruise. It is the estima
 ### KPI
 Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
 
+# L
+### Logging Method
+Cutting Unit Field: A two digit code used to indicated the intended logging method for a Cutting Unit. 
+
 # N
 ### NatCruise
 National Cruise Systems
@@ -151,6 +155,14 @@ When volume equation number begins with `NVB` the format is slightly different a
  - fourth to seventh characters: EcoRegion division code
  - eight to tenth characters: FIA code
  - optional 11th character: `P` indicating plantation
+
+## Y
+### Yield Component
+Stratum Field: two character code with four possible values: 
+ - `CL` Chargeable Live
+ - `CD` Chargeable Dead
+ - `NL` Non-Chargeable Live
+ - `ND` Non-Chargeable Dead
 
 
 
