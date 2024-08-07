@@ -1,4 +1,4 @@
-# 0-9
+## 0-9
 ### 100
 Cruise Method: [100 Percent](./List-Of-Cruising-Methods#100-percent-cruise-100) also sometimes referred to as 100pct
 
@@ -8,14 +8,14 @@ Cruise Method: [Probability Proportional to Prediction](./List-Of-Cruising-Metho
 ### 3PPNT 
 Cruise Method: [Point Sampling using Probability Proportional to Prediction](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
-# B
+## B
 ### Blocked Sampling 
 A method of sampling trees where samples are distributed in blocks. Typically `frequency x 10 = block size`. This method balances a guaranteed number of samples with hard to predict sampling. This is the default for [STR](#str) cruise method.
 
 ### BAF 
 Stratum Field: Basal Area Factor. Value used in combination with the trees distance from plot and [DBH](#dbh) to determine if a tree falls within a plot. Typically this is performed by observing a tree through a prism corresponding to a specific BAF.
 
-# C
+## C
 ### Child Record  
 A record that is one of many belonging to another record. i.e. trees with in a plot, plots with in a cutting unit. 
 
@@ -30,7 +30,7 @@ Tree Field: Used to indicate if tree is a sample/measured tree, [Insurance Tree]
 ### Cutting Unit 
 Geographic area within a sale/cruse designated for harvest.
 
-# D
+## D
 ### DBH 
 Tree Field: Diameter at breast Height. 
 
@@ -40,7 +40,7 @@ Diameter inside bark. Found on tree fields TopDIBPrimary and TopDIBSecondary
 ### DRC
 Tree Field: Diameter at root collar. 
 
-# F
+## F
 ### F3P 
 Cruise Method: [Fixed Area Plot with 3P Subsampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
@@ -63,32 +63,32 @@ Forest Management Service Center
 ### FPS 
 Stratum Field: Fixed Plot Size. Although plots are measured in fractions of an acre, the FPS value is the denominator of that fraction. i.e. a FPS of 8 corresponds to a 1/8th of a plot. 
 
-# I
+## I
 ### Insurance Tree
 A tree selected using random selecting of the data collection application that is not measured at the time of cruising. These trees can be measured later if the desired number of samples or sampling error is not met. 
 
 ### Insurance Frequency 
 The frequency of which insurance trees are selected. This value is relative to the sampling frequency or KZ of the sample group. For example if the insurance frequency is 4 then for every 4 standard samples you should see one additional insurance sample. But insurance samples are still random and will  not fall any fixed number of samples after a standard sample. 
 
-# K
+## K
 ### KZ
 Sample Group Field: Indicates the Sampling Rate in a 3P cruise. It is the estimated stratum volume divided by the desired number of sample trees. See section 36.3--4 in the [Cruising Handbook](https://www.fs.usda.gov/im/directives/fsh/2409.12/2409.12_35.6-38.3.pdf)
 
 ### KPI
 Estimated volume or value given to an individual tree by the cruiser during a 3P cruise.
 
-# L
+## L
 ### Logging Method
 Cutting Unit Field: A two digit code used to indicated the intended logging method for a Cutting Unit. 
 
-# N
+## N
 ### NatCruise
 National Cruise Systems
 
 ### Null Plot
 Is a plot that is established during a cruise that does not contain any trees. Removes confusion between a plot that doesn't have any tree records because it has not been cruised and one that has been cruised. 
 
-# P
+## P
 ### P3P
 Cruise Method: [Point Sampling with 3P Subsampling](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
@@ -104,7 +104,7 @@ Cruise Method: [Point Sampling](./List-Of-Cruising-Methods#plot-based-cruising-m
 ### Product Code
 Two digit code used to indicate the product type of timber being cruised. e.g. `01` for sawtimber, `02` for pulpwood. Most commonly product code is used on the Primary Product and Secondary Product fields of [Sample Group](#sample-group) records.
 
-# S
+## S
 
 ### S3P 
 Cruise Method: [Sample Tree with 3P](./List-Of-Cruising-Methods#tree-based-cruising-methods)
@@ -127,7 +127,7 @@ A sub-component [Sample Group](#sample-group) that define what species belong to
 ### Systematic Sampling
 A method of sampling where one sample is guaranteed to occur once over a given frequency. This is the sampling method used for all [plot based cruise methods](./List-Of-Cruising-Methods#plot-based-cruising-methods) that use a sampling frequency. This sampling method is also an option for [STR](#str), where it may be a better option when expected number of samples is low.
 
-# T
+## T
 ### Tally Population
 Represents the level at which the cruiser will sample trees using their data recorder. Whether they chose to tally by species or by sample group, which is selected on the [Sample Group](#sample-group) record. Each tally button in FScruiser equates to a tally population. 
 
@@ -137,7 +137,7 @@ Timber Information Manager. A server based application that stores design inform
 ### Tree Default Value
 Set of default values that are applied to tree records for fields where values weren't/can't be measured during cruising. Tree default values are applied based on [Species Code](#species-code) and/or [Product Code](#product-code) of a given tree. Although a single tree default value can be defined to apply to any or all species/products.
 
-# U
+## U
 ### UOM 
 Unit of Measure. Editable in the Cruise page. Although, when using the [FixCNT](#fixcnt) cruise method a UOM of '04' will be applied at the Sample Group level. 
 
