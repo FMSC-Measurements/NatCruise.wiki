@@ -125,6 +125,21 @@ Set of default values that can be applied to tree records based on Species/Produ
 ### UOM 
 Unit of Measure. Editable in the Cruise page. Although, when using the [FixCNT](#fixcnt) cruise method a UOM of '04' will be applied at the Sample Group level. 
 
+## V
+### Volume Equation Number
+A Volume Equation Number is a 10 character, alpha numeric code which identifies a specific mathemeatical model to calculate the volume of a specific species and can be specific to a geographic region/area. 
+ - first character: geographic code. Typically indicates region , but in the case of `I` or `F` can indicate model. 
+ - second and third character: sub-regional code. Typically forest number, or `00` for region wide. 
+ - fourth, fifth and sixth characters: define model
+ - seventh character: defines western vs eastern U.S. (W, E)
+ - eight, ninth and tenth characters: define species using FIA code
+
+When volume equation number begins with `NVB` the format is slightly different and adds an optional 11th character
+ - NVB : first three characters
+ - fourth to seventh characters: EcoRegion division code
+ - eight to tenth characters: FIA code
+ - optional 11th character: `P` indicating plantation
+
 
 
 
