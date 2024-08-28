@@ -8,6 +8,9 @@ Cruise Method: [Probability Proportional to Prediction](./List-Of-Cruising-Metho
 ### 3PPNT 
 Cruise Method: [Point Sampling using Probability Proportional to Prediction](./List-Of-Cruising-Methods#plot-based-cruising-methods)
 
+### 479 Height
+Another term for [Upper Stem Height](#upper-stem-height), used in Region 8
+
 ## B
 ### Blocked Sampling 
 A method of sampling trees where samples are distributed in blocks. Typically `frequency x 10 = block size`. This method balances a guaranteed number of samples with hard to predict sampling. This is the default for [STR](#str) cruise method.
@@ -107,6 +110,11 @@ Cruise Method: [Point Sampling](./List-Of-Cruising-Methods#plot-based-cruising-m
 ### Product Code
 Two digit code used to indicate the product type of timber being cruised. e.g. `01` for sawtimber, `02` for pulpwood. Most commonly product code is used on the Primary Product and Secondary Product fields of [Sample Group](#sample-group) records.
 
+## R
+
+### Reference Height
+Another term for [Upper Stem Height](#upper-stem-height)
+
 ## S
 
 ### S3P 
@@ -143,6 +151,10 @@ Set of default values that are applied to tree records for fields where values w
 ## U
 ### UOM 
 Unit of Measure. Editable in the Cruise page. Although, when using the [FixCNT](#fixcnt) cruise method a UOM of '04' will be applied at the Sample Group level. 
+
+### Upper Stem Height
+Tree Field. Also known as [Reference Height](#reference-height) and [479 Height](#479-height)
+
 
 ## V
 ### Volume Equation Number
