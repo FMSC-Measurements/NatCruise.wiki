@@ -66,6 +66,9 @@ Cruise Method: [Fixed Count Plot Method](./List-Of-Cruising-Methods#plot-based-c
 ### FMSC 
 Forest Management Service Center
 
+### Form Class
+Tree and Tree Default Value field: ratio as a percentage of diameter inside bark (DIB) at the top of the first log to DBH.
+
 ### FPS 
 Stratum Field: Fixed Plot Size. Although plots are measured in fractions of an acre, the FPS value is the denominator of that fraction. i.e. a FPS of 8 corresponds to a 1/8th of a plot. 
 
